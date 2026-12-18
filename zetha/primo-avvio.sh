@@ -1,5 +1,5 @@
 #!/bin/sh
-# primo-avvio.sh 1.1.0 (18/12/2026 sera: LO STORE LIBERO, due modi; 1.0.0 del 18/12/2026) - SD ZETHA CHE SI PREPARA DA SOLA,
+# primo-avvio.sh 1.1.1 (18/12/2026 sera: tolto l'accesso automatico di root di Armbian; 1.1.0 del 18/12/2026 sera: LO STORE LIBERO, due modi; 1.0.0 del 18/12/2026) - SD ZETHA CHE SI PREPARA DA SOLA,
 # PASSO 1 DI 2 (lavoro F del piano "ZETHA per tutti", strada 3 scelta da Andrea il 16/12/2026: "pochi file sulla SD e la Pi
 # scarica il resto al primo avvio").
 #
@@ -37,7 +37,7 @@
 #      normale. Com'e' andata: zetha/esito-primo-avvio.txt (si legge dal PC mettendo la SD nel lettore).
 # Al banco: ZSD_FAT (cartella al posto di /boot/firmware) e ZSD_RADICE (cartella al posto di /), ZSD_CHROOT=1 se la radice e'
 # un sistema intero in cui si puo' entrare con chroot. Esce sempre con 0 (un'uscita diversa per systemd = spegnere la Pi).
-VERSIONE=1.1.0
+VERSIONE=1.1.1
 STORE_N=9000                                                       # 1.1.0: il numero della console dello store nel repo dello store
 FAT=${ZSD_FAT:-/boot/firmware}
 R=${ZSD_RADICE:-}
@@ -150,6 +150,16 @@ FINE
     sed -i 's/^root:[^:]*:/root:*:/' "$R/etc/shadow" && dice "password di root tolta (si entra solo con la chiave)"
   fi
   rm -f "$R/root/.not_logged_in_yet"; dice "procedura guidata del primo accesso di Armbian: saltata"
+  # 1.1.1: Armbian esce con l'ACCESSO AUTOMATICO DI ROOT sullo schermo e sulla porta seriale (due override.conf di getty), che
+  # toglie la sua procedura guidata: saltata quella, restava per sempre una riga di comando da root su ogni schermo (VISTO
+  # il 18/12/2026 nella Pi emulata, prove/sd-zetha/prova-installa.sh). Si tolgono qui: resta la richiesta di nome e password,
+  # e con root senza password non entra nessuno.
+  for _g in "getty@.service.d" "serial-getty@.service.d"; do
+    if [ -f "$R/etc/systemd/system/$_g/override.conf" ] && grep -q 'autologin' "$R/etc/systemd/system/$_g/override.conf"; then
+      rm -f "$R/etc/systemd/system/$_g/override.conf"; rmdir "$R/etc/systemd/system/$_g" 2>/dev/null
+      dice "accesso automatico di root tolto ($_g)"
+    fi
+  done
   if [ -f "$K/chiave-pc.pub" ]; then cp "$K/chiave-pc.pub" "$R/root/zetha-sd/"; fi   # 1.1.0: console.txt dentro il sistema e' quello scritto qui sopra, controllato
   dice "passo 1 finito alle $(date '+%H:%M:%S')"
 }
