@@ -1,0 +1,243 @@
+# STECCA - telecronaca: le battute che hanno il file (prima lettura <chiave>.mp3, seconda <chiave>_2.mp3).
+# Generato da strumenti/commento (copione.txt, lotti.py, taglia_lotti.py). Campi: chiave|voce|categoria|livello|tipo|nota|testo
+# voce: l = Laura, b = Ben. tipo: L, B, L? (Laura chiama Ben: dopo parla Ben), L= / B= (coppia fissa).
+apertura_provinciale_quarti_l1|l|apertura.provinciale.quarti|1|L||Benvenuti dalla sala del Campionato Provinciale. Quarti di finale: si gioca una partita sola, e chi perde torna a casa.
+apertura_provinciale_quarti_l2|l|apertura.provinciale.quarti|1|L||Eccoci, Campionato Provinciale, quarti di finale. Io sono Laura, e accanto a me, come sempre, c'è Ben.
+apertura_provinciale_semifinale_l1|l|apertura.provinciale.semifinale|1|L||Semifinale del Provinciale. Una partita, e dall'altra parte c'è la finale.
+apertura_provinciale_semifinale_l2|l|apertura.provinciale.semifinale|1|L||Ben, ci siamo: semifinale. Da qui in avanti ogni errore pesa il doppio.
+apertura_provinciale_finalina_l1|l|apertura.provinciale.finalina|1|L||Finalina per il terzo posto. La coppa grande se la giocano gli altri due... ma qui c'è ancora un podio.
+apertura_provinciale_finalina_l2|l|apertura.provinciale.finalina|1|L||Terzo posto in palio. Ben, la finalina è la partita più strana che ci sia.
+apertura_provinciale_finale_l1|l|apertura.provinciale.finale|1|L||Ci siamo: la finale del Campionato Provinciale. Una partita, una coppa.
+apertura_provinciale_finale_l2|l|apertura.provinciale.finale|1|L||Finale del Provinciale. C'è un silenzio, in sala... si sentono solo le bilie.
+apertura_nazionale_prima_l1|l|apertura.nazionale.prima|1|L||Benvenuti al Campionato Nazionale. Sei giocatori, tutti contro tutti: si comincia.
+apertura_nazionale_prima_l2|l|apertura.nazionale.prima|1|L||Campionato Nazionale, prima giornata del girone. Il tavolo della televisione, Ben... qui si fa sul serio.
+apertura_nazionale_giornata_l1|l|apertura.nazionale.giornata|1|L||Nuova giornata del girone nazionale. La classifica comincia a parlare.
+apertura_nazionale_giornata_l2|l|apertura.nazionale.giornata|1|L||Si riparte, girone del Campionato Nazionale. Ogni partita vinta è un punto in classifica.
+apertura_nazionale_ultima_l1|l|apertura.nazionale.ultima|1|L||Ultima giornata del girone. Da questa partita può dipendere il titolo.
+apertura_nazionale_ultima_l2|l|apertura.nazionale.ultima|1|L||Ultima giornata, Ben. Chi ha fatto i conti sa già quanto vale questa partita.
+apertura_nazionale_spareggio_l1|l|apertura.nazionale.spareggio|1|L||Spareggio. Il girone ha lasciato più giocatori a pari punti in testa... e adesso si decide qui.
+apertura_nazionale_spareggio_l2|l|apertura.nazionale.spareggio|1|L||Si va allo spareggio. Niente più calcoli: chi vince, va avanti.
+apertura_nazionale_pieno_l1|l|apertura.nazionale.pieno|2|L||A punteggio pieno, finora. Ma il girone è lungo.
+apertura_nazionale_pieno_l2|l|apertura.nazionale.pieno|2|L||Finora non ha perso una partita.
+apertura_nazionale_dietro_l1|l|apertura.nazionale.dietro|2|L||In classifica c'è da recuperare. Serve una vittoria.
+apertura_nazionale_dietro_l2|l|apertura.nazionale.dietro|2|L||Qualche punto indietro in classifica... questa non si può lasciare.
+apertura_ben_b1|b|apertura.ben|2|B||Ciao Laura. Eccoci qua.
+apertura_ben_b2|b|apertura.ben|2|B||Eccomi, Laura. Bel tavolo, oggi.
+apertura_ben_b3|b|apertura.ben|2|B||Ci sono, ci sono. Non me la perdo per niente.
+apertura_ben_b4|b|apertura.ben|2|B||Grazie, Laura. Bella partita in vista, mi sa.
+avversario_fabio_l1|l|avversario.fabio|1|L||Avversario di questo turno: Fabio.
+avversario_fabio_b1|b|avversario.fabio|1|B||Fabio fa il fornaio. Si alza alle quattro... e la sera, invece di dormire, viene qui a tirare.
+avversario_sergio_l1|l|avversario.sergio|1|L||Dall'altra parte del tavolo c'è Sergio.
+avversario_sergio_b1|b|avversario.sergio|1|B||Sergio ha imparato al bar del paese, su un tavolo con una sponda morta. Dice che è lì che ha smesso di fidarsi delle sponde.
+avversario_marta_l1|l|avversario.marta|1|L||Avversaria di questo turno: Marta.
+avversario_marta_b1|b|avversario.marta|1|B||Marta gioca da quando aveva quattordici anni. La portava il nonno, la domenica pomeriggio.
+avversario_claudio_l1|l|avversario.claudio|1|L||Di fronte, Claudio.
+avversario_claudio_b1|b|avversario.claudio|1|B||Claudio ha sempre la stessa stecca, col nastro sul calcio. Vent'anni, e non l'ha mai cambiata.
+avversario_ivano_l1|l|avversario.ivano|1|L||Si gioca contro Ivano.
+avversario_ivano_b1|b|avversario.ivano|1|B||Ivano correva in bicicletta, da dilettante. Dice che il biliardo gli piace perché non c'è salita.
+avversario_loredana_l1|l|avversario.loredana|1|L||Avversaria di oggi: Loredana.
+avversario_loredana_b1|b|avversario.loredana|1|B||Loredana fa la maestra elementare. In sala la chiamano tutti così: la maestra.
+avversario_paolo_l1|l|avversario.paolo|1|L||Dall'altra parte, Paolo.
+avversario_paolo_b1|b|avversario.paolo|1|B||Paolo arriva sempre un'ora prima, per sentire il panno. Dice che ogni tavolo ha il suo carattere.
+avversario_fanti_l1|l|avversario.fanti|1|L||Dall'altra parte del tavolo, Ruggero Fanti.
+avversario_fanti_b1|b|avversario.fanti|1|B||Fanti lo conosco da trent'anni, Laura. Durante una partita non dice una parola... neanche quando vince.
+avversario_costa_l1|l|avversario.costa|1|L||Di fronte c'è Ilaria Costa.
+avversario_costa_b1|b|avversario.costa|1|B||Ilaria Costa ha giocato a lungo all'estero, col pool americano. Poi è tornata alle nostre regole... e alle nostre buche strette.
+avversario_galli_l1|l|avversario.galli|1|L||Si gioca contro Bruno Galli.
+avversario_galli_b1|b|avversario.galli|1|B||Bruno Galli ha una sala sua, in provincia. A forza di sistemare i tavoli degli altri, ha imparato a leggerli.
+avversario_neri_l1|l|avversario.neri|1|L||Avversaria di questa giornata: Teresa Neri.
+avversario_neri_b1|b|avversario.neri|1|B||Teresa Neri lavora in uno studio di architetti. Righello e squadra tutto il giorno... e la sera, la stecca.
+avversario_arca_l1|l|avversario.arca|1|L||Dall'altra parte, Michele Arca.
+avversario_arca_b1|b|avversario.arca|1|B||Michele Arca è il più giovane del girone. Guardava le partite in televisione... e adesso in televisione ci è finito lui.
+tavolo_provinciale_b1|b|tavolo.provinciale|3|B||Tavolo nuovo, panno blu da gara. Qui le bilie vanno dove le mandi: niente scuse.
+tavolo_provinciale_b2|b|tavolo.provinciale|3|B||Panno blu, tavolo regolamentare. Su un tavolo così si vede subito chi sa giocare.
+tavolo_provinciale_b3|b|tavolo.provinciale|3|B||Mi piace questo tavolo, Laura. Niente sorprese: la bilia va dove deve andare.
+tavolo_nazionale_b1|b|tavolo.nazionale|3|B||Panno veloce e sponde vive. Su questo tavolo un colpo troppo forte lo paghi due sponde dopo.
+tavolo_nazionale_b2|b|tavolo.nazionale|3|B||Qui la bianca corre, Laura. Mano leggera, sempre.
+tavolo_nazionale_b3|b|tavolo.nazionale|3|B||Le sponde di questo tavolo restituiscono tutto. Chi gioca di forza, qui, si fa male.
+spaccata_una_l1|l|spaccata.una|2|L||Spaccata valida, e una bilia in buca.
+spaccata_una_l2|l|spaccata.una|2|L||Una in buca alla spaccata. Si comincia bene.
+spaccata_due_l1|l|spaccata.due|2|L||Due in buca alla spaccata.
+spaccata_tante_l1|l|spaccata.tante|2|L||Che apertura! Bilie in buca da tutte le parti.
+spaccata_vuota_l1|l|spaccata.vuota|2|L||Spaccata valida, niente in buca... ma il tiro resta a chi ha spaccato.
+spaccata_vuota_l2|l|spaccata.vuota|2|L||Niente in buca, però la spaccata è buona: si tira ancora.
+spaccata_vuota_b1|b|spaccata.vuota|2|B||In questa specialità la spaccata buona vale un secondo tiro, anche senza bilie in buca. Un bel vantaggio.
+spaccata_vuota_b2|b|spaccata.vuota|2|B||Vedi, Laura? Il secondo tiro dopo la spaccata è un regalo del regolamento.
+spaccata_senzauno_l1|l|spaccata.senzauno|2|L||Spaccata non valida: la battente non ha preso la uno. Si rispacca dall'altra parte.
+spaccata_senzauno_b1|b|spaccata.senzauno|2|B||La spaccata deve prendere la uno, per prima. È la prima cosa che si impara.
+spaccata_debole_l1|l|spaccata.debole|2|L||Spaccata troppo debole: meno di tre bilie in sponda. Si rispacca dall'altra parte.
+spaccata_debole_b1|b|spaccata.debole|2|B||La spaccata va tirata con decisione. A metà, non serve a nessuno.
+spaccata_battente_l1|l|spaccata.battente|2|L||Ahi... la battente finisce in buca alla spaccata. Fallo, e tavolo aperto.
+spaccata_battente_l2|l|spaccata.battente|2|L||Spaccata con la battente in buca. Fallo.
+spaccata_battente_b1|b|spaccata.battente|2|B||Alla spaccata la bianca va controllata. Tutta forza e niente testa... ed ecco.
+spaccata_obbligate_l1|l|spaccata.obbligate|2|L||Solo le obbligate in buca alla spaccata: si rimettono sul tavolo.
+serie_basse_l1|l|serie.basse|1|L||Si giocano le basse: dalla due alla otto.
+serie_basse_l2|l|serie.basse|1|L||Le basse, allora. Dalla due alla otto.
+serie_alte_l1|l|serie.alte|1|L||Si giocano le alte: dalla nove alla quindici.
+serie_alte_l2|l|serie.alte|1|L||Alte: dalla nove alla quindici.
+serie_scelta_l1|l|serie.scelta|1|L||Entrate una bassa e una alta: la serie la sceglie chi ha spaccato.
+serie_scelta_l2|l|serie.scelta|1|L?||Una bassa e una alta... Ben, tu cosa sceglieresti?
+serie_scelta_b1|b|serie.scelta|1|B||Non conta quante sono, conta dove sono. Una bilia attaccata alla sponda vale meno di due libere al centro.
+serie_scelta_b2|b|serie.scelta|1|B||Io guarderei le obbligate, Laura. Dove stanno l'otto e la quindici, lì c'è la partita.
+errore_labbro_l1|l|errore.labbro|2|L||Si ferma sul labbro della buca. Un soffio.
+errore_labbro_l2|l|errore.labbro|2|L||No! Sul bordo... è rimasta lì.
+errore_labbro_l3|l|errore.labbro|2|L||Mancava mezzo giro, Ben.
+errore_labbro_b1|b|errore.labbro|2|B||Un giro in più, e adesso staremmo parlando d'altro.
+errore_labbro_b2|b|errore.labbro|2|B||Quanto mancava? Niente. Ma niente, a volte, è tantissimo.
+errore_punta_l1|l|errore.punta|2|L||Ha preso la punta... ed è uscita.
+errore_punta_l2|l|errore.punta|2|L||Sputata fuori dalla buca!
+errore_punta_b1|b|errore.punta|2|B||Le buche strette non perdonano: se non entri pulito, la punta ti rimanda indietro.
+errore_punta_b2|b|errore.punta|2|B||Mira giusta di poco. Su queste buche, di poco non basta.
+errore_facile_l1|l|errore.facile|3|L||Oh! Sbagliata...
+errore_facile_l2|l|errore.facile|3|L||Peccato, era lì.
+errore_facile_b1|b|errore.facile|3|B||Questa era da mettere. Capita... ma a questo livello si paga.
+errore_facile_b2|b|errore.facile|3|B||Un errore così, Laura, di solito è la testa, non la mano.
+errore_facile_b3|b|errore.facile|3|B||Peccato. Era un tiro alla portata.
+errore_regalo_b1|b|errore.regalo|3|B||E adesso dall'altra parte c'è un tiro facile. L'errore costa due volte.
+errore_regalo_b2|b|errore.regalo|3|B||Sbagliare si sbaglia. Ma lasciare il tavolo così... fa male.
+errore_forza_b1|b|errore.forza|3|B||Troppa forza. Bastava accompagnarla.
+fallo_nessuna_l1|l|fallo.nessuna|2|L||Fallo: nessuna bilia toccata.
+fallo_nessuna_l2|l|fallo.nessuna|2|L||Non ha preso niente. Fallo.
+fallo_nessuna_b1|b|fallo.nessuna|2|B||Non ha toccato niente. Il tavolo, a volte, è più chiuso di quanto sembri.
+fallo_sbagliata_l1|l|fallo.sbagliata|2|L||Fallo: la prima bilia toccata era dell'altra serie.
+fallo_sbagliata_l2|l|fallo.sbagliata|2|L||Ha toccato prima una bilia avversaria. Fallo.
+fallo_sbagliata_b1|b|fallo.sbagliata|2|B||Prima si tocca la propria, sempre. Il resto viene dopo.
+fallo_uno_l1|l|fallo.uno|2|L||Fallo: la uno si può colpire solo a serie finita.
+fallo_uno_b1|b|fallo.uno|2|B||La uno è l'ultima, in questa specialità. Toccarla prima è fallo.
+fallo_uno_b2|b|fallo.uno|2|B||La uno sta lì in mezzo e ti guarda tutta la partita. Ma non si tocca, finché non hai finito.
+fallo_battente_l1|l|fallo.battente|2|L||Ahi. La battente è finita in buca... fallo.
+fallo_battente_l2|l|fallo.battente|2|L||La battente è finita in buca. Fallo.
+fallo_battente_l3|l|fallo.battente|2|L|(solo se nello stesso tiro e' entrata anche una bilia)|No... anche la bianca in buca!
+fallo_battente_b1|b|fallo.battente|2|B|(solo se e' entrata una bilia)|La bilia è dentro, ma la bianca l'ha seguita. Succede, quando la si lascia correre.
+fallo_biliamano_b1|b|fallo.biliamano|2|B|(solo se c'e' un tiro facile)|Bilia in mano, dalla linea di acchito. Con le bilie messe così... è quasi un regalo.
+fallo_biliamano_b2|b|fallo.biliamano|2|B||Bilia in mano, Laura. Adesso la bianca si mette dove si vuole, sulla linea di acchito.
+fallo_biliamano_b3|b|fallo.biliamano|2|B|(solo se non c'e' un tiro facile)|Bilia in mano, ma il tavolo è chiuso. Anche con la bianca dove vuoi, qui c'è poco da fare.
+fallo_terzo_b1|b|fallo.terzo|2|B||Terzo fallo della partita. La tensione si sente, eccome.
+fallo_terzo_b2|b|fallo.terzo|2|B||Tre falli, Laura. Quando succede, di solito è la testa che va più veloce della mano.
+difesa_riuscita_l1|l|difesa.riuscita|3|L||Niente in buca... ma la bianca è lontana da tutto.
+difesa_riuscita_l2|l|difesa.riuscita|3|L?||Ben, questa era una difesa?
+difesa_riuscita_b1|b|difesa.riuscita|3|B||Non c'era un tiro pulito, e allora difesa. Dall'altra parte c'è poco da fare.
+difesa_riuscita_b2|b|difesa.riuscita|3|B||Al pubblico la difesa non piace. Al tavolo, la fanno tutti quelli che vincono.
+difesa_riuscita_b3|b|difesa.riuscita|3|B||Voluta o no, Laura, adesso dall'altra parte c'è da inventarsi qualcosa.
+difesa_riuscita_b4|b|difesa.riuscita|3|B||Bianca lontana, bilie coperte. Questo è giocare anche per chi viene dopo.
+difesa_uscita_l1|l|difesa.uscita|2|L||Fuori dalla difesa, e con la bilia in buca.
+difesa_uscita_l2|l|difesa.uscita|2|L||Era chiuso, e l'ha aperto!
+difesa_uscita_b1|b|difesa.uscita|2|B||Da lì era difficile anche solo vederla. Chapeau.
+difesa_uscita_b2|b|difesa.uscita|2|B||Risposta perfetta. La difesa era buona, il colpo è stato migliore.
+momento_tre_l1|l|momento.tre|3|L||Terza di fila.
+momento_tre_l2|l|momento.tre|3|L||E sono tre.
+momento_tre_l3|l|momento.tre|3|L||Ancora una. Tre di fila.
+momento_cinque_l1|l|momento.cinque|2|L||Cinque di fila. Il tavolo si sta svuotando.
+momento_cinque_l2|l|momento.cinque|2|L||Cinque! Ben, qui non sbaglia più niente.
+momento_cinque_b1|b|momento.cinque|2|B||Quando entrano tutte, il segreto non è la mira: è la bianca, sempre al posto giusto.
+momento_cinque_b2|b|momento.cinque|2|B||Oggi è in giornata, Laura. Si vede dal ritmo.
+momento_serie_finita_l1|l|momento.serie.finita|1|L||Serie chiusa. Adesso resta soltanto la uno... e la buca va dichiarata.
+momento_serie_finita_l2|l|momento.serie.finita|1|L||Finite le sue bilie. Ora la uno.
+momento_serie_finita_b1|b|momento.serie.finita|1|B||Ed è qui che si perdono le partite: la uno va dichiarata, e nella buca giusta.
+momento_serie_finita_b2|b|momento.serie.finita|1|B||La uno sembra facile, Laura. Non lo è mai.
+momento_dichiara_centrale_l1|l|momento.dichiara.centrale|1|L||Dichiara la centrale.
+momento_dichiara_centrale_l2|l|momento.dichiara.centrale|1|L||Centrale, dichiarata.
+momento_dichiara_angolo_l1|l|momento.dichiara.angolo|1|L||Dichiara la buca d'angolo.
+momento_dichiara_angolo_l2|l|momento.dichiara.angolo|1|L||Buca d'angolo.
+momento_tuttiuno_l1|l|momento.tuttiuno|2|L||Tutti e due sulla uno. Adesso conta un tiro solo.
+momento_tuttiuno_l2|l|momento.tuttiuno|2|L||Restano solo la uno e la bianca. Ben, che tensione.
+momento_tuttiuno_b1|b|momento.tuttiuno|2|B||Qui si sente il cuore, Laura. Altro che bilie.
+momento_rimonta_l1|l|momento.rimonta|1|L|(solo avanti)|Era molto indietro... e adesso è avanti!
+momento_rimonta_l2|l|momento.rimonta|1|L|(solo pari)|Rimonta fatta: adesso si è pari.
+momento_rimonta_b1|b|momento.rimonta|1|B||Le rimonte nascono sempre da un errore di chi è avanti. Ma bisogna farsi trovare lì.
+momento_rimonta_b2|b|momento.rimonta|1|B||Mai dare una partita per persa, Laura. Mai.
+momento_ripulito_l1|l|momento.ripulito|1|L||Dalla spaccata alla uno, senza mai lasciare il tavolo!
+momento_ripulito_b1|b|momento.ripulito|1|B||Una partita intera, dall'inizio alla fine, senza mai lasciare il tavolo. In carriera mi è riuscito due volte.
+momento_lunga_b1|b|momento.lunga|4|B||Partita lunga. Su questo tavolo nessuno regala niente.
+momento_lunga_b2|b|momento.lunga|4|B||Eh, Laura, questa ce la ricordiamo... è da un pezzo che siamo qui.
+vince_provinciale_quarti_l1|l|vince.provinciale.quarti|1|L||La uno è dentro! Partita vinta... e si va in semifinale!
+vince_provinciale_quarti_l2|l|vince.provinciale.quarti|1|L||Dentro! Semifinale!
+vince_provinciale_semifinale_l1|l|vince.provinciale.semifinale|1|L||La uno è dentro! È finale!
+vince_provinciale_semifinale_l2|l|vince.provinciale.semifinale|1|L||Partita vinta, Ben! Si va in finale!
+vince_provinciale_finalina_l1|l|vince.provinciale.finalina|1|L||La uno è dentro: terzo posto!
+vince_provinciale_finalina_l2|l|vince.provinciale.finalina|1|L||Finalina vinta. Il podio c'è.
+vince_provinciale_finale_l1|l|vince.provinciale.finale|1|L||Dentro la uno! È finita, Ben! La Coppa Provinciale cambia casa!
+vince_provinciale_finale_l2|l|vince.provinciale.finale|1|L||È finita! Campionato Provinciale vinto!
+vince_provinciale_finale_b1|b|vince.provinciale.finale|1|B||Eh, Laura... una finale si vince prima con la testa, poi con la stecca. Oggi c'erano tutte e due.
+vince_provinciale_finale_b2|b|vince.provinciale.finale|1|B||Una coppa così, Laura, non si vince per caso.
+vince_nazionale_giornata_l1|l|vince.nazionale.giornata|1|L||La uno è dentro. Partita vinta, e un punto in classifica.
+vince_nazionale_giornata_l2|l|vince.nazionale.giornata|1|L||Vinta. Un altro punto nel girone.
+vince_nazionale_spareggio_l1|l|vince.nazionale.spareggio|1|L||Spareggio vinto! Si va avanti.
+vince_nazionale_spareggio_l2|l|vince.nazionale.spareggio|1|L||Vinta anche questa. Lo spareggio continua.
+vince_nazionale_titolo_l1|l|vince.nazionale.titolo|1|L||È fatta! Il Trofeo Nazionale... e il tricolore!
+vince_nazionale_titolo_l2|l|vince.nazionale.titolo|1|L?||Campionato Nazionale vinto! Ben, ci credi?
+vince_nazionale_titolo_b1|b|vince.nazionale.titolo|1|B||Ho visto tanti campioni passare da questo tavolo. Oggi questo tavolo ha un nome in più da ricordare.
+vince_nazionale_titolo_b2|b|vince.nazionale.titolo|1|B||Ci credo, Laura, ci credo. L'ho visto partita dopo partita.
+perde_fabio_l1|l|perde.fabio|1|L||La uno è dentro. Vince Fabio.
+perde_sergio_l1|l|perde.sergio|1|L||La uno è dentro. Vince Sergio.
+perde_marta_l1|l|perde.marta|1|L||La uno è dentro. Vince Marta.
+perde_claudio_l1|l|perde.claudio|1|L||La uno è dentro. Vince Claudio.
+perde_ivano_l1|l|perde.ivano|1|L||La uno è dentro. Vince Ivano.
+perde_loredana_l1|l|perde.loredana|1|L||La uno è dentro. Vince Loredana.
+perde_paolo_l1|l|perde.paolo|1|L||La uno è dentro. Vince Paolo.
+perde_fanti_l1|l|perde.fanti|1|L||La uno è dentro. Vince Ruggero Fanti.
+perde_costa_l1|l|perde.costa|1|L||La uno è dentro. Vince Ilaria Costa.
+perde_galli_l1|l|perde.galli|1|L||La uno è dentro. Vince Bruno Galli.
+perde_neri_l1|l|perde.neri|1|L||La uno è dentro. Vince Teresa Neri.
+perde_arca_l1|l|perde.arca|1|L||La uno è dentro. Vince Michele Arca.
+perde_provinciale_finale_l1|l|perde.provinciale.finale|1|L||Finale persa. Ma il secondo posto del Provinciale... vale.
+perde_provinciale_finalina_l1|l|perde.provinciale.finalina|1|L||Finalina persa: niente podio, stavolta.
+perde_ben_b1|b|perde.ben|2|B||Una partita persa insegna più di tre vinte. Lo dicevo anche io, da giovane... e perdevo spesso.
+perde_ben_b2|b|perde.ben|2|B||Oggi è andata così. Il biliardo è lungo, Laura.
+perde_ben_b3|b|perde.ben|2|B||Certe partite si perdono anche giocando bene.
+perde_ben_b4|b|perde.ben.punto|2|B|(0.8.0: solo dopo una partita punto a punto, scelta da commento.c)|Peccato. Per un bel pezzo, la partita c'era.
+regola_uno_insieme_l1|l|regola.uno.insieme|1|L||La uno con l'ultima bilia dell'altra serie, nello stesso tiro... vince chi ha tirato!
+regola_uno_insieme_b1|b|regola.uno.insieme|1|B||Regolamento, Laura: la uno e l'ultima avversaria insieme, vince chi tira. Capita di rado, ma capita.
+regola_uno_avversario_l1|l|regola.uno.avversario|1|L||La uno è entrata... ma serviva dall'altra parte!
+regola_uno_avversario_b1|b|regola.uno.avversario|1|B||Quando l'altra serie è finita, la uno è di chi l'ha finita. Imbucarla vuol dire perdere. Regola dura, ma chiara.
+regola_uno_nondichiarata_l1|l|regola.uno.nondichiarata|1|L||La uno è entrata, ma non nella buca dichiarata. Si rimette, e il tiro passa.
+regola_uno_nondichiarata_b1|b|regola.uno.nondichiarata|1|B||La buca dichiarata è un patto, Laura. Se la uno va da un'altra parte, non vale.
+regola_uno_presto_l1|l|regola.uno.presto|2|L||La uno è entrata troppo presto: si rimette sul tavolo, e il tiro continua.
+reazione_dentro_l1|l|reazione.dentro|3|L||Bella.
+reazione_dentro_l2|l|reazione.dentro|3|L||Dentro.
+reazione_dentro_l3|l|reazione.dentro|3|L||Eccola.
+reazione_dentro_b1|b|reazione.dentro|3|B||Così si fa.
+reazione_dentro_b2|b|reazione.dentro|3|B||Pulita.
+reazione_dentro_b3|b|reazione.dentro|3|B||Bella mano.
+reazione_fuori_l1|l|reazione.fuori|3|L||Peccato.
+reazione_fuori_l2|l|reazione.fuori|3|L||Oh!
+reazione_fuori_l3|l|reazione.fuori|3|L||Uh...
+reazione_fuori_b1|b|reazione.fuori|3|B|(solo se la bilia mirata ha fatto molta strada)|Troppo forte.
+reazione_fuori_b2|b|reazione.fuori|3|B||Eh, eh.
+reazione_fuori_b3|b|reazione.fuori|3|B||Eh...
+andamento_allunga_l1|l|andamento.allunga|2|L||Ecco lo strappo: adesso le bilie di vantaggio sono quattro.
+andamento_allunga_l2|l|andamento.allunga|2|L||La partita comincia a prendere una direzione... il vantaggio si allarga.
+andamento_allunga_l3|l|andamento.allunga|2|L?||Quattro bilie di differenza. Ben, qui qualcuno sta scappando.
+andamento_allunga_b1|b|andamento.allunga|2|B||Quando sei avanti così, il nemico è la fretta. Bisogna continuare a giocare semplice.
+andamento_allunga_b2|b|andamento.allunga|2|B||Un vantaggio così si costruisce tiro dopo tiro... e si butta via in un tiro solo.
+andamento_accorcia_l1|l|andamento.accorcia|2|L||Piano piano la distanza si accorcia. La partita si riapre.
+andamento_accorcia_l2|l|andamento.accorcia|2|L||Era lontana, la partita... e adesso è di nuovo a tiro.
+andamento_accorcia_l3|l|andamento.accorcia|2|L?||Lo svantaggio scende ancora. Ben, la sala comincia a crederci.
+andamento_accorcia_b1|b|andamento.accorcia|2|B||Questo è il momento più delicato: chi è avanti comincia a sentire il fiato sul collo.
+andamento_accorcia_b2|b|andamento.accorcia|2|B||Non serve rimontare tutto in un colpo. Basta non sbagliare più.
+andamento_crollo_l1|l|andamento.crollo|2|L||E proprio adesso che la partita si era riaperta... la distanza torna larga.
+andamento_crollo_l2|l|andamento.crollo|2|L||Aveva accorciato, ma la partita scappa di nuovo.
+andamento_crollo_b1|b|andamento.crollo|2|B||Succede spesso: fai tanta fatica per tornare sotto, e poi l'errore arriva quando sei stanco.
+andamento_crollo_b2|b|andamento.crollo|2|B||Eh, Laura... recuperare costa energie. E chi è avanti l'ha capito subito.
+andamento_puntoapunto_l1|l|andamento.puntoapunto|2|L||Punto a punto: nessuno dei due riesce a staccarsi.
+andamento_puntoapunto_l2|l|andamento.puntoapunto|2|L?||Ancora in equilibrio. Ben, questa la decide un errore.
+andamento_puntoapunto_b1|b|andamento.puntoapunto|2|B||Partite così le vince chi resta calmo più a lungo.
+andamento_puntoapunto_b2|b|andamento.puntoapunto|2|B||Quando è tutto così pari, conta la difesa più dell'attacco.
+perde_ben_unico_b1|b|perde.ben.unico|2|B||Oggi l'avversario non ha concesso niente. Capita, e bisogna saperlo accettare.
+perde_ben_unico_b2|b|perde.ben.unico|2|B||Partita a senso unico, Laura. Da domani si ricomincia dal primo tiro.
+perde_ben_sfumata_b1|b|perde.ben.sfumata|2|B||Peccato: la rimonta era partita bene. Poi, sul più bello, la partita è scappata via.
+perde_ben_sfumata_b2|b|perde.ben.sfumata|2|B||Una parte dello svantaggio era stata ricucita... ma rimontare costa, e alla fine è mancato il fiato.
+perde_ben_sfumata_b3|b|perde.ben.sfumata|2|B||Laura, il recupero c'era stato. È mancato l'ultimo passo, quello più difficile.
+perde_ben_ribaltata_b1|b|perde.ben.ribaltata|2|B||Questa brucia: era avanti, e la partita è scivolata via.
+perde_ben_ribaltata_b2|b|perde.ben.ribaltata|2|B||Il vantaggio c'era, Laura. Ma un vantaggio non è una vittoria finché la uno non è in buca.
+perde_ben_ribaltata_b3|b|perde.ben.ribaltata|2|B||Quando sei avanti, ogni tiro pesa di più. Oggi quel peso si è sentito.
+perde_ben_punto_b1|b|perde.ben.punto|2|B||Una partita equilibrata fino alla fine. È girata su un dettaglio.
+vince_ben_unico_b1|b|vince.ben.unico|2|B||Una partita controllata dal primo all'ultimo tiro. Così si gioca, Laura.
+vince_ben_unico_b2|b|vince.ben.unico|2|B||Mai un momento di dubbio. Partita condotta con la testa.
+vince_ben_rimonta_b1|b|vince.ben.rimonta|2|B||Era sotto di parecchio, e non ha mai smesso di crederci. Questa vale doppio.
+vince_ben_rimonta_b2|b|vince.ben.rimonta|2|B||Che rimonta, Laura. Le partite così te le ricordi per anni.
+vince_ben_rimonta_b3|b|vince.ben.rimonta|2|B||Da quella posizione, in pochi l'avrebbero ripresa.
+vince_ben_sofferta_b1|b|vince.ben.sofferta|2|B||Il vantaggio era sparito, ma nel momento giusto è tornata la calma.
+vince_ben_sofferta_b2|b|vince.ben.sofferta|2|B||Vinta soffrendo. A un certo punto il vantaggio non c'era più.
+vince_ben_punto_b1|b|vince.ben.punto|2|B||Punto a punto fino all'ultimo. Alla fine l'ha decisa la testa più fredda.
+vince_ben_punto_b2|b|vince.ben.punto|2|B||Una partita vera, Laura. Poteva finire in tutti e due i modi.

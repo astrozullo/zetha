@@ -1,0 +1,9 @@
+LO SPEAKER CHE DICE IL TUO NOME (TIE-BREAK 0.32.0)
+La console non ha una voce che legge (e i giochi non vanno in rete): il nome e il cognome del tennista che crei li scrivi tu,
+e non si possono dire con una voce registrata prima. Lo speaker dice il benvenuto e il tuo soprannome (i 50 soprannomi della
+creazione sono registrati: ../sopr_00.mp3 ... ../sopr_49.mp3, nell'ordine di SOPRANNOMI in caratteristiche.c); il nome e il
+cognome compaiono grandi sullo schermo.
+Se in questa cartella c'e' un file col nome del tennista, lo speaker lo dice dopo il soprannome. Il nome del file: nome e
+cognome in minuscolo, con _ al posto di spazi e di tutto quello che non e' lettera o cifra, e .mp3 (schermate_carriera.c,
+nomeFile). Esempio: "Mario Rossi" -> mario_rossi.mp3. Si fa con ElevenLabs, stessa voce dello speaker (dati/SUONI.txt), e
+si porta al formato con strumenti/suoni/speaker.py voce <presa.mp3> <questa cartella>/<nome>.mp3.

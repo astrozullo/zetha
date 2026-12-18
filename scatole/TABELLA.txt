@@ -1,0 +1,5 @@
+# TABELLA DEI GIOCHI DELLO STORE - la scrive solo aggiorna/riempi-console.sh di zetha_nativa.
+# base = i giochi con cui parte una console nuova. 9000 = tutte le ZETHA (stessa chiave, non segreta): tutti i
+# giochi dello store, che sono quelli di scatole/STORE.txt.
+base | eclisse dosso polvere sottoscala biliardo golf
+9000 | tutti

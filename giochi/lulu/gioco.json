@@ -1,0 +1,21 @@
+{
+  "id": "lulu",
+  "titolo": "LULÙ",
+  "versione": "0.6.1",
+  "contratto": "nativo-1",
+  "avvio": "lulu",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Un giorno da bassotto in giardino: Lulù scava, abbaia a chi passa, rincorre piccioni e lucertole, fa le puzzette",
+  "categoria": "Simulazione",
+  "genere": "vita da cane",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco lulu (giochi/lulu/prove/copione-copertina.txt)",
+  "nato": "2026-11-13",
+  "note": ""
+}

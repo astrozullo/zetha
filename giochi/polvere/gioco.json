@@ -1,0 +1,20 @@
+{
+  "id": "polvere",
+  "titolo": "POLVERE RALLY",
+  "versione": "0.10.1",
+  "contratto": "nativo-1",
+  "avvio": "polvere",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "giocatori": [1, 2],
+  "insieme": 2,
+  "descrizione": "Rally contro 9 avversari, anche in due: 8 auto, 14 piste e 12 prove speciali; gara singola, sfida a due, tre campionati e prove libere",
+  "presentazione": "Rally contro nove avversari, da soli o in due a schermo diviso. Otto auto e quattordici piste: sei aperte da subito, le altre da guadagnare in gara e nelle prove libere. E il Campionato Rally: sei rally, dodici prove speciali da un paese all'altro, si parte da soli contro il cronometro. Gara singola, sfida a due, tre campionati e prove libere.",
+  "categoria": "Sport",
+  "genere": "rally",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco polvere (giochi/polvere/prove/copione-copertina.txt)",
+  "nato": "",
+  "note": ""
+}

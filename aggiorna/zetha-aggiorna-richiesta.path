@@ -1,0 +1,11 @@
+# ZETHA: quando il carosello scrive /run/zetha/aggiorna-richiesta ("Cerca nuovi giochi ora", "Scarica", "Aggiorna")
+# parte zetha-aggiorna-richiesta.service. Va in /etc/systemd/system/.
+[Unit]
+Description=ZETHA: richieste di aggiornamento dal carosello
+
+[Path]
+PathExists=/run/zetha/aggiorna-richiesta
+Unit=zetha-aggiorna-richiesta.service
+
+[Install]
+WantedBy=multi-user.target

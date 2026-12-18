@@ -1,0 +1,19 @@
+{
+  "id": "golf",
+  "titolo": "BIRDIE",
+  "versione": "0.14.2",
+  "contratto": "nativo-1",
+  "avvio": "birdie",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "giocatori": [1],
+  "insieme": 1,
+  "descrizione": "Golf 3D: sette percorsi da nove buche, tre tornei contro il computer, telecronista, record e Pro shop",
+  "categoria": "Sport",
+  "genere": "sport",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco golf (giochi/golf/prove/copione-copertina.txt)",
+  "nato": "",
+  "note": ""
+}

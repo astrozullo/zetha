@@ -1,0 +1,11 @@
+# ZETHA: ogni 15 minuti (il primo controllo 4 minuti dopo l'accensione). Va in /etc/systemd/system/.
+[Unit]
+Description=ZETHA: aggiornamenti ogni 15 minuti
+
+[Timer]
+OnBootSec=4min
+OnUnitActiveSec=15min
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

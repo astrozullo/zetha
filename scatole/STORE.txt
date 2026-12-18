@@ -1,0 +1,17 @@
+# STORE - i giochi che ogni ZETHA puo' scaricare liberamente. Lo scrive solo un programma (riempi-console.sh).
+# Una riga per gioco: <id> finito   oppure   <id> prova (nello store con l'etichetta IN PROVA).
+golf finito
+dosso finito
+polvere finito
+biliardo finito
+invertigo finito
+eclisse finito
+sottoscala finito
+faglia prova
+strati prova
+scintilla prova
+supermauro prova
+biella prova
+jarl prova
+lulu prova
+tennis prova

@@ -1,0 +1,21 @@
+{
+  "id": "supermauro",
+  "titolo": "SUPER MAURO",
+  "versione": "0.4.1",
+  "contratto": "nativo-1",
+  "avvio": "supermauro",
+  "nato": "2026-12-15",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Platform in 2D: sette livelli per salvare Josip dall'alieno, con il negozio e una corsa in kart.",
+  "genere": "platform",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco supermauro (prove/copione-copertina.txt, parola PULITO 1)",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "categoria": "Arcade",
+  "note": "Portato dal gioco per telefono di Andrea (SuperMauro 6.8, WebView): stesse forme e stessi numeri, aspetto nuovo di Mauro, una moneta vale 1 ovunque. Grafica disegnata dal codice, effetti e voci fatti da prove/suoni.py, colonna sonora (8 brani) scritta e suonata da prove/colonna.py: nessun file preso da fuori."
+}

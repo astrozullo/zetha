@@ -1,0 +1,44 @@
+I MOVIMENTI REGISTRATI DI TIE-BREAK (dati/mosse/*.zmr), dalla 0.14.0 (5/12/2026)
+
+DA DOVE VENGONO
+I colpi sono stati registrati su giocatori veri (motion capture) e pubblicati nella raccolta Tennis-MoCap:
+  https://github.com/jdpulgarin/Tennis-MoCap
+  17 giocatori della lega di tennis di Caldas (Colombia), file BVH a 100 fotogrammi al secondo.
+Chi l'ha fatta chiede di citare:
+  Pulgarin-Giraldo J.D., Alvarez-Meza A.M., Melo-Betancourt L.G., Ramos-Bermudez S., Castellanos-Dominguez G.
+  "A Similarity Indicator for Differentiating Kinematic Performance Between Qualified Tennis Players".
+  Lecture Notes in Computer Science 10125, pp. 309-317, 2017. https://doi.org/10.1007/978-3-319-52277-7_38
+
+LICENZA
+La raccolta e' sotto licenza Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0,
+https://creativecommons.org/licenses/by-sa/3.0/). I file .zmr di questa cartella sono un'opera derivata: i movimenti sono
+stati portati sulle ossa del tennista di TIE-BREAK, con la racchetta, la seconda mano sul manico, il verso del colpo e la
+testa aggiunti dall'attrezzo giochi/tennis/prove/mocap-prova.py (5/12/2026). Per questo QUESTI FILE SONO DATI CON LA STESSA
+LICENZA, CC BY-SA 3.0: chi li usa o li cambia deve citare gli autori qui sopra e dare i file cambiati con la stessa licenza.
+La licenza riguarda questi dati, non il resto del gioco. (La chat che li ha preparati non e' un avvocato: e' la lettura
+della licenza, non un parere legale.)
+
+COME SI RIFANNO
+giochi/tennis/prove/MOCAP-LEGGIMI.txt: si scarica la raccolta e si lancia prove/mocap-catalogo.py; i nomi sono
+<giocatore>-<colpo>.zmr. Chi presta quale colpo a quale campione: prove/mocap-campioni.txt e prove/mocap-campioni-volee.txt,
+e nel gioco la tabella MOSSE_CAMPIONI in tennista.c.
+DALLA 0.23.0 (6/12/2026) nella cartella ci sono anche le altre registrazioni buone del catalogo (76 file in tutto, 37 nuovi),
+quelle che si scelgono nella creazione del tennista: l'elenco e il perche' delle scelte sono in giochi/tennis/creazione.h. Fatte
+con lo stesso attrezzo e la stessa raccolta: le 39 che c'erano gia' escono identiche al byte (VERIFICATO con cmp il 6/12/2026).
+Stessa licenza e stessa citazione.
+
+LE CORSE (dati/mosse/corse/*.zmr), dalla 0.15.0 (5/12/2026)
+Le corse, i passi di lato e i passi indietro vengono dalla raccolta di movimenti registrati della Carnegie Mellon University
+(CMU Graphics Lab Motion Capture Database, mocap.cs.cmu.edu), nella conversione BVH di Bruce Hahne (2010), copiata in
+https://github.com/una-dinosauria/cmu-mocap. Registrazioni usate: 09_01, 02_03, 35_20, 143_01, 127_06, 16_35 (corse),
+78_29 (passi di lato, difesa del basket; anche specchiato, 78_29s); dalla 0.17.0 la corsa all'indietro e' 02_03 letta al
+contrario nel tempo (02_03r, prove/mocap-rovescia.py) e 76_11 (passi indietro) non si usa piu' (tolto).
+NOTA (MISURATO il 5/12/2026, prove/mocap-fps.py): i file del soggetto 143 dicono 120 fotogrammi al secondo ma sono a 60;
+143_01.zmr e' corretto (corsa a 2,9 m/s, non 5,8).
+Nel file READMEFIRST.txt della conversione (letto il 5/12/2026): "CMU places no restrictions on the use of the original
+dataset, and I (Bruce) place no additional restrictions on the use of this particular BVH conversion", e il paragrafo di
+mocap.cs.cmu.edu: "This data is free for use in research and commercial projects worldwide". Chiedono, se si pubblicano
+risultati ottenuti con questi dati, di aggiungere: "The data used in this project was obtained from mocap.cs.cmu.edu. The
+database was created with funding from NSF EIA-0196217."
+I file sono portati sulle ossa del tennista (prove/mocap-prova.py) e tagliati in cicli di due passi (prove/mocap-cicli.py).
+COME SI RIFANNO: giochi/tennis/prove/MOCAP-LEGGIMI.txt.

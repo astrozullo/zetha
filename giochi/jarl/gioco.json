@@ -1,0 +1,21 @@
+{
+  "id": "jarl",
+  "titolo": "JARL",
+  "versione": "0.1.1",
+  "contratto": "nativo-1",
+  "avvio": "jarl",
+  "nato": "2026-11-10",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Una saga vichinga: Ulfar il fabbro o Sigrid la scudiera contro i predoni di Grimkel il Nero, in 10 livelli di platform a blocchi.",
+  "genere": "azione",
+  "categoria": "Azione",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "prove/copione-copertina.txt",
+  "note": "Port nativo di SKARVIK 0.2.2, gioco a browser del 10/11/2026, rinominato JARL da Andrea il 17/12/2026 (tutti i giochi erano gia' sulla S). IN SVILUPPO."
+}

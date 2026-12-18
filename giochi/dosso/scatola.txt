@@ -1,0 +1,6 @@
+formato=1
+gioco=dosso
+versione=0.13.1
+sha256=ea624b8472cb9221ede3ff792c76653ae5607452447484fc7076c80da883c9ac
+aventi=9000
+dati=chiusi

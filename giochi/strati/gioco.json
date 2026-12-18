@@ -1,0 +1,21 @@
+{
+  "id": "strati",
+  "titolo": "STRATI",
+  "versione": "0.3.1",
+  "contratto": "nativo-1",
+  "avvio": "strati",
+  "nato": "2026-11-30",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Mahjong Solitaire: libera le tessere uguali su tavoli a strati. Nessuna mescola, tre modalità.",
+  "genere": "puzzle",
+  "categoria": "Puzzle",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "prove/copione-copertina.txt (PULITO 1)",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "note": "Tessere volumetriche GW, simboli su texture, ombre del sole; banco e copertina da verificare."
+}

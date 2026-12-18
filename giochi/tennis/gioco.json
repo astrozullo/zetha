@@ -1,0 +1,21 @@
+{
+  "id": "tennis",
+  "titolo": "TIE-BREAK",
+  "versione": "0.40.0",
+  "contratto": "nativo-1",
+  "avvio": "tennis",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.46.0",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Tennis con punteggio vero: 1 contro il computer con sei campioni del passato, su terra, erba e cemento; la carriera comincia creando il proprio tennista (aspetto a parti, movimenti registrati e voce a scelta); i tennisti si sentono allo sforzo; tennisti, comparse e pubblico sono persone MakeHuman; il pubblico si sente, con brusio, applausi ed esclamazioni",
+  "genere": "tennis",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco tennis (giochi/tennis/prove/copione-copertina.txt)",
+  "nato": "2026-11-14",
+  "note": "",
+  "categoria": "Sport"
+}

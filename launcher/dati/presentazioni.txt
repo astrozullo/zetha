@@ -1,0 +1,45 @@
+# presentazioni.txt - i testi della vetrina del carosello per i giochi dello store. Lo scrive riempi-console.sh.
+[biella]
+testo=1901: una piccola officina e un nome tutto da scegliere. Disegni motori con la tecnica di ogni epoca, tratti coi fornitori, li provi al banco accanto al collaudatore. L'officina diventa fabbrica, arrivano i collaboratori, il tuo pilota corre in gara, e quando tocca agli eredi la storia continua fino al 2000.
+
+[biliardo]
+testo=Biliardo 8-15: il panno verde, le buche strette, il colpo che decide la serata. Si comincia al bar sotto casa, col juke box che suona, e si arriva al campionato nazionale con la telecronaca: sei tornei, contro il computer o in due con un joystick solo.
+
+[dosso]
+testo=Gas, salto, atterraggio: il motocross è tutto lì, ed è difficilissimo farlo bene. Sei piste all'aperto e sei arene da aprire, due campionati, moto nuove da guadagnare vincendo; nelle arene ogni figura in volo vale secondi di abbuono. Da soli o in due a schermo diviso.
+
+[eclisse]
+testo=Ogni cento anni la luna nera divora il sole, e quando l'ultima luce si spegne si apre il Cerchio. Dai confini della galassia vengono chiamati i più forti: c'è chi combatte per tornare a casa, chi per vendetta, chi per non essere dimenticato. Chi vince potrà chiedere qualsiasi cosa. Chi perde sarà soltanto ombra. Sedici guerrieri, un solo sole.
+
+[faglia]
+testo=La terra trema sotto i tuoi blocchi. Incastrali, completa le righe e scatena la faglia: tre difficoltà, dalla scossa leggera al terremoto.
+
+[golf]
+testo=Il silenzio prima dello swing, la pallina che vola sul verde. Sette percorsi da nove buche, tre tornei contro il computer col telecronista che racconta ogni colpo, i record da battere e il Pro shop per prepararti al prossimo giro.
+
+[invertigo]
+testo=Qui sopra e sotto non contano: il mondo gira con te. Rotola sui muri e sotto le piattaforme, abbina la stella in diciotto livelli, conquista le medaglie, batti il fantasma del tuo record o sfida un amico.
+
+[lulu]
+testo=Un giorno da bassotto, e il giardino è tutto tuo. Lulù scava, abbaia a chi passa, rincorre piccioni e lucertole e, ogni tanto, fa le puzzette. Nessuna fretta: è la sua giornata.
+
+[polvere]
+testo=Polvere, fango, ghiaia e il cronometro che corre. Otto auto e quattordici piste contro nove avversari, da soli o in due a schermo diviso. E il Campionato Rally: sei rally, dodici prove speciali da un paese all'altro, tu da solo contro il tempo.
+
+[scintilla]
+testo=Novanta meraviglie del mondo, nascoste dietro un muro di mattoni. Aiuta Scintilla a fare il giro del mondo in trenta tappe: rompi i mattoni e scopri le foto dell'Atlante, dal Colosseo al Fuji. Tre difficoltà, anche in due.
+
+[sottoscala]
+analogico=si
+eta=18
+testo=Una villa abbandonata da demolire, una notte per prendere delle misure. Novembre 1996, nebbia: appena entri salta la corrente. Le carte del catasto dicono sei stanze al piano terra, tu ne conti cinque. La casa è ferma al 1974: la tavola è ancora apparecchiata per quattro, ma un posto ha solo un cucchiaio di legno. Prendi le misure, leggi le carte e arriva all'alba.
+
+[strati]
+testo=Le tessere aspettano in silenzio, impilate a strati. Libera quelle uguali, una coppia alla volta, finché il tavolo non è vuoto: nessuna mescola, tre modalità.
+
+[supermauro]
+testo=Josip è stato rapito da un alieno, e tocca a Mauro. Sette livelli in 2D, ognuno con la sua musica, passaggi segreti, il negozio e una corsa in kart per riportare a casa l'amico.
+
+[tennis]
+testo=Una racchetta e una carriera intera davanti. Crei il tuo tennista e lo porti fino al ritiro: allenamenti, tornei, classifica, sponsor, procuratore, interviste e rivalità. Terra, erba e cemento, punteggio vero, e sei campioni del passato da sfidare.
+

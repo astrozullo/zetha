@@ -1,0 +1,5 @@
+# PACCHETTI DI SISTEMA che ogni console deve avere (aggiornatore 1.3.0 e successivi li installano da soli se mancano).
+# Nomi di pacchetti della distribuzione della console (Debian trixie), uno o piu' per riga; # = commento.
+# Si aggiunge un pacchetto solo con la parola di Andrea. Non si toglie niente da qui per toglierlo dalle console: resta.
+# 12/12/2026, Andrea: "Si facciamo in modo che le prendano tutte" - g++ per le librerie in C++ (Recast/Detour).
+g++

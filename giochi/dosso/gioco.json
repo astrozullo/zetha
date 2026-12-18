@@ -1,0 +1,20 @@
+{
+  "id": "dosso",
+  "titolo": "DOSSO",
+  "versione": "0.13.1",
+  "contratto": "nativo-1",
+  "avvio": "dosso",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "giocatori": [1, 2],
+  "insieme": 2,
+  "descrizione": "Motocross con i salti: gara singola, sfida a due, campionati Trofeo dei Sei Fondi e Supercross delle Arene, 12 piste, 8 moto",
+  "presentazione": "Motocross con i salti, da soli o in due a schermo diviso. Sei piste all'aperto e sei arene da aprire, sei moto e altre due da guadagnare vincendo i campionati. Nelle arene le figure in volo valgono secondi di abbuono.",
+  "categoria": "Sport",
+  "genere": "motocross",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco dosso (giochi/dosso/prove/copione-copertina.txt)",
+  "nato": "",
+  "note": ""
+}

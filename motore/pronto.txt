@@ -1,0 +1,2 @@
+versione=1.13.0
+sha256=f55a8ab9fe6f2fa1ba7e675cd94957bbd1c0aaad5d7a6e77291fad4fa6bd744f

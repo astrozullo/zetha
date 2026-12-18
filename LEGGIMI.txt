@@ -1,0 +1,3 @@
+ZETHA - I GIOCHI DELLO STORE. Questo repo lo scrive solo un programma (riempi-console.sh): a mano non si tocca.
+Lo leggono da sole le console ZETHA. Motore, carosello e giochi sono gia' compilati; i giochi stanno in scatole chiuse.
+scatole/STORE.txt dice quali giochi ci sono e quali sono ancora in prova.

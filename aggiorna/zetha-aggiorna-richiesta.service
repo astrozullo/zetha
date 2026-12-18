@@ -1,0 +1,10 @@
+# ZETHA: esegue la richiesta scritta dal carosello e risponde in /run/zetha/aggiorna-risposta. Va in /etc/systemd/system/.
+# Dall'aggiornatore 1.0.0 passa dal guardiano (zetha-guardia.sh); se non c'e' lancia l'aggiornatore com'era prima.
+[Unit]
+Description=ZETHA: richiesta di aggiornamento dal carosello
+
+[Service]
+Type=oneshot
+Environment=HOME=/root
+ExecStart=/bin/sh -c 'if [ -s /opt/zetha-nativa/aggiorna/zetha-guardia.sh ]; then exec /bin/sh /opt/zetha-nativa/aggiorna/zetha-guardia.sh richiesta; else exec /bin/sh /opt/zetha-nativa/aggiorna/zetha-aggiorna.sh richiesta; fi'
+TimeoutStartSec=3600

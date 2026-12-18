@@ -1,0 +1,21 @@
+{
+  "id": "sottoscala",
+  "titolo": "SOTTOSCALA",
+  "versione": "0.25.3",
+  "contratto": "nativo-1",
+  "avvio": "sottoscala",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Una villa nella nebbia, una torcia. Le carte dicono sei stanze, tu ne conti cinque. Serve il joystick analogico. Vietato ai minori di 18 anni",
+  "genere": "horror",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh giochi/sottoscala/prove/copertina.sh /tmp/banco (copione-copertina.txt, parola PULITO 1)",
+  "nato": "2026-11-18",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "categoria": "Horror",
+  "note": "Vietato ai minori di 18 anni: paura intensa, violenza e sangue (Andrea, 3/12/2026). Avviso all'avvio e cartello nel titolo e nel menu; blocco per eta' nel carosello: da decidere."
+}

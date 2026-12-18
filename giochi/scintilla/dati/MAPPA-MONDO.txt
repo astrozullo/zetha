@@ -1,0 +1,6 @@
+MAPPA DEL MONDO DELL'ATLANTE (mappa-mondo.png)
+
+Disegnata da Claude il 15/12/2026 con i dati di Natural Earth (pubblico dominio: "Everything here is public domain",
+LICENSE.md di github.com/nvkelso/natural-earth-vector, letto il 15/12/2026): terre, laghi e confini 1:50 milioni.
+Nessun obbligo di citazione; lo scriviamo lo stesso: Made with Natural Earth.
+Come rifarla: giochi/scintilla/prove/mappa/LEGGIMI.txt

@@ -1,0 +1,9 @@
+# generazioni.txt - LE GENERAZIONI DEL MOTORE GAME & MOTIONS (decisione di Andrea del 20/11/2026, console/PROPOSTA-DA-ZERO.txt)
+# Una riga per generazione: numero, cartella dei sorgenti nel repo, da che macchina in su gira (pawky | zetha |
+# zetha-pro), stato (aperta = riceve novita' e correzioni; correzioni = solo correzioni; chiusa = non si tocca piu').
+# Un gioco dice in gioco.json "motore_minimo": "G.N.C": gira solo col motore della generazione G, dalla versione G.N.C in su.
+# Sulla console ogni generazione ha il suo programma del motore; ne gira uno alla volta.
+# Una generazione nuova nasce SOLO con la parola di Andrea, in una cartella sua (per esempio motore-g2), copiando quella
+# di prima. Il giorno che la ZETHA si ferma, quello che viene dopo nasce in una generazione nuova con "zetha-pro".
+1 motore pawky aperta
+2 motore-g2 zetha aperta

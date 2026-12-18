@@ -1,0 +1,8 @@
+# finiti.txt - i giochi finiti dello store (quelli in prova li dice scatole/STORE.txt). Lo scrive riempi-console.sh.
+golf
+dosso
+polvere
+biliardo
+invertigo
+eclisse
+sottoscala

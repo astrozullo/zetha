@@ -1,0 +1,6 @@
+formato=1
+gioco=polvere
+versione=0.10.1
+sha256=7ff7e98fefa976f694c00f0bb21e8fdceb3883181d516f0e81edd7f5ef82b1c9
+aventi=9000
+dati=chiusi

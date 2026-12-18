@@ -1,0 +1,372 @@
+ATLANTE DI SCINTILLA
+
+Tutte le 90 fotografie vengono da Wikimedia Commons e sono SOLO CC0 1.0 (rinuncia ai diritti)
+o pubblico dominio dichiarato dall'autore: si possono usare, cambiare e distribuire senza
+obblighi. Il nome dell'autore lo scriviamo lo stesso, per cortesia.
+Licenza controllata due volte sulla pagina originale il 15/12/2026 (metadati di Commons e testo
+della pagina); prove in prove/atlante/PROVE-LICENZA.json. Scartate le foto che su Commons
+vengono da Pixabay, Unsplash, Pexels o siti di foto "gratis" senza autore verificabile.
+Le foto sono rimpicciolite (al massimo 640x480) e ridotte a 256 colori; in partita il gioco
+ne inquadra un ritaglio. Schede storiche ricontrollate su Wikipedia (it e en).
+NOTA (non diritto d'autore): per i beni culturali italiani (es. Colosseo, Pompei) la legge
+italiana chiede un permesso per gli usi commerciali delle immagini; ZETHA e' gratuita.
+
+Livello 1, Facile: Colosseo (colosseo.png)
+Foto: Julian Lupyan, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Colosseum,_Rome.jpg
+
+Livello 1, Normale: Petra (petra.png)
+Foto: ほっきー, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Al_Khazneh_2025.jpg
+
+Livello 1, Difficile: Selciato del Gigante (selciato.png)
+Foto: Edwin Klein (Quichot), Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Giants_Causeway_1c.JPG
+
+Livello 2, Facile: Torre Eiffel (eiffel.png)
+Foto: Jebulon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Tour_Eiffel_1er_%C3%A9tage_vu_du_Champ_de_Mars.jpg
+
+Livello 2, Normale: Partenone (partenone.png)
+Foto: Ceylnbirol, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:The_Parthenon_at_the_Acropolis_of_Athens.jpg
+
+Livello 2, Difficile: Taj Mahal (taj.png)
+Foto: David Castor, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Taj_Mahal-04.jpg
+
+Livello 3, Facile: Stonehenge (stonehenge.png)
+Foto: Jimbo Herndan, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Stonehenge01.JPG
+
+Livello 3, Normale: El Castillo (chichen.png)
+Foto: Gary Todd, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Chichen_Itza_Temple_of_Kukulkan_(Maya_version_of_Quetzalcoatl)_(9783063632).jpg
+
+Livello 3, Difficile: Grande Muraglia (mutianyu.png)
+Foto: CTLiotta, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_at_Mutianyu.JPG
+
+Livello 4, Facile: Piramidi di Giza (giza.png)
+Foto: Robster1983, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Giza-pyramids.JPG
+
+Livello 4, Normale: Machu Picchu (machupicchu.png)
+Foto: Gmakarla, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Midday_at_Machu_Picchu.jpg
+
+Livello 4, Difficile: Angkor Wat (angkor.png)
+Foto: Balon Greyjoy, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:20191210_Angkor_Wat_towers-2.jpg
+
+Livello 5, Facile: Torre di Pisa (pisa.png)
+Foto: Lucero Posada, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Piazza_dei_miracoli_o_Plaza_de_los_Milagros,_en_Pisa,_Italia.jpg
+
+Livello 5, Normale: Alhambra (alhambra.png)
+Foto: Jebulon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg
+
+Livello 5, Difficile: Abu Simbel (abusimbel.png)
+Foto: Warren LeMay, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Entrance_to_the_Great_Temple_of_Ramses_II_at_Abu_Simbel,_Egypt.jpg
+
+Livello 6, Facile: Statua della Libertà (liberta.png)
+Foto: L E X commons, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_diagonal_front_shot.JPG
+
+Livello 6, Normale: Moai (moai.png)
+Foto: ProfessorX, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Osterinsel_Moais_am_Berghang_im_Landesinnern.jpg
+
+Livello 6, Difficile: Borobudur (borobudur.png)
+Foto: Mcbobgorge, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Borobudur_temple_from_the_west,_September_2026.jpg
+
+Livello 7, Facile: Mont-Saint-Michel (montsaintmichel.png)
+Foto: 4everyoung2, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Mont_St_Michel_view.jpg
+
+Livello 7, Normale: Pompei (pompei.png)
+Foto: Jebulon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Composition_ruins_Pompeii.jpg
+
+Livello 7, Difficile: Santa Sofia (santasofia.png)
+Foto: Julian Lupyan, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Hagia_Sophia_from_Northwest,_2024.jpg
+
+Livello 8, Facile: Neuschwanstein (neuschwanstein.png)
+Foto: Wilfredo Rodríguez (Wilfredor), CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_2024-02.jpg
+
+Livello 8, Normale: Monte Fuji (fuji.png)
+Foto: こけ., Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E4%B8%AD%E6%B9%96%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E5%AF%8C%E5%A3%AB%E5%B1%B1.jpg
+
+Livello 8, Difficile: Persepoli (persepoli.png)
+Foto: Stefano Vigorelli, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Persepolis,_Iran(7).jpg
+
+Livello 9, Facile: Grand Canyon (grandcanyon.png)
+Foto: Nikater, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Grand_Canyon_Yavapai_Point02.jpg
+
+Livello 9, Normale: Cascate del Niagara (niagara.png)
+Foto: Salwa Farwaneh Dameh, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Horseshoe_Falls,_Niagara,_Ontario,_Canada.jpg
+
+Livello 9, Difficile: Uluru (uluru.png)
+Foto: Weyf, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Ulu%E1%B9%9Fu_(Ayers_Rock),_Sunset.jpg
+
+Livello 10, Facile: Big Ben (bigben.png)
+Foto: Ryan Schwark, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Big_Ben_from_the_Westminster_Bridge.jpg
+
+Livello 10, Normale: Cattedrale di San Basilio (sanbasilio.png)
+Foto: SmallSonMarex, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:%D0%A5%D1%80%D0%B0%D0%BC_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%8F_%D0%91%D0%BB%D0%B0%D0%B6%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE,_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0_10.06.2025.jpg
+
+Livello 10, Difficile: Teotihuacan (teotihuacan.png)
+Foto: Syced, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:June_2007_Teotihuacan_2.jpg
+
+Livello 11, Facile: Duomo di Firenze (firenze.png)
+Foto: Valentino1, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Duomo_di_Firenze_01.JPG
+
+Livello 11, Normale: Cascate Vittoria (vittoria.png)
+Foto: Stiac H, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Victoria_Falls_Main_Falls_Zimbabwe_July_2019.jpg
+
+Livello 11, Difficile: Tikal (tikal.png)
+Foto: Gary Todd, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Tikal_Temple_I,_Funerary_Pyramid_of_Hasaw_Chan_K%27awil_(9791235636).jpg
+
+Livello 12, Facile: Golden Gate (goldengate.png)
+Foto: Leaflet, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_and_Fort_Point_2009b.jpg
+
+Livello 12, Normale: Cappadocia (cappadocia.png)
+Foto: Feridun F. Alkaya, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:CAPPADOCIA_G%C3%B6reme_National_Park_and_the_Rock_Sites._World_Heritage_List._Turkey.jpg
+
+Livello 12, Difficile: Kinkaku-ji (kinkakuji.png)
+Foto: lumoplank, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Kinkaku-ji,_Ginkaku-ji_and_Daitoku-ji_-_KyotoTemples400.jpg
+
+Livello 13, Facile: Piazza San Marco (sanmarco.png)
+Foto: Forrestn, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Venice_Scene_08.jpg
+
+Livello 13, Normale: Cascate dell'Iguazú (iguazu.png)
+Foto: Monocletophat123, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Iguazu_Falls_6.JPG
+
+Livello 13, Difficile: Città Proibita (cittaproibita.png)
+Foto: Gary Todd, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Forbidden_City_(10563701595).jpg
+
+Livello 14, Facile: Notre-Dame de Paris (notredame.png)
+Foto: Luctor, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris_-_2007.jpg
+
+Livello 14, Normale: Valle dei Templi (agrigento.png)
+Foto: Evan Erickson, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Agrigento-Tempio_della_Concordia01.JPG
+
+Livello 14, Difficile: Esercito di terracotta (terracotta.png)
+Foto: Joe K-C, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Broken_Warriors_of_Terracotta_Army.jpg
+
+Livello 15, Facile: Arco di Trionfo (arcotrionfo.png)
+Foto: Wilfredo Rodríguez (Wilfredor), CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27%C3%89toile_at_night_vertical_fix.jpg
+
+Livello 15, Normale: Karnak (karnak.png)
+Foto: Warren LeMay, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Central_Crossing,_Karnak_Temple,_Luxor,_LG,_EGY_(48009510468).jpg
+
+Livello 15, Difficile: Palazzo del Potala (potala.png)
+Foto: Gary Todd, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Potala_Palace_(20148538186).jpg
+
+Livello 16, Facile: Reggia di Versailles (versailles.png)
+Foto: Julian Lupyan, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Main_Fa%C3%A7ade,_Palace_of_Versailles,_Cour_Royale.jpg
+
+Livello 16, Normale: Sassi di Matera (matera.png)
+Foto: Mustang Joe, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Matera,_Italy_(50263395198).jpg
+
+Livello 16, Difficile: Baia di Ha Long (halong.png)
+Foto: Arianos, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Asia_Cruise_Junk_in_Halong_bay.JPG
+
+Livello 17, Facile: Tower Bridge (towerbridge.png)
+Foto: Perituss, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Tower_Bridge_2011_02.jpg
+
+Livello 17, Normale: Trulli di Alberobello (alberobello.png)
+Foto: Bernard Gagnon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Alberobello,_Italy_02.jpg
+
+Livello 17, Difficile: Bagan (bagan.png)
+Foto: BoBoNyan013738, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Bagan_Pagoda.jpg
+
+Livello 18, Facile: Ponte Vecchio (pontevecchio.png)
+Foto: DimiTalen, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Borgo_San_Jacopo,_Firenze,_2003.jpg
+
+Livello 18, Normale: Pont du Gard (pontdugard.png)
+Foto: DimiTalen, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Beach_downstream_from_Pont_du_Gard,_Remoulins,_2012.jpg
+
+Livello 18, Difficile: Grotte di Ellora (ellora.png)
+Foto: K.Venkataramana, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Sri_Kailash_Temple,_Side_View,_Ellora_caves.jpg
+
+Livello 19, Facile: Cervino (cervino.png)
+Foto: Simplon2010, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Matterhorn_august_2009.JPG
+
+Livello 19, Normale: Meteore (meteora.png)
+Foto: Exwhysee, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Meteora_Greece_2006.JPG
+
+Livello 19, Difficile: Mesa Verde (mesaverde.png)
+Foto: Warren LeMay, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Cliff_Palace_from_Cliff_Palace_Overlook,_Mesa_Verde_National_Park,_Mancos,_CO_-_27224102867.jpg
+
+Livello 20, Facile: Tre Cime di Lavaredo (trecime.png)
+Foto: Ackerboy, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Dreizinnen2008.jpg
+
+Livello 20, Normale: Delfi (delfi.png)
+Foto: Milo44, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Ancient_stadium_at_Delphi,_Greece.jpg
+
+Livello 20, Difficile: Sigiriya (sigiriya.png)
+Foto: Yourusernamewillbepublic2, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Sigiriya_rock_from_a_distance.jpg
+
+Livello 21, Facile: Monte Everest (everest.png)
+Foto: Darla Sondrol, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Mt._Everest_(GeoDIL_number_-_831).jpg
+
+Livello 21, Normale: Efeso (efeso.png)
+Foto: Domènec Leal, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Efesolibreria.jpg
+
+Livello 21, Difficile: Hampi (hampi.png)
+Foto: Hardeep Asrani, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_Hampi_in_2015.jpg
+
+Livello 22, Facile: Vesuvio (vesuvio.png)
+Foto: Jebulon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Mount_Vesuvius_Araucaria.jpg
+
+Livello 22, Normale: Acquedotto di Segovia (segovia.png)
+Foto: Jebulon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Aqueduct_Segovia_2_2012.jpg
+
+Livello 22, Difficile: Wadi Rum (wadirum.png)
+Foto: Effi Schweizer, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Wadi_Rum5.jpeg
+
+Livello 23, Facile: Etna (etna.png)
+Foto: Effems, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Etna_(Bronte)_06_10_2024_01.jpg
+
+Livello 23, Normale: Carcassonne (carcassonne.png)
+Foto: Léon Auguste, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:La_ville_basse_et_un_coin_de_la_cit%C3%A9_-_A8306.jpg
+
+Livello 23, Difficile: Pamukkale (pamukkale.png)
+Foto: Water Alternatives Photos, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Pamukkale,_Turkey_(45698223534).jpg
+
+Livello 24, Facile: Old Faithful (oldfaithful.png)
+Foto: Z3lvs, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Old_Faithful_Geyser_erupting,_Yellowstone_National_Park,_July_2018.jpg
+
+Livello 24, Normale: Mezquita di Cordova (cordoba.png)
+Foto: Daderot, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Hypostyle_hall_of_the_Mosque-Cathedral_of_C%C3%B3rdoba,_Spain_-_DSC07086.JPG
+
+Livello 24, Difficile: Strokkur (strokkur.png)
+Foto: ConTheJedi, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Strokkur_Eruption.JPG
+
+Livello 25, Facile: Monument Valley (monumentvalley.png)
+Foto: Guallendra, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Monument_valley_Navajo_2023.jpg
+
+Livello 25, Normale: Porta di Brandeburgo (brandeburgo.png)
+Foto: Gary Todd, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Berlin_Brandenburg_Gate_(28150532233).jpg
+
+Livello 25, Difficile: Fiordo di Geiranger (geiranger.png)
+Foto: Bloodworx, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Geirangerfjord_View_from_L%C3%B8sta.JPG
+
+Livello 26, Facile: Half Dome (halfdome.png)
+Foto: EF5, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Half-dome,_seen_from_the_Curry_Village_area_02.jpg
+
+Livello 26, Normale: Duomo di Colonia (colonia.png)
+Foto: Tetzemann, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Transparent_Deutzer_Br%C3%BCcke.jpg
+
+Livello 26, Difficile: Kilimangiaro (kilimangiaro.png)
+Foto: Tish Madesh, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:View_of_Mt._Kilimanjaro_at_a_distance.jpg
+
+Livello 27, Facile: Ponte Carlo (pontecarlo.png)
+Foto: Benoît Prieur, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Vue_du_Pont_Charles,_%C3%A0_Prague,_en_juillet_2019.jpg
+
+Livello 27, Normale: Ghiacciaio Perito Moreno (peritomoreno.png)
+Foto: Margotlorena, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Cara_sur_Perito_Moreno.JPG
+
+Livello 27, Difficile: Salar de Uyuni (uyuni.png)
+Foto: Mareike Heuer, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Uyuni_Salt_Flats_Bolivia.jpg
+
+Livello 28, Facile: Cinque Terre (cinqueterre.png)
+Foto: Alexander Klyuch, Pubblico dominio
+Pagina: https://commons.wikimedia.org/wiki/File:Cinque_Terre,_Vernazza.jpg
+
+Livello 28, Normale: Castel del Monte (casteldelmonte.png)
+Foto: Bernard Gagnon, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Castel_del_Monte,_Italy_01.jpg
+
+Livello 28, Difficile: Isole Galapagos (galapagos.png)
+Foto: E bailey, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Gal%C3%A1pagos_land_iguana_(Conolophus_subcristatus)_July_2025.jpg
+
+Livello 29, Facile: Bryce Canyon (bryce.png)
+Foto: Julianibarra, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Bryce_Canyon_National_Park_View.jpg
+
+Livello 29, Normale: Ponte di Rialto (rialto.png)
+Foto: Gary Houston, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Rialto-Bridge-Venice-20050524-010.jpg
+
+Livello 29, Difficile: Montagna della Tavola (tavola.png)
+Foto: Netha Hussain, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:View_of_Cape_Town_from_halfway_up_the_Table_Mountain_02.jpg
+
+Livello 30, Facile: Valle dei Re (valledeire.png)
+Foto: Gary Todd, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Valley_of_the_Kings_(9794945506).jpg
+
+Livello 30, Normale: Fushimi Inari (fushimi.png)
+Foto: Balon Greyjoy, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:20181110_Fushimi_Inari_Torii_12.jpg
+
+Livello 30, Difficile: Duomo di Milano (milano.png)
+Foto: Skarkkai, CC0 1.0
+Pagina: https://commons.wikimedia.org/wiki/File:Milan-duomo-front-facade.jpg

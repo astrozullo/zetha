@@ -1,0 +1,22 @@
+{
+  "id": "biliardo",
+  "titolo": "STECCA",
+  "versione": "0.9.0",
+  "contratto": "nativo-1",
+  "avvio": "biliardo",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "giocatori": [
+    1,
+    2
+  ],
+  "insieme": 1,
+  "descrizione": "Biliardo 8-15 a buche strette: contro il computer (facile, medio o difficile), in due con un joystick, sei tornei dal bar al campionato nazionale, col juke box di dischi a 78 giri nei locali e la telecronaca nei campionati",
+  "categoria": "Sport",
+  "genere": "biliardo",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco biliardo (giochi/biliardo/prove/copione-copertina.txt)",
+  "nato": "2026-11-15",
+  "note": ""
+}

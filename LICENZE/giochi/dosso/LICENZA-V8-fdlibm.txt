@@ -1,0 +1,46 @@
+LICENZA-V8-fdlibm.txt - le licenze dei conti presi da V8 e da fdlibm (scritto il 15/12/2026)
+
+Vale per v8mat.c, in questa cartella: arcotangente e potenza (v8_atan, v8_atan2, v8_pow)
+Quei conti vengono dal file src/base/ieee754.cc di V8 (github.com/v8/v8), che li ha presi da fdlibm 5.3 di Sun
+(www.netlib.org/fdlibm). Chi ridistribuisce il file, o un programma compilato che lo contiene, deve conservare questi avvisi:
+nel sorgente restano in testa al file, per un programma gia' compilato vanno nei crediti che lo accompagnano.
+I due testi qui sotto sono copiati senza cambi dai file LICENSE.v8 e LICENSE.fdlibm di V8, etichetta 12.4.254.21
+(letti il 15/12/2026 su raw.githubusercontent.com/v8/v8/12.4.254.21/).
+
+==================== LICENSE.v8 ====================
+
+Copyright 2006-2011, the V8 project authors. All rights reserved.
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+      copyright notice, this list of conditions and the following
+      disclaimer in the documentation and/or other materials provided
+      with the distribution.
+    * Neither the name of Google Inc. nor the names of its
+      contributors may be used to endorse or promote products derived
+      from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==================== LICENSE.fdlibm ====================
+
+Copyright (C) 1993-2004 by Sun Microsystems, Inc. All rights reserved.
+
+Developed at SunSoft, a Sun Microsystems, Inc. business.
+Permission to use, copy, modify, and distribute this
+software is freely granted, provided that this notice
+is preserved.

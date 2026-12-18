@@ -1,0 +1,22 @@
+{
+  "id": "invertigo",
+  "titolo": "INVERTIGO",
+  "versione": "0.14.1",
+  "contratto": "nativo-1",
+  "avvio": "invertigo",
+  "nato": "2026-11-09",
+  "giocatori": [
+    1,
+    2
+  ],
+  "insieme": 2,
+  "descrizione": "Rotola sui muri e sotto le piattaforme. Abbina la stella: 18 livelli, medaglie, fantasma del record e sfida a due.",
+  "genere": "puzzle",
+  "categoria": "Puzzle",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": true,
+  "copertina_come": "prove/copione-copertina.txt",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.40.0",
+  "note": "Port nativo di SPIGOLO 0.5.2 (9/11/2026, prima data documentata). Minimo motore 2.0.0 calcolato al banco."
+}

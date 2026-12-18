@@ -1,0 +1,12 @@
+LICENZE - gli avvisi di licenza di quello che in ZETHA viene da altri (codice, caratteri, dati), per i programmi gia'
+compilati che stanno in questo repo. Ogni file sta nello stesso posto in cui sta accanto ai sorgenti: la cartella
+di un motore per il suo codice, la sua cartella scritture per i caratteri che ha dentro, giochi/<gioco> per un gioco.
+Li mette qui un programma (riempi-console.sh).
+
+Gli avvisi di quello che sta nei dati di un gioco stanno coi dati di quel gioco, in questo repo:
+  giochi/dosso/dati/font/OFL-SairaCondensed.txt
+  giochi/dosso/dati/font/OFL-SairaStencilOne.txt
+  giochi/polvere/dati/font/OFL-SairaCondensed.txt
+  giochi/polvere/dati/font/OFL-SairaStencilOne.txt
+  giochi/scintilla/dati/atlante/CREDITI-ATLANTE.txt
+  giochi/tennis/dati/mosse/LICENZA.txt

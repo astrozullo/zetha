@@ -1,0 +1,16 @@
+# ZETHA: controlla gli aggiornamenti (ramo "console" di astrozullo/zetha_nativa) e installa quelli permessi
+# dalle Impostazioni del carosello. Lo lancia zetha-aggiorna.timer. Va in /etc/systemd/system/.
+# Dall'aggiornatore 1.0.0 passa dal guardiano (zetha-guardia.sh), che rimette l'aggiornatore di prima se quello nuovo
+# non parte; se il guardiano non c'e' lancia l'aggiornatore com'era prima.
+[Unit]
+Description=ZETHA: aggiornamenti dal ramo console su GitHub
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+Environment=HOME=/root
+ExecStart=/bin/sh -c 'if [ -s /opt/zetha-nativa/aggiorna/zetha-guardia.sh ]; then exec /bin/sh /opt/zetha-nativa/aggiorna/zetha-guardia.sh controlla; else exec /bin/sh /opt/zetha-nativa/aggiorna/zetha-aggiorna.sh controlla; fi'
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=3600
