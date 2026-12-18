@@ -11,8 +11,8 @@ ZETHA è una console di giochi per Raspberry Pi 4. Scarichi un file, lo copi su 
 
 ## Come si fa
 
-1. **Scarica** [ZETHA.zip](https://github.com/astrozullo/zetha/releases/latest/download/ZETHA.zip) (circa 270 MB).
-2. **Copia sulla scheda** tutto quello che c'è dentro ZETHA.zip, così com'è. In Windows: tasto destro su ZETHA.zip, *Estrai tutto*, e come destinazione scegli la scheda. I file devono stare direttamente sulla scheda, non dentro una cartella: `LEGGIMI.txt` e `config.txt` si devono vedere appena la apri.
+1. **Scarica** [zetha-scheda.zip](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip) (circa 270 MB).
+2. **Copia sulla scheda.** Apri lo zip scaricato: dentro c'è una cartella `zetha-scheda`. Entra in quella cartella, seleziona tutto quello che contiene (Ctrl+A), copialo e incollalo nella scheda. I file devono stare direttamente sulla scheda, non dentro una cartella: aprendo la scheda si devono vedere subito `LEGGIMI.txt` e `config.txt`.
 3. **Accendi.** Scheda nel Raspberry, cavo di rete, TV, e per ultima la corrente. La console scrive il suo sistema sulla scheda, si riavvia un paio di volte e scarica ZETHA: sulla TV dice a che punto è. Non spegnere. Alla fine parte ZETHA: i primi giochi arrivano da soli, gli altri si scaricano dal negozio della console.
 
 ## Da sapere
