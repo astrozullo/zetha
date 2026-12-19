@@ -1,6 +1,6 @@
 formato=1
 gioco=eclisse
-versione=1.2.5
-sha256=54c8e4fb970d5153234ce8008344fe0805c87cf4ab451685cec41ff478877343
+versione=1.2.6
+sha256=b1f04c4dadcf9088d70c4563d07e06d15296c5feaa222cc3d8f9b1b8a6671540
 aventi=9000
 dati=chiusi

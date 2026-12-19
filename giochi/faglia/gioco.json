@@ -1,7 +1,7 @@
 {
   "id": "faglia",
   "titolo": "FAGLIA",
-  "versione": "0.4.2",
+  "versione": "0.5.0",
   "contratto": "nativo-1",
   "avvio": "faglia",
   "nato": "2026-11-30",
@@ -9,13 +9,13 @@
     1
   ],
   "insieme": 1,
-  "descrizione": "Puzzle sismico a tre difficoltà: incastra i blocchi, completa le righe e scatena la faglia.",
+  "descrizione": "Puzzle sismico: incastra i blocchi, carica l'energia con le righe e scatena la faglia che rompe le crepe.",
   "genere": "puzzle",
   "copertina": "dati/copertina.png",
   "copertina_scena": true,
   "livello_minimo": "zetha",
   "motore_minimo": "2.40.0",
-  "note": "Rotazione nei due sensi, tempo di appoggio minimo, riscontro della faglia e copioni di prova. Salvataggi F1/F2 compatibili.",
+  "note": "0.5.0: rotazione sul centro, niente pezzi attraverso i blocchi, J e sacchetto, anteprima della faglia, menu a riquadri, 5 trofei. Salvataggi F1/F2/F3.",
   "categoria": "Puzzle",
-  "copertina_come": "sh giochi/faglia/completa-pacchetto.sh /tmp/banco (copione-copertina.txt; foto reale GW, senza HUD)"
+  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco faglia (prove/copione-copertina.txt; foto reale GW, senza HUD)"
 }

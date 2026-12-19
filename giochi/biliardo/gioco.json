@@ -1,7 +1,7 @@
 {
   "id": "biliardo",
   "titolo": "STECCA",
-  "versione": "0.9.0",
+  "versione": "0.10.1",
   "contratto": "nativo-1",
   "avvio": "biliardo",
   "livello_minimo": "zetha",

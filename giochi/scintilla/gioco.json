@@ -1,7 +1,7 @@
 {
   "id": "scintilla",
   "titolo": "SCINTILLA",
-  "versione": "0.7.1",
+  "versione": "0.8.1",
   "contratto": "nativo-1",
   "avvio": "scintilla",
   "nato": "2026-11-30",
@@ -10,7 +10,7 @@
     2
   ],
   "insieme": 2,
-  "descrizione": "Aiuta Scintilla, viaggiatore del mondo, a vedere le meraviglie in pochissimo tempo. Rompi i mattoni e scopri 90 foto.",
+  "descrizione": "Aiuta Scintilla, viaggiatrice del mondo, a vedere le meraviglie in pochissimo tempo. Rompi i mattoni e scopri 90 foto.",
   "genere": "arcade",
   "categoria": "Arcade",
   "copertina": "dati/copertina.png",
@@ -18,5 +18,5 @@
   "copertina_come": "sh giochi/scintilla/completa-pacchetto.sh /tmp/banco",
   "livello_minimo": "zetha",
   "motore_minimo": "2.40.0",
-  "note": "Rompi-mattoni classico col viaggiatore Scintilla; Atlante con 90 foto CC0 o pubblico dominio."
+  "note": "Rompi-mattoni classico con la viaggiatrice Scintilla; Atlante con 90 foto CC0 o pubblico dominio."
 }

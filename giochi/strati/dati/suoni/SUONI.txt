@@ -1,0 +1,5 @@
+SUONI DI STRATI
+- click, match, wrong, hint, clear, end: effetti fatti col codice (prove/genera-suoni.py).
+- musica.mp3: dalla 0.4.1 (19/12/2026, Andrea: "Potremmo usare la stessa che c'e' in altri giochi"), copia identica di
+  giochi/golf/dati/audio/musica_menu.mp3 (BIRDIE, Eleven Music sul conto ElevenLabs di Andrea). Gira in ciclo dal menu
+  al tavolo, volume 0,5; si spegne con Musica nelle impostazioni. Uso nei giochi permesso, chiusa nei dati (dati-chiusi.txt).
