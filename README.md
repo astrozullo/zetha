@@ -2,15 +2,21 @@
 
 **Una console di giochi per Raspberry Pi 4. Gratis. Si prepara da sola.**
 
-Scarichi un file, lo copi su una scheda vuota, accendi. Niente programmi da installare, nessun conto da creare, non serve internet.
+Scarichi un file, lo copi su una scheda vuota, accendi. Niente programmi da installare, nessun conto da creare.
+
+## Due scelte
+
+| | |
+|:---|:---|
+| **La scheda completa**<br>Non serve internet. Dentro ci sono già il sistema, ZETHA e sei giochi.<br><br>[**Scarica la scheda completa (600 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda-completa.zip) | **La scheda leggera**<br>Serve il cavo di rete. Scarichi meno: ZETHA e i giochi li prende la console da internet, già alle versioni di oggi.<br><br>[**Scarica la scheda leggera (249 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip) |
 
 ## Tre mosse
 
-1. **Scarica.** [**Scarica la scheda completa (600 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda-completa.zip)
-2. **Copia.** Apri lo zip: dentro c'è una cartella `zetha-scheda-completa`. Entra, seleziona tutto (Ctrl+A), copia, e incolla nella scheda microSD vuota. Aprendo la scheda devi vedere subito `config.txt`.
-3. **Accendi.** Scheda nel Raspberry Pi 4, TV accesa, per ultima la corrente. Niente cavo di rete.
+1. **Scarica** una delle due.
+2. **Copia.** Apri lo zip: dentro c'è una cartella (`zetha-scheda-completa` oppure `zetha-scheda`). Entra, seleziona tutto (Ctrl+A), copia, e incolla nella scheda microSD vuota. Aprendo la scheda devi vedere subito `config.txt`.
+3. **Accendi.** Scheda nel Raspberry Pi 4, TV accesa, per ultima la corrente. Con la scheda completa niente cavo di rete; con la leggera il cavo di rete verso il modem va messo prima della corrente.
 
-Fine: il resto lo fa la console. Nella nostra prova, un quarto d'ora dopo si giocava.
+Fine: il resto lo fa la console. Nelle nostre prove, con la completa un quarto d'ora dopo si giocava; con la leggera e una linea di casa veloce, dopo 8 minuti la console chiedeva il nome.
 
 ## Mentre lavora, lasciala fare
 
@@ -23,9 +29,14 @@ In quattro momenti sembra ferma o rotta. Non lo è: non toccare niente e non sta
 
 ## Da sapere prima
 
+Con la scheda completa:
+
 - **I giochi sono sei su quindici:** BIRDIE, DOSSO, ECLISSE, POLVERE RALLY, SOTTOSCALA e STECCA. Gli altri nove si scaricano dal negozio della console, che funziona solo con internet.
 - **I giochi possono avere piccoli problemi.** Sono fermi al giorno in cui il file è stato fatto: le correzioni uscite dopo non ci sono.
 - **Per aggiornare serve internet.** Anche dopo, quando vuoi: colleghi il cavo di rete oppure scegli il Wi-Fi dal menu (*Impostazioni, Wi-Fi*). Da lì la console si aggiorna da sola.
+
+Con tutte e due:
+
 - **La scheda diventa una ZETHA** e non si può usare per altro. Il Raspberry Pi invece resta libero: togli la scheda e torna quello di prima.
 
 ## Cosa serve
@@ -33,23 +44,10 @@ In quattro momenti sembra ferma o rotta. Non lo è: non toccare niente e non sta
 - **Un Raspberry Pi 4** col suo alimentatore. Provata sul modello da 1 GB; Raspberry Pi 5 e modelli più vecchi no.
 - **Una scheda microSD da 8 a 32 GB, vuota** (viene cancellata). Provata con una da 16 GB.
 - Una TV col cavo HDMI e **un pad** (joypad).
+- Solo con la scheda leggera: un cavo di rete verso il modem di casa.
 - Un computer col lettore di schede, solo per copiare i file.
 
 ## Per saperne di più
-
-<details>
-<summary><b>La scheda leggera: scarichi meno, ma serve il cavo di rete</b></summary>
-
-ZETHA e i giochi li prende la console da internet alla prima accensione, già alle versioni di oggi.
-
-**[Scarica la scheda leggera (249 MB)](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip)**
-
-- **Copia.** Apri lo zip: dentro c'è una cartella `zetha-scheda`. Entra, seleziona tutto (Ctrl+A), copia, e incolla nella scheda microSD vuota.
-- **Accendi.** Scheda nel Raspberry, cavo di rete verso il modem, TV, per ultima la corrente.
-
-Nella nostra prova, con una linea di casa veloce, dopo 8 minuti la console chiedeva il nome.
-
-</details>
 
 <details>
 <summary><b>I pad e la tastiera</b></summary>
