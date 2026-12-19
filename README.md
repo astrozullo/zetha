@@ -2,45 +2,73 @@
 
 **Una console di giochi per Raspberry Pi 4. Gratis. Si prepara da sola.**
 
-## Facilissimo: 2 minuti tuoi, meno di 10 di attesa
+Scarichi un file, lo copi su una scheda vuota, accendi. Niente programmi da installare, nessun conto da creare, non serve internet.
 
-Scarichi un file, lo copi su una scheda vuota, accendi. Niente programmi da installare, niente da scrivere, nessun conto da creare.
+## Tre mosse
 
-### [Scarica ZETHA (249 MB)](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip)
+1. **Scarica.** [**Scarica la scheda completa (600 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda-completa.zip)
+2. **Copia.** Apri lo zip: dentro c'è una cartella `zetha-scheda-completa`. Entra, seleziona tutto (Ctrl+A), copia, e incolla nella scheda microSD vuota. Aprendo la scheda devi vedere subito `config.txt`.
+3. **Accendi.** Scheda nel Raspberry Pi 4, TV accesa, per ultima la corrente. Niente cavo di rete.
 
-## Le tre mosse
+Fine: il resto lo fa la console. Nella nostra prova, un quarto d'ora dopo si giocava.
 
-**1. Scarica** il file [zetha-scheda.zip](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip).
+## Mentre lavora, lasciala fare
 
-**2. Copia sulla scheda.** Apri lo zip: dentro c'è una cartella `zetha-scheda`. Entra nella cartella, seleziona tutto (Ctrl+A), copia, e incolla nella scheda microSD vuota. Aprendo la scheda devi vedere subito `config.txt`.
-
-**3. Accendi.** Scheda nel Raspberry, cavo di rete, TV, e per ultima la corrente.
-
-Fine. Il resto lo fa la console.
-
-## Cosa vedi sulla TV
-
-Tempi veri della nostra prova, contati da quando la console comincia a scrivere la scheda: Raspberry Pi 4 da 1 GB, scheda da 16 GB, linea di casa veloce. Con una linea lenta ci vuole di più.
+In quattro momenti sembra ferma o rotta. Non lo è: non toccare niente e non staccare la corrente.
 
 | | |
-|---|---|
-| ![La console scrive il sistema sulla scheda](immagini/tv-1-installa.jpg) | **Poco dopo l'accensione.** "ZETHA - preparo la console". La console scrive il suo sistema sulla scheda: due minuti e mezzo. Non spegnere. |
-| ![FATTO, la console si riavvia](immagini/tv-2-fatto.jpg) | **Dopo 2 minuti e mezzo.** "FATTO". Si riavvia da sola, due volte. Per un minuto lo schermo può restare scuro o blu: è normale. |
-| ![La console si prepara da sola](immagini/tv-3-si-prepara.jpg) | **Dopo 3 minuti e mezzo.** "LA CONSOLE SI PREPARA DA SOLA". Scarica ZETHA e i primi giochi, in sei passi. |
-| ![Benvenuto su ZETHA](immagini/tv-4-benvenuto.jpg) | **Dopo 8 minuti.** "Benvenuto su ZETHA. Come ti chiami?" Scrivi il tuo nome col joypad e giochi. |
+|:---:|:---:|
+| ![La console scrive il sistema sulla scheda](immagini/tv-1-scrive.jpg)<br>**All'inizio va piano** e sembra bloccata. Sta scrivendo la scheda. | ![Un quadrato colorato tra uno spegnimento e l'altro](immagini/tv-2-colori.jpg)<br>**Si spegne e si riaccende più volte**, con questo quadrato colorato. È previsto. |
+| ![Sullo schermo compare la parola login](immagini/tv-3-login.jpg)<br>**Compare la scritta "login".** Non scrivere niente: sta lavorando, va avanti da sola. | ![Benvenuto su ZETHA](immagini/tv-4-benvenuto.jpg)<br>**Scrivi il tuo nome col pad.** Subito dopo la console sembra vuota: aspetta un minuto, i giochi arrivano. |
+
+## Da sapere prima
+
+- **I giochi sono sei su quindici:** BIRDIE, DOSSO, ECLISSE, POLVERE RALLY, SOTTOSCALA e STECCA. Gli altri nove si scaricano dal negozio della console, che funziona solo con internet.
+- **I giochi possono avere piccoli problemi.** Sono fermi al giorno in cui il file è stato fatto: le correzioni uscite dopo non ci sono.
+- **Per aggiornare serve internet.** Anche dopo, quando vuoi: colleghi il cavo di rete oppure scegli il Wi-Fi dal menu (*Impostazioni, Wi-Fi*). Da lì la console si aggiorna da sola.
+- **La scheda diventa una ZETHA** e non si può usare per altro. Il Raspberry Pi invece resta libero: togli la scheda e torna quello di prima.
 
 ## Cosa serve
 
-- **Un Raspberry Pi 4.** Sul modello da 1 GB funziona al 100%: è quello della prova. Sui modelli con più memoria dovrebbe funzionare uguale; verrà ottimizzata apposta più avanti. Raspberry Pi 5 e modelli più vecchi: no.
-- Il suo alimentatore e una TV con il cavo HDMI.
-- **Una scheda microSD da 8 a 32 GB, vuota.** Quello che c'è sopra viene cancellato. Provata con una scheda da 16 GB.
-- **Un cavo di rete** verso il modem di casa, per la prima accensione. Dopo, se vuoi, la console va anche in Wi-Fi (dal menu: Impostazioni, Wi-Fi).
-- Un joypad USB.
-- Un computer con il lettore di schede, solo per copiare i file. Provato con Windows.
+- **Un Raspberry Pi 4** col suo alimentatore. Provata sul modello da 1 GB; Raspberry Pi 5 e modelli più vecchi no.
+- **Una scheda microSD da 8 a 32 GB, vuota** (viene cancellata). Provata con una da 16 GB.
+- Una TV col cavo HDMI e **un pad** (joypad).
+- Un computer col lettore di schede, solo per copiare i file.
 
-## I giochi
+## Per saperne di più
 
-Quindici giochi, tutti gratis. I primi sei arrivano da soli alla prima accensione, gli altri si scaricano dal negozio della console. La console si aggiorna da sola quando arrivano versioni nuove.
+<details>
+<summary><b>La scheda leggera: scarichi meno, ma serve il cavo di rete</b></summary>
+
+ZETHA e i giochi li prende la console da internet alla prima accensione, già alle versioni di oggi.
+
+**[Scarica la scheda leggera (249 MB)](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip)**
+
+- **Copia.** Apri lo zip: dentro c'è una cartella `zetha-scheda`. Entra, seleziona tutto (Ctrl+A), copia, e incolla nella scheda microSD vuota.
+- **Accendi.** Scheda nel Raspberry, cavo di rete verso il modem, TV, per ultima la corrente.
+
+Nella nostra prova, con una linea di casa veloce, dopo 8 minuti la console chiedeva il nome.
+
+</details>
+
+<details>
+<summary><b>I pad e la tastiera</b></summary>
+
+La console è pensata per il pad ed è provata con questi due modelli. Tutti e due arrivano con una chiavetta USB senza fili da mettere nel Raspberry Pi.
+
+- **La coppia "Twin", economica.** Due pad con una sola chiavetta. Direzioni "tutto o niente", non vibrano. Dove si comprano: [AliExpress](https://www.aliexpress.com/item/1005012469450369.html)
+- **GameSir Nova Lite, analogico.** Una chiavetta per ogni pad. Levette analogiche: è il pad giusto per le corse, gli aerei e i giochi in cui si guarda intorno. Vibra, ma solo in "modalità Xbox": tieni premuti insieme View e Menu per 3 secondi, una volta, poi dalla console *Impostazioni, Joystick, Prova la vibrazione*. Dove si compra: [pagina ufficiale GameSir](https://gamesir.com/products/gamesir-nova-lite), [Amazon](https://www.amazon.it/dp/B0DGZK6FWB), [AliExpress](https://www.aliexpress.com/item/1005006667923301.html)
+
+I link portano ai negozi dove li abbiamo comprati noi: prezzi e disponibilità cambiano, e un negozio può togliere l'articolo.
+
+**E la tastiera?** Una tastiera USB vale come un pad senza levette: frecce per muoversi, Z e X per i due tasti principali, INVIO per START. Va in 13 giochi su 15: in DOSSO, ECLISSE e POLVERE RALLY è sconsigliata (il carosello lo dice), in BIELLA WORKS e TIE-BREAK serve il pad. I tasti si cambiano da *Impostazioni, Joystick*. È una novità ancora da provare su una console vera. Il mouse non si usa.
+
+</details>
+
+<details>
+<summary><b>I quindici giochi</b></summary>
+
+Tutti gratis. I primi sei arrivano da soli, uno alla volta, nei minuti dopo la prima accensione. Gli altri nove si scaricano dal negozio della console, con internet. Con internet la console si aggiorna da sola quando arrivano versioni nuove.
 
 | | | |
 |:---:|:---:|:---:|
@@ -52,16 +80,27 @@ Quindici giochi, tutti gratis. I primi sei arrivano da soli alla prima accension
 
 I giochi "in prova" si possono già giocare, ma possono ancora cambiare.
 
-## Se qualcosa non va
+</details>
+
+<details>
+<summary><b>Se qualcosa non va</b></summary>
 
 - **Lo schermo resta nero dall'inizio.** I file sono finiti dentro una cartella invece che direttamente sulla scheda, oppure la scheda non è formattata FAT32. Le schede fino a 32 GB lo sono già quando si comprano. Nel computer: tasto destro sulla scheda, Formatta, FAT32.
 - **Compare "ZETHA NON E' STATA INSTALLATA".** Fai quello che dice lo schermo: di solito basta copiare di nuovo i file.
-- **Resta ferma su "Aspetto la rete".** Controlla il cavo di rete.
-- **Si può sempre ricominciare:** formatta la scheda nel computer e copia di nuovo i file.
+- **Resta ferma su "Aspetto la rete".** Collega il cavo di rete verso il modem: va avanti da sola.
+- **Si può sempre ricominciare:** formatta la scheda nel computer e copia di nuovo i file. Una scheda che è già stata una ZETHA nel computer sembra piccolissima (mezzo GB): per la scheda leggera basta così; per la scheda completa va prima riportata intera con un programma per formattare le schede.
 
-## Da sapere
+</details>
 
+<details>
+<summary><b>Altre cose da sapere</b></summary>
+
+- **La scheda viene riscritta tutta:** foto, file o un altro sistema non ci stanno più. Per riaverla com'era va formattata intera con un programma per formattare le schede.
+- **Sul Raspberry Pi può restare una sola cosa:** se il suo programma di avvio è più vecchio di maggio 2025, il sistema lo aggiorna a quello ufficiale di Raspberry Pi, come fa Raspberry Pi OS. Non gli impedisce niente.
 - La scheda è legata al Raspberry su cui è stata accesa la prima volta. Su un altro Raspberry i giochi non si aprono: va preparata di nuovo.
+- Sui Raspberry Pi 4 con più di 1 GB di memoria dovrebbe funzionare uguale; verrà ottimizzata apposta più avanti. Il computer della prova era Windows.
 - La console non chiede conti e non manda i tuoi dati a nessuno: scarica soltanto.
 - Questo deposito lo scrive un programma: i file non si modificano a mano.
 - Dentro ZETHA ci sono anche programmi, codice e caratteri fatti da altri, con le loro licenze: vedi `LICENZE-SISTEMA.txt` qui e la cartella `LICENZE` del ramo `console`.
+
+</details>
