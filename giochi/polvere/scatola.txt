@@ -1,6 +1,6 @@
 formato=1
 gioco=polvere
-versione=1.0.0
-sha256=4eedbb8bc8efb28e5f01f3796cf71f82234000f60a38073f389cc98d9aa49f32
+versione=1.0.2
+sha256=36e0bb5f59b8e3d11024c88740da0178b5ff232fbfedc646b5bfae21a8ef88ef
 aventi=9000
 dati=chiusi
