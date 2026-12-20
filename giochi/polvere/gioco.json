@@ -1,11 +1,11 @@
 {
   "id": "polvere",
   "titolo": "POLVERE RALLY",
-  "versione": "0.12.7",
-  "novita": "Gara sempre fluida anche sulle piste piene di polvere, adesivi degli sponsor sulle auto, tifosi veri a bordo strada che saltano quando passi, auto fantasma nelle prove libere, motore e pista che suonano piu' pieni e larghi.",
-  "novita_versione": "0.12.7",
+  "versione": "1.0.0",
   "contratto": "nativo-1",
   "avvio": "polvere",
+  "novita": "Versione 1.0: gara fluida a 50 fotogrammi anche sulle piste piene di polvere, freno a mano che lascia tornare la coda dolcemente, adesivi degli sponsor, tifosi a bordo strada, auto fantasma nelle prove libere, audio piu' pieno.",
+  "novita_versione": "1.0.0",
   "livello_minimo": "zetha",
   "motore_minimo": "2.54.0",
   "giocatori": [1, 2],
@@ -17,6 +17,6 @@
   "copertina": "dati/copertina.png",
   "copertina_scena": true,
   "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco polvere (giochi/polvere/prove/copione-copertina.txt)",
-  "nato": "",
+  "nato": "2026-11-13",
   "note": ""
 }
