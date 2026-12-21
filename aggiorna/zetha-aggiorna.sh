@@ -1,7 +1,31 @@
 #!/bin/sh
-# zetha-aggiorna.sh 2.3.0 (18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
+# zetha-aggiorna.sh 2.4.0 (21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
 # La riga qui sotto la leggono il carosello e gli installatori: resta nelle prime righe, scritta cosi'.
-VERSIONE_AGG=2.3.0
+VERSIONE_AGG=2.4.0
+# 2.4.0 (21/12/2026; Andrea, dopo aver letto nella scheda tecnica che le console del negozio restano di serie: "Dobbiamo per forza
+# andare a 700 pero'. Si puo' se lo diciamo?"; dissipatori obbligatori, ventola consigliata): LA GRAFICA A 700 MHz SU TUTTE LE
+# CONSOLE, COME SULLA PI DI ANDREA DAL 15/12 (v3d_freq=700 + over_voltage_delta=50000), CON UNA PROVA DI UNA SOLA ACCENSIONE.
+# Perche' la prova: Raspberry Pi tiene di serie la grafica della Pi 4 a 500 MHz e nessuna fonte ufficiale promette i 700 su
+# ogni scheda (la rivista ufficiale: a 750 alcune Pi 4 non partono; la Pi di Andrea a 666 senza tensione in piu' non e'
+# partita). Niente force_turbo: secondo la documentazione ufficiale di config.txt il bit permanente della garanzia scatta
+# solo con force_turbo=1 insieme a over_voltage_*>0. Sopra 85 gradi o con alimentazione debole il firmware torna da solo
+# alle frequenze di serie. Solo sul Raspberry Pi 4 Model B e con "Aggiorna da solo il sistema" acceso.
+#   1. PROVA (grafica700_prova, in fondo a un controllo): stato vuoto, config.txt senza righe di frequenza/tensione scritte a
+#      mano, accensione normale a 500, nessun rallentamento segnalato dal firmware (get_throttled 0x0), accesa da 15 minuti,
+#      carosello fermo da 10 minuti, nessun gioco, semaforo libero. Scrive tryboot.txt = config.txt + le due righe e riavvia
+#      con reboot '0 tryboot' (documentazione Raspberry Pi, "tryboot"): vale UNA accensione, config.txt NON si tocca.
+#   2. ESITO (grafica700_esito, all'inizio di ogni controllo, anche senza rete). Nell'accensione di prova (il firmware lo
+#      dice in /proc/device-tree/chosen/bootloader/tryboot), al primo controllo (4 minuti): grafica a 700, nessun
+#      rallentamento, meno di 80 gradi, nessun errore della scheda grafica nel registro del kernel, carosello acceso. Se si':
+#      le stesse righe in fondo a config.txt (blocco "# ZETHA overclock fisso" ... "# FINE ZETHA overclock fisso", come
+#      sulla Pi di Andrea; copia di prima in config.txt.prima-overclock) e da li' sempre 700. Se no: resta a 500, riavvio
+#      normale (non con un gioco aperto), non riprova.
+#   3. SE LA PROVA NON PARTE (schermo nero): staccare e riattaccare la corrente, la Pi riparte da config.txt, cioe' a 500.
+#      Al controllo dopo lo vede (accensione normale con la prova in corso) e ci riprova una volta sola (G7_TENTATIVI=2);
+#      alla seconda resta a 500 per sempre.
+# Righe dei 700 tolte a mano da config.txt: resta a 500 e non le rimette. Righe gia' presenti (Pi di Andrea): niente da fare.
+# Stato in aggiorna/grafica-700.txt; in stato.txt una riga in piu': "grafica: ...". Al banco: G7_BOOT, G7_VC, G7_TRY,
+# G7_TEMP, G7_KLOG, G7_UPTIME, G7_RIAVVIO (prove/aggiorna/prova-grafica-700.sh).
 # 2.3.0 (17-18/12/2026; nato come 2.1.0 e rinumerato perche' il 2.2.0 e' entrato prima; lavoro D tappa 1, documenti/LAVORO-D-LUCCHETTO-17-12.md; Andrea, sul riquadro del piano: "Lucchetto legato
 # alla Pi"): I GIOCHI INSTALLATI CHIUSI PER QUESTA PI. Se il programma del motore di una generazione sa farlo ("gm --lucchetto"
 # dice lucchetto=si: motore dal 2.49.0, compilato col segreto vero, su una Pi di cui si legge il numero di serie):
@@ -186,6 +210,7 @@ VERSIONE_AGG=2.3.0
 # COSA NON TOCCA MAI: l'avviatore, joystick.conf, raylib, i servizi di sistema, i salvataggi (nemmeno disinstallando).
 # (1.0.3: una sola eccezione, una volta sola: il formato dello schermo di testo nella riga di avvio del Raspberry.)
 # (1.3.0: e i pacchetti di sistema scritti in aggiorna/pacchetti.txt del ramo, che installa se mancano; non ne toglie mai.)
+# (2.4.0: e le due righe della grafica a 700 MHz in config.txt del Raspberry, dopo una prova di una sola accensione.)
 # COSA CHIEDE A OGNI MOTORE (il patto, vale per tutte le generazioni): <cartella>/costruisci-motore.sh <include>
 #   <libraylib.a> <uscita> [opzioni] -- <librerie>; <cartella>/costruisci-gioco.sh <cartella del gioco> <include>
 #   <uscita.so> [opzioni]; "gm --versione" che dice "programma X.Y.Z,"; "gm --controlla <gioco.so>" (0 = si apre).
@@ -242,6 +267,8 @@ DPKGQ=${AGG_DPKGQ-dpkg-query}
 if [ -n "$BANCO" ]; then APT=${AGG_APT-}; DPKGQ=${AGG_DPKGQ-}; fi
 PACSTATO=$A/pacchetti-stato.txt
 PACLOG=$A/pacchetti.log
+G7=$A/grafica-700.txt                                # 2.4.0: la grafica a 700 MHz
+G7_TENTATIVI=${AGG_G7_TENTATIVI:-2}
 export HOME=${HOME:-/root} GIT_TERMINAL_PROMPT=0
 export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=20 -o ServerAliveInterval=10 -o ServerAliveCountMax=3"
 NOME=$(cat "$A/nome-console" 2>/dev/null | tr -cd 'a-z0-9-' | cut -c1-40)
@@ -1295,6 +1322,117 @@ pacchetti_sistema() { # installa quelli dell'elenco che mancano: vedi in cima, 1
   EVENTO=1
 }
 
+# ------------------------------------------------------------------ 2.4.0: la grafica a 700 MHz, con una prova di una sola accensione
+# Vedi in cima. Stato in $G7 (prima riga: prova <n> | fatto | gia | no | tolto | non-adatta; seconda riga: perche'; terza: ora).
+g7_scrivi() { printf '%s\n%s\n%s\n' "$1" "$2" "$(ora)" > "$G7.nuovo" && mv -f "$G7.nuovo" "$G7"; }
+g7_stato() { sed -n 1p "$G7" 2>/dev/null; }
+g7_config() { # il file config.txt del firmware (solo sul Raspberry Pi 4 Model B)
+  if [ -n "$G7_BOOT" ]; then [ -f "$G7_BOOT/config.txt" ] && echo "$G7_BOOT/config.txt"; return 0; fi
+  [ -n "$BANCO" ] && return 0
+  grep -qa 'Raspberry Pi 4 Model B' /proc/device-tree/model 2>/dev/null || return 0
+  for _gf in /boot/firmware/config.txt /boot/config.txt; do [ -f "$_gf" ] && { echo "$_gf"; return 0; }; done
+  return 0
+}
+g7_vc() { [ -n "$G7_VC" ] && { "$G7_VC" "$@"; return; }; [ -n "$BANCO" ] && return 1; vcgencmd "$@" 2>/dev/null; }
+g7_tryboot() { # 1 = questa accensione e' quella di prova; 0 = normale; vuoto = il firmware non lo dice (tryboot non c'e')
+  if [ -n "$G7_TRY" ]; then [ -f "$G7_TRY" ] && od -An -tx1 "$G7_TRY" | tr -d ' \n' | sed 's/^0*//; s/^$/0/'; return 0; fi
+  [ -n "$BANCO" ] && return 0
+  [ -f /proc/device-tree/chosen/bootloader/tryboot ] && od -An -tx1 /proc/device-tree/chosen/bootloader/tryboot | tr -d ' \n' | sed 's/^0*//; s/^$/0/'
+}
+g7_v3d() { g7_vc get_config v3d_freq | cut -d= -f2 | tr -cd '0-9'; }
+g7_throttled() { _gt=$(g7_vc get_throttled | cut -d= -f2 | tr -cd '0-9a-fx'); echo "${_gt:-?}"; }
+g7_gradi() { [ -n "$G7_TEMP" ] && { cat "$G7_TEMP"; return; }; [ -n "$BANCO" ] && return 0; awk '{printf "%d", $1/1000}' /sys/class/thermal/thermal_zone0/temp 2>/dev/null; }
+g7_errori_scheda() { [ -n "$G7_KLOG" ] && { cat "$G7_KLOG"; return; }; [ -n "$BANCO" ] && return 0
+  journalctl -k -b 0 --no-pager 2>/dev/null | grep -iE 'v3d.*(hang|timeout|reset|error|fault)|gpu hang' | head -3; }
+g7_mano() { # righe di frequenza/tensione scritte da altri (non dal blocco di ZETHA): vuoto = nessuna
+  awk '/^# ZETHA overclock fisso/{s=1} !s{print} /^# FINE ZETHA overclock fisso/{s=0}' "$1" | grep -iE '^[[:space:]]*(v3d_freq|gpu_freq|core_freq|arm_freq|over_voltage|force_turbo|temp_limit)' | head -3
+}
+g7_blocco() { grep -q '^# ZETHA overclock fisso' "$1" && grep -q '^# FINE ZETHA overclock fisso' "$1"; }
+g7_riavvia() { # <tryboot|normale>
+  [ -n "$G7_RIAVVIO" ] && { echo "$1" >> "$G7_RIAVVIO"; return 0; }; [ -n "$BANCO" ] && return 0
+  if [ "$1" = tryboot ]; then systemd-run --on-active=15 --unit=zetha-grafica-700-prova /bin/sh -c "sync; /sbin/reboot '0 tryboot'" > /dev/null 2>&1
+  else systemd-run --on-active=15 --unit=zetha-grafica-700-indietro /bin/sh -c "sync; /sbin/reboot" > /dev/null 2>&1; fi
+}
+grafica700_riga() { # la riga di stato.txt
+  _gc=$(g7_config); [ -n "$_gc" ] || return 0
+  case "$(g7_stato)" in
+    fatto) _gs="700 MHz fissi (provata da sola)";; gia) _gs="700 MHz fissi (c'erano gia')";; prova*) _gs="in prova ($(sed -n 2p "$G7"))";;
+    no) _gs="resta a 500 MHz: $(sed -n 2p "$G7")";; tolto) _gs="resta a 500 MHz: righe tolte a mano, non le rimetto";;
+    non-adatta) _gs="resta a 500 MHz: $(sed -n 2p "$G7")";; *) _gs="non ancora provata";; esac
+  echo "grafica: $_gs; adesso v3d_freq $(g7_v3d || echo '?'), rallentamenti $(g7_throttled)"
+}
+grafica700_esito() { # all'inizio di ogni controllo, anche senza rete: com'e' andata l'accensione di prova
+  _gc=$(g7_config); [ -n "$_gc" ] || return 0
+  _gt=$(g7_tryboot); _gbt=$(dirname "$_gc")/tryboot.txt
+  case "$(g7_stato)" in
+    prova*) ;;
+    fatto|gia) if ! g7_blocco "$_gc"; then g7_scrivi tolto "righe tolte a mano da config.txt"; rap "GRAFICA: le righe dei 700 MHz sono state tolte a mano da $_gc: resta a 500 e non le rimetto"; EVENTO=1; fi; return 0 ;;
+    *) return 0 ;;
+  esac
+  _gn=$(sed -n 1p "$G7" | cut -d' ' -f2 | tr -cd '0-9'); _gn=${_gn:-1}
+  if [ "$_gt" = 1 ]; then                               # siamo nell'accensione di prova: e' partita
+    _gv=$(g7_v3d); _gth=$(g7_throttled); _gg=$(g7_gradi); _ge=$(g7_errori_scheda)
+    _gm=""
+    [ "$_gv" = 700 ] || _gm="la grafica non e' a 700 (v3d_freq ${_gv:-?})"
+    case "$_gth" in 0x0|0) ;; *) _gm="${_gm:+$_gm; }il firmware segnala rallentamenti o alimentazione debole ($_gth)";; esac
+    [ -n "$_gg" ] && [ "$_gg" -ge 80 ] && _gm="${_gm:+$_gm; }troppo calda ($_gg gradi)"
+    [ -n "$_ge" ] && _gm="${_gm:+$_gm; }errori della scheda grafica: $(echo "$_ge" | head -1 | cut -c1-80)"
+    servizio_attivo || _gm="${_gm:+$_gm; }il carosello non e' acceso"
+    if [ -z "$_gm" ]; then
+      [ -f "$(dirname "$_gc")/config.txt.prima-overclock" ] || cp -p "$_gc" "$(dirname "$_gc")/config.txt.prima-overclock" 2>/dev/null
+      cp -p "$_gc" "$_gc.nuovo" 2>/dev/null && printf '\n[all]\n# ZETHA overclock fisso (aggiornatore %s, %s, provato con una accensione): grafica 500 -> 700 MHz, tensione +50 mV sopra la regolazione automatica.\n# Per tornare indietro: cancellare da questa riga fino a FINE (anche dal PC, aprendo la SD), oppure rimettere config.txt.prima-overclock.\nv3d_freq=700\nover_voltage_delta=50000\n# FINE ZETHA overclock fisso\n' "$VERSIONE_AGG" "$(date +%d/%m/%Y)" >> "$_gc.nuovo" \
+        && cmp -s "$_gc" "$(head -n "$(wc -l < "$_gc")" "$_gc.nuovo" > "$_gc.testa"; echo "$_gc.testa")" && mv -f "$_gc.nuovo" "$_gc"
+      _gok=$?; rm -f "$_gc.nuovo" "$_gc.testa" "$_gbt"; sync
+      if [ $_gok = 0 ] && g7_blocco "$_gc"; then
+        g7_scrivi fatto "partita a 700 alla prova $_gn, $_gth, ${_gg:-?} gradi"
+        rap "GRAFICA A 700 MHz: l'accensione di prova e' andata bene (grafica 700, rallentamenti $_gth, ${_gg:-?} gradi, carosello acceso). Righe scritte in fondo a $_gc, copia di prima in config.txt.prima-overclock: da ora la console va sempre a 700"
+      else g7_scrivi no "errore scrivendo config.txt"; rap "ERRORE grafica: non sono riuscito a scrivere $_gc: resta a 500"; fi
+    else
+      rm -f "$_gbt"; sync
+      g7_scrivi no "prova $_gn: $_gm"
+      rap "GRAFICA: l'accensione di prova a 700 MHz e' partita ma non va bene ($_gm): resta a 500 MHz, non riprovo"
+      [ -z "$(gioco_aperto)" ] && g7_riavvia normale && rap "GRAFICA: riavvio normale fra 15 secondi (torna a 500)"
+    fi
+    EVENTO=1; return 0
+  fi
+  if [ -z "$_gt" ]; then rm -f "$_gbt"; sync; g7_scrivi non-adatta "il firmware di questa Pi non fa l'accensione di prova (tryboot)"; rap "GRAFICA: il firmware di questa Pi non fa l'accensione di prova: resta a 500 MHz"; EVENTO=1; return 0; fi
+  # accensione normale con una prova in corso: la prova non e' arrivata fin qui (non partita, o spenta prima del controllo)
+  rm -f "$_gbt"; sync
+  if [ "$_gn" -ge "$G7_TENTATIVI" ]; then
+    g7_scrivi no "$_gn accensioni di prova non arrivate al controllo"
+    rap "GRAFICA: anche la prova $_gn a 700 MHz non e' arrivata al controllo (non partita, o spenta prima): questa Pi resta a 500 MHz, non riprovo"
+  else
+    g7_scrivi "fallita $_gn" "prova $_gn non arrivata al controllo"
+    rap "GRAFICA: la prova $_gn a 700 MHz non e' arrivata al controllo (non partita, o spenta prima): ci riprovo una volta, a console ferma"
+  fi
+  EVENTO=1
+}
+grafica700_prova() { # in fondo a un controllo: se e' il momento, scrive tryboot.txt e riavvia per la prova
+  [ "$SIS" = 1 ] || return 0
+  _gc=$(g7_config); [ -n "$_gc" ] || return 0
+  _gs=$(g7_stato)
+  case "$_gs" in ""|"fallita "*) ;; *) return 0;; esac
+  if g7_blocco "$_gc"; then g7_scrivi gia "le righe ZETHA c'erano gia' in config.txt"; rap "GRAFICA: config.txt ha gia' le righe dei 700 MHz: niente da fare"; EVENTO=1; return 0; fi
+  _gmn=$(g7_mano "$_gc")
+  if [ -n "$_gmn" ]; then g7_scrivi non-adatta "in config.txt ci sono frequenze scritte a mano ($(echo "$_gmn" | tr '\n' ' ' | cut -c1-60))"; rap "GRAFICA: in $_gc ci sono frequenze o tensioni scritte a mano: non tocco niente, resta com'e'"; EVENTO=1; return 0; fi
+  _gbt=$(dirname "$_gc")/tryboot.txt
+  [ -f "$_gbt" ] && { log "grafica: c'e' gia' un tryboot.txt non mio: non provo"; return 0; }
+  [ "$(g7_tryboot)" = 0 ] || return 0                   # solo da un'accensione normale, e se il firmware sa fare la prova
+  [ "$(g7_v3d)" = 500 ] || return 0                     # solo se adesso e' di serie
+  case "$(g7_throttled)" in 0x0|0) ;; *) return 0;; esac  # alimentazione debole o calda: non provo (riprova al controllo dopo)
+  _gup=$(cut -d. -f1 "${G7_UPTIME:-/proc/uptime}" 2>/dev/null); [ "${_gup:-0}" -ge 900 ] || return 0
+  servizio_attivo || return 0
+  quieto || return 0                                    # solo col carosello fermo da 10 minuti, nessun gioco aperto
+  [ -d "$SEM" ] && return 0
+  _gn=$(echo "$_gs" | cut -d' ' -f2 | tr -cd '0-9'); _gn=$(( ${_gn:-0} + 1 ))
+  { awk '/^# ZETHA overclock fisso/{s=1} !s{print} /^# FINE ZETHA overclock fisso/{s=0}' "$_gc"
+    printf '\n[all]\n# ZETHA prova grafica a 700 MHz (aggiornatore %s): vale solo con reboot "0 tryboot", una accensione.\nv3d_freq=700\nover_voltage_delta=50000\n' "$VERSIONE_AGG"; } > "$_gbt.nuovo" \
+    && mv -f "$_gbt.nuovo" "$_gbt" && sync || { rm -f "$_gbt.nuovo"; log "grafica: tryboot.txt non scritto"; return 0; }
+  g7_scrivi "prova $_gn" "accensione di prova $_gn partita"
+  rap "GRAFICA: provo la grafica a 700 MHz (tensione +50 mV) per una sola accensione: la console si riavvia fra 15 secondi (prova $_gn di $G7_TENTATIVI). Se non riparte, staccare e riattaccare la corrente: torna a 500 da sola"
+  EVENTO=1; g7_riavvia tryboot
+}
+
 # ------------------------------------------------------------------ elenco (stato.txt negli esiti: niente orari, cosi' si vede se cambia)
 elenco() (
   impostazioni
@@ -1303,6 +1441,7 @@ elenco() (
   echo "impostazioni: aggiorna da solo il sistema: $(sino "$SIS"); aggiorna da solo i giochi: $(sino "$GIO")"
   schermo_riga
   pacchetti_riga
+  grafica700_riga
   echo "motore: $(ver_motore_inst 1) (nel ramo $(ver_motore_repo 1))"
   for n in $(gen_numeri); do
     [ "$n" = 1 ] && continue
@@ -1413,6 +1552,7 @@ if [ "$COMANDO" = controlla ]; then
   : > "$RAP"
   [ -d "$REPO/.git" ] || { log "manca $REPO: va lanciato 'inizia'"; exit 1; }
   inizio_giro; conferma_carosello; impostazioni          # 1.0.5: un carosello installato con un gioco aperto
+  grafica700_esito                                      # 2.4.0: com'e' andata l'accensione di prova a 700 MHz
   ora_giusta || { log "ora non ancora sincronizzata: rimando"; conferma; exit 0; }
   scarica_repo || { scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; log "ramo $RAMO non raggiungibile"; conferma; exit 0; }
   dopo_il_ramo
@@ -1480,6 +1620,7 @@ if [ "$COMANDO" = controlla ]; then
   [ -n "$RILANCIA" ] || schermo_come_giochi          # 1.0.3: una volta sola per console
   [ -n "$RILANCIA" ] || schermo_segue_impostazione   # 2.2.0: a ogni controllo, 720 o 1080 come il carosello
   [ -n "$RILANCIA" ] || pacchetti_sistema            # 1.3.0: i pacchetti di sistema dell'elenco nel ramo, se mancano
+  [ -n "$RILANCIA" ] || grafica700_prova             # 2.4.0: la grafica a 700 MHz, provata con una sola accensione
   E=""; [ -n "$FATTI" ] && E="installati: ${FATTI#, }"; [ -n "$ERRORI" ] && E="$E${E:+; }errori: ${ERRORI#, }"
   [ -n "$RIMANDATI" ] && E="$E${E:+; }rimandati: ${RIMANDATI#, }"; [ -n "$SPENTI" ] && E="$E${E:+; }da installare a mano: ${SPENTI#, }"
   [ -n "$ATTESA" ] && E="$E${E:+; }in attesa del motore: ${ATTESA#, }"; [ -n "$NONAPP" ] && E="$E${E:+; }non approvati: ${NONAPP#, }"
