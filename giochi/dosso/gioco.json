@@ -1,11 +1,11 @@
 {
   "id": "dosso",
   "titolo": "DOSSO",
-  "versione": "0.16.0",
+  "versione": "0.16.1",
   "contratto": "nativo-1",
   "avvio": "dosso",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.54.0",
+  "motore_minimo": "2.55.0",
   "giocatori": [1, 2],
   "insieme": 2,
   "descrizione": "Motocross con i salti: gara singola, sfida a due, campionati Trofeo dei Sei Fondi e Supercross delle Arene, 12 piste, 8 moto",
