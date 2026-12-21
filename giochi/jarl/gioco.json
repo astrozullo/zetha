@@ -1,7 +1,7 @@
 {
   "id": "jarl",
   "titolo": "JARL",
-  "versione": "0.1.1",
+  "versione": "0.3.1",
   "contratto": "nativo-1",
   "avvio": "jarl",
   "nato": "2026-11-10",
@@ -9,11 +9,11 @@
     1
   ],
   "insieme": 1,
-  "descrizione": "Una saga vichinga: Ulfar il fabbro o Sigrid la scudiera contro i predoni di Grimkel il Nero, in 10 livelli di platform a blocchi.",
+  "descrizione": "Una saga vichinga: Ulfar il fabbro o Sigrid la scudiera contro i predoni di Grimkel il Nero, in 10 livelli a blocchi.",
   "genere": "azione",
   "categoria": "Azione",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.40.0",
+  "motore_minimo": "2.48.0",
   "copertina": "dati/copertina.png",
   "copertina_scena": true,
   "copertina_come": "prove/copione-copertina.txt",
