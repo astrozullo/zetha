@@ -38,10 +38,12 @@ Con la scheda completa:
 Con tutte e due:
 
 - **La scheda diventa una ZETHA** e non si può usare per altro. Il Raspberry Pi invece resta libero: togli la scheda e torna quello di prima.
+- **La grafica va a 700 MHz.** ZETHA porta la grafica del Raspberry Pi 4 da 500 a 700 MHz (overclock), perché i giochi sono fatti e misurati così. Prima prova: una volta sola, nei primi giorni e solo quando la console è ferma sul menu, si riavvia da sola a 700. Se riparte bene li tiene; se lo schermo resta nero, stacca e riattacca la corrente: torna a 500, e ci riprova al massimo un'altra volta. Per questo **servono i dissipatori**, meglio un case con ventola. Dettagli più sotto, in *La grafica a 700 MHz*.
 
 ## Cosa serve
 
 - **Un Raspberry Pi 4** col suo alimentatore. Provata sul modello da 1 GB; Raspberry Pi 5 e modelli più vecchi no.
+- **I dissipatori sul Raspberry Pi**, meglio ancora un case con ventola: la grafica lavora a 700 MHz. Con un case con ventola, nelle nostre prove, la Pi è rimasta sotto i 50 °C.
 - **Una scheda microSD da 8 a 32 GB, vuota** (viene cancellata). Provata con una da 16 GB.
 - Una TV col cavo HDMI e **un pad** (joypad).
 - Solo con la scheda leggera: un cavo di rete verso il modem di casa.
@@ -81,10 +83,27 @@ I giochi "in prova" si possono già giocare, ma possono ancora cambiare.
 </details>
 
 <details>
+<summary><b>La grafica a 700 MHz</b></summary>
+
+Il Raspberry Pi 4 esce di fabbrica con la grafica a 500 MHz. ZETHA la porta a 700 MHz, con 0,05 V di tensione in più sopra la regolazione automatica del chip, che resta accesa. Il processore non si tocca. Tutti i giochi sono provati e misurati così.
+
+- **Prima prova.** Una volta sola, quando la console è accesa da almeno un quarto d'ora ed è ferma sul menu da dieci minuti, si riavvia da sola a 700 MHz per una sola accensione. Se riparte e va tutto bene (grafica a 700, alimentazione che regge, temperatura sotto gli 80 °C, nessun errore della grafica), da lì resta a 700.
+- **Se dopo quel riavvio lo schermo resta nero,** stacca e riattacca la corrente: riparte a 500 come prima. La console ci riprova una seconda volta più avanti; se anche quella non va, quel Raspberry resta a 500 per sempre.
+- **Non prova** se l'alimentatore è debole o la Pi è troppo calda, se hai scritto a mano altre frequenze nel file `config.txt` della scheda, o se hai spento *Impostazioni, Aggiornamenti, Aggiorna da solo il sistema*.
+- **La garanzia resta.** Secondo la [documentazione ufficiale di Raspberry Pi](https://www.raspberrypi.com/documentation/computers/config_txt.html), il segno permanente dell'overclock nel chip scatta solo con l'opzione `force_turbo` insieme a una tensione aumentata. ZETHA `force_turbo` non lo usa.
+- **Si protegge da sola.** Sopra gli 85 °C, o se l'alimentatore non basta, il chip torna da solo alle frequenze di fabbrica.
+- **Per tornare a 500:** apri la scheda nel computer, file `config.txt`, e cancella le righe da `# ZETHA overclock fisso` a `# FINE ZETHA overclock fisso`. La console non le rimette.
+
+Servono almeno i dissipatori; meglio un case con ventola.
+
+</details>
+
+<details>
 <summary><b>Se qualcosa non va</b></summary>
 
 - **Lo schermo resta nero dall'inizio.** I file sono finiti dentro una cartella invece che direttamente sulla scheda, oppure la scheda non è formattata FAT32. Le schede fino a 32 GB lo sono già quando si comprano. Nel computer: tasto destro sulla scheda, Formatta, FAT32.
 - **Compare "ZETHA NON E' STATA INSTALLATA".** Fai quello che dice lo schermo: di solito basta copiare di nuovo i file.
+- **Dopo un riavvio fatto da sola, lo schermo resta nero.** È la prova della grafica a 700 MHz andata male: stacca e riattacca la corrente, riparte a 500.
 - **Resta ferma su "Aspetto la rete".** Collega il cavo di rete verso il modem: va avanti da sola.
 - **Si può sempre ricominciare:** formatta la scheda nel computer e copia di nuovo i file. Una scheda che è già stata una ZETHA nel computer sembra piccolissima (mezzo GB): per la scheda leggera basta così; per la scheda completa va prima riportata intera con un programma per formattare le schede.
 
