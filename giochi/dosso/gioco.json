@@ -1,9 +1,11 @@
 {
   "id": "dosso",
   "titolo": "DOSSO",
-  "versione": "0.16.1",
+  "versione": "0.16.2",
   "contratto": "nativo-1",
   "avvio": "dosso",
+  "novita": "Copertina nuova",
+  "novita_versione": "0.16.2",
   "livello_minimo": "zetha",
   "motore_minimo": "2.55.0",
   "giocatori": [1, 2],
@@ -13,8 +15,8 @@
   "categoria": "Sport",
   "genere": "motocross",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco dosso (giochi/dosso/prove/copione-copertina.txt)",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "nato": "",
   "note": ""
 }

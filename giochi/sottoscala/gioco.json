@@ -1,9 +1,11 @@
 {
   "id": "sottoscala",
   "titolo": "SOTTOSCALA",
-  "versione": "0.26.1",
+  "versione": "0.26.2",
   "contratto": "nativo-1",
   "avvio": "sottoscala",
+  "novita": "Copertina nuova",
+  "novita_versione": "0.26.2",
   "giocatori": [
     1
   ],
@@ -11,8 +13,8 @@
   "descrizione": "Una villa nella nebbia, una torcia. Le carte dicono sei stanze, tu ne conti cinque. Serve il joystick analogico. Vietato ai minori di 18 anni",
   "genere": "horror",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh giochi/sottoscala/prove/copertina.sh /tmp/banco (copione-copertina.txt, parola PULITO 1)",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "nato": "2026-11-18",
   "livello_minimo": "zetha",
   "motore_minimo": "2.40.0",

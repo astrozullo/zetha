@@ -1,11 +1,11 @@
 {
   "id": "eclisse",
   "titolo": "ECLISSE",
-  "versione": "1.2.8",
-  "novita": "Nel Versus contro un amico il giocatore 2 entra premendo START sul suo pad",
-  "novita_versione": "1.2.8",
+  "versione": "1.2.10",
   "contratto": "nativo-1",
   "avvio": "eclisse",
+  "novita": "La livrea Fuoco blu di Magma ora arde davvero di blu. Copertina nuova",
+  "novita_versione": "1.2.10",
   "livello_minimo": "zetha",
   "motore_minimo": "2.55.0",
   "giocatori": [
@@ -17,8 +17,8 @@
   "categoria": "Picchiaduro",
   "genere": "lotta",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco eclisse (giochi/eclisse/prove/copione-copertina.txt)",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "nato": "2026-11-21",
   "note": "nato: data indicativa detta da Andrea l'11/12/2026 (circa 20 giorni prima; la prima edizione era per la console a browser)"
 }
