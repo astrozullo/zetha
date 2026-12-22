@@ -1,3 +1,3 @@
 # Questo repo e' fatto di pezzi gia' compilati (aggiorna/riempi-console.sh 2.0.0 di zetha_nativa): nessun sorgente.
 fabbrica=0.3.0
-commit=77227bf8b3170c866c4b8600be3e4adad94f9dc4
+commit=b7e74d142c1e1243a1781e0c237dacc64607b688
