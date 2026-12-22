@@ -1,11 +1,11 @@
 {
   "id": "biella",
   "titolo": "BIELLA WORKS",
-  "versione": "0.31.0",
+  "versione": "0.32.0",
   "contratto": "nativo-1",
   "avvio": "biella",
-  "novita": "Il garage è più vero: scrivania, tavoli, macchine e oggetti hanno gli spigoli smussati, non più taglienti.",
-  "novita_versione": "0.31.0",
+  "novita": "Cinque trofei: la prima consegna, tre stelle alla tirata, il primo brevetto, una gara vinta e cento anni di ditta.",
+  "novita_versione": "0.32.0",
   "giocatori": [
     1
   ],
