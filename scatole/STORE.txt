@@ -7,7 +7,6 @@ biliardo finito
 invertigo finito
 eclisse finito
 sottoscala finito
-faglia prova
 strati prova
 scintilla prova
 biella prova
@@ -15,3 +14,4 @@ jarl prova
 lulu prova
 tennis prova
 supermauro finito
+faglia finito
