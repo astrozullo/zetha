@@ -1,7 +1,17 @@
 #!/bin/sh
-# zetha-aggiorna.sh 2.4.0 (21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
+# zetha-aggiorna.sh 2.5.0 (21/12/2026; 2.4.0 del 21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
 # La riga qui sotto la leggono il carosello e gli installatori: resta nelle prime righe, scritta cosi'.
-VERSIONE_AGG=2.4.0
+VERSIONE_AGG=2.5.0
+# 2.5.0 (21/12/2026; Andrea: "la ZETHA in accensione impiega un po' troppo", e il 21/12 "Si" alle due modifiche dell'avvio):
+#   1. LA CONSOLE NON ASPETTA PIU' LA RETE (avvio_senza_rete). La riga After= di zetha-nativa.service diceva
+#      systemd-user-sessions.service, che parte dopo network.target, cioe' dopo NetworkManager: MISURATO sulla Pi 4 il 21/12,
+#      pronta a 5,4 s dall'inizio dei programmi, partita a 7,9. Al carosello la rete non serve. Si toglie solo se la riga e'
+#      esattamente quella degli installatori, se "Aggiorna da solo il sistema" e' acceso e se il carosello installato e'
+#      almeno il 1.6.0 (che aspetta la scheda e la TV: partendo prima potrebbe trovarle non ancora pronte). Copia di prima in
+#      aggiorna/zetha-nativa.service.prima; vale dalla prossima accensione, non si riavvia niente.
+#   2. MENTRE IL CAROSELLO ASPETTA LA TV (aspetta_tv: file /run/zetha/aspetta-tv, carosello 1.6.0) il carosello non si cambia e
+#      non si giudica, e la prova dei 700 MHz non si fa e non si decide: senza schermo sembrerebbero tutti guasti.
+#   Banco: prove/aggiorna/prova-avvio-senza-rete.sh.
 # 2.4.0 (21/12/2026; Andrea, dopo aver letto nella scheda tecnica che le console del negozio restano di serie: "Dobbiamo per forza
 # andare a 700 pero'. Si puo' se lo diciamo?"; dissipatori obbligatori, ventola consigliata): LA GRAFICA A 700 MHz SU TUTTE LE
 # CONSOLE, COME SULLA PI DI ANDREA DAL 15/12 (v3d_freq=700 + over_voltage_delta=50000), CON UNA PROVA DI UNA SOLA ACCENSIONE.
@@ -260,6 +270,8 @@ SCHERMO_VIDEO_1080="video=HDMI-A-1:1920x1080@50 video=HDMI-A-2:1920x1080@50"   #
 SCHERMO_AVVIO=$A/schermo-avvio.txt                    # 2.2.0: com'e' andata l'ultima volta
 DRM=${AGG_DRM-/sys/class/drm}                         # 2.2.0: le prese HDMI e i loro formati
 [ -n "$BANCO" ] && DRM=${AGG_DRM-}
+SERVIZIO=${AGG_SERVIZIO-/etc/systemd/system/zetha-nativa.service}      # 2.5.0: il servizio della console
+[ -n "$BANCO" ] && SERVIZIO=${AGG_SERVIZIO-}
 CONSOLE_JSON=$BASE/salvataggi/launcher/console.json   # 2.2.0: "schermo":1080 = carosello e giochi a 1080p
 # 1.3.0, pacchetti di sistema. Al banco AGG_APT e AGG_DPKGQ fanno da apt-get e dpkg-query; senza, al banco non tocca niente.
 APT=${AGG_APT-apt-get}
@@ -552,9 +564,13 @@ servizio_attivo() { [ -n "$BANCO" ] && { [ -z "$AGG_SERVIZIO_CADUTO" ]; return; 
 servizio_caduto() { [ -n "$BANCO" ] && { [ -n "$AGG_SERVIZIO_CADUTO" ]; return; }; systemctl is-failed -q zetha-nativa; }   # 1.0.5: caduto, non fermato apposta
 quieto() { # il carosello e' sullo schermo e nessuno lo tocca da QUIETE secondi
   [ "$(avviatore)" = launcher ] || return 1
+  aspetta_tv && return 1                                # 2.5.0
   _a=$(date +%s); _t1=$(stat -c %Y "$RUN/tocco" 2>/dev/null || echo 0); _t2=$(stat -c %Y "$RUN/stato" 2>/dev/null || echo 0)
   [ "$_t1" -gt "$_t2" ] && _t2=$_t1
   [ $((_a - _t2)) -ge "$QUIETE" ]
+}
+aspetta_tv() { # 2.5.0: il carosello e' acceso ma aspetta che la TV si faccia vedere
+  [ -f "$RUN/aspetta-tv" ] || return 1; _tp=$(tr -cd '0-9' < "$RUN/aspetta-tv"); [ -n "$_tp" ] && kill -0 "$_tp" 2>/dev/null
 }
 ora_giusta() { [ -n "$BANCO" ] && return 0; [ "$(timedatectl show -p NTPSynchronized --value 2>/dev/null)" = yes ]; }
 
@@ -882,6 +898,7 @@ conferma_carosello() { # 1.0.5: il carosello installato con un gioco aperto e' p
   _cn=$(sed -n 's/^nuova=//p' "$DACONF" | head -1)
   [ "$(ver_carosello_inst)" = "$_cn" ] || { rm -f "$DACONF"; return 0; }       # nel frattempo e' cambiato: niente da guardare
   [ -n "$(gioco_aperto)" ] && { log "carosello $_cn da confermare: c'e' ancora un gioco aperto"; return 0; }
+  aspetta_tv && { log "carosello $_cn da confermare: aspetta la TV"; return 0; }      # 2.5.0
   if servizio_attivo; then
     _i=0
     while :; do
@@ -904,6 +921,7 @@ installa_carosello() { # <modo>
   CPRONTO=""; CCOME="compilato in"; if carosello_pronto; then CPRONTO=1; CCOME="gia' compilato, installato in"; fi      # 2.0.0
   for f in $([ -n "$CPRONTO" ] && echo launcher/launcher || echo "lib/libraylib.a include/raylib.h launcher/launcher"); do [ -e "$BASE/$f" ] || { rap "ERRORE carosello $nuova: sulla console manca $BASE/$f"; return 1; }; done
   servizio_attivo || { rap "RIMANDATO carosello $nuova: la console nativa non e' accesa (forse c'e' una prova dal PC)"; return 2; }
+  aspetta_tv && { rap "RIMANDATO carosello $nuova: la console aspetta la TV"; return 2; }      # 2.5.0
   if [ "$1" = auto ]; then quieto || { rap "RIMANDATO carosello $nuova: qualcuno sta usando la console"; return 2; }; fi
   L=$A/lavoro/carosello; rm -rf "$L"; mkdir -p "$L"
   T0=$(date +%s)
@@ -1231,6 +1249,22 @@ schermo_come_giochi() { # una volta sola per console: vedi in cima, 1.0.3
   EVENTO=1
 }
 
+# ------------------------------------------------------------------ 2.5.0: la console non aspetta la rete
+avvio_senza_rete() {
+  [ "$SIS" = 1 ] || return 0
+  [ -n "$SERVIZIO" ] && [ -f "$SERVIZIO" ] && [ ! -L "$SERVIZIO" ] || return 0
+  _rv='After=systemd-user-sessions.service sound.target'
+  [ "$(grep -c '^After=' "$SERVIZIO")" = 1 ] && grep -qx "$_rv" "$SERVIZIO" || return 0      # gia' fatto, o scritto a mano
+  _rc=$(ver_carosello_inst); [ -n "$_rc" ] && ! maggiore 1.6.0 "$_rc" || return 0
+  cp -p "$SERVIZIO" "$A/zetha-nativa.service.prima" 2>/dev/null || return 0
+  if cp -p "$SERVIZIO" "$SERVIZIO.nuovo" && sed "s/^$_rv\$/After=sound.target/" "$A/zetha-nativa.service.prima" > "$SERVIZIO.nuovo" \
+     && [ "$(grep -c . "$SERVIZIO.nuovo")" = "$(grep -c . "$SERVIZIO")" ] && grep -qx 'After=sound.target' "$SERVIZIO.nuovo" && grep -q '^ExecStart=' "$SERVIZIO.nuovo" \
+     && sync && mv -f "$SERVIZIO.nuovo" "$SERVIZIO"; then
+    sync; [ -n "$BANCO" ] || systemctl daemon-reload 2>/dev/null
+    rap "ACCENSIONE: la console non aspetta piu' la rete per partire ($SERVIZIO; copia di prima in aggiorna/zetha-nativa.service.prima). VALE DALLA PROSSIMA ACCENSIONE (non riavvio io)"
+  else rm -f "$SERVIZIO.nuovo"; rap "ERRORE accensione: $SERVIZIO non cambiato: resta com'era"; fi
+  EVENTO=1
+}
 # ------------------------------------------------------------------ 2.2.0: lo schermo di avvio segue l'impostazione
 tv_ha_1080() { # vero se una presa HDMI collegata dice di avere 1920x1080 (il refresh qui non si legge: il regista lo ricontrolla)
   [ -n "$DRM" ] && [ -d "$DRM" ] || return 1
@@ -1371,6 +1405,7 @@ grafica700_esito() { # all'inizio di ogni controllo, anche senza rete: com'e' an
   esac
   _gn=$(sed -n 1p "$G7" | cut -d' ' -f2 | tr -cd '0-9'); _gn=${_gn:-1}
   if [ "$_gt" = 1 ]; then                               # siamo nell'accensione di prova: e' partita
+    aspetta_tv && { log "grafica: prova in corso, ma la console aspetta la TV: decido quando c'e'"; return 0; }      # 2.5.0
     _gv=$(g7_v3d); _gth=$(g7_throttled); _gg=$(g7_gradi); _ge=$(g7_errori_scheda)
     _gm=""
     [ "$_gv" = 700 ] || _gm="la grafica non e' a 700 (v3d_freq ${_gv:-?})"
@@ -1619,6 +1654,7 @@ if [ "$COMANDO" = controlla ]; then
   lascia_sem
   [ -n "$RILANCIA" ] || schermo_come_giochi          # 1.0.3: una volta sola per console
   [ -n "$RILANCIA" ] || schermo_segue_impostazione   # 2.2.0: a ogni controllo, 720 o 1080 come il carosello
+  [ -n "$RILANCIA" ] || avvio_senza_rete             # 2.5.0: una volta sola per console
   [ -n "$RILANCIA" ] || pacchetti_sistema            # 1.3.0: i pacchetti di sistema dell'elenco nel ramo, se mancano
   [ -n "$RILANCIA" ] || grafica700_prova             # 2.4.0: la grafica a 700 MHz, provata con una sola accensione
   E=""; [ -n "$FATTI" ] && E="installati: ${FATTI#, }"; [ -n "$ERRORI" ] && E="$E${E:+; }errori: ${ERRORI#, }"

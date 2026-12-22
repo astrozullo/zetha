@@ -1,21 +1,23 @@
 {
   "id": "supermauro",
   "titolo": "SUPER MAURO",
-  "versione": "0.4.2",
+  "versione": "1.0.1",
   "contratto": "nativo-1",
   "avvio": "supermauro",
+  "novita": "La storia comincia dalla festa della vendemmia, coi dialoghi scritti, e dal menu si riguardano le scene. Sette livelli piu' lunghi e vari: piattaforme che si muovono, tappi a molla, assi che cedono e ventuno grappoli d'oro nascosti. C'e' la modalita' facile per i piu' piccoli, con livelli tutti suoi. La partita si salva da sola, a meta' livello c'e' la bandierina, i livelli gia' aperti si rigiocano dal menu e il joystick vibra.",
+  "novita_versione": "1.0.1",
   "nato": "2026-12-15",
   "giocatori": [
     1
   ],
   "insieme": 1,
-  "descrizione": "Platform in 2D: sette livelli per salvare Josip dall'alieno, con il negozio e una corsa in kart.",
+  "descrizione": "Platform in 2D: l'alieno ha rapito Bruna, la moglie di Mauro. Sette livelli, il negozio e una corsa in kart.",
   "genere": "platform",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco supermauro (prove/copione-copertina.txt, parola PULITO 1)",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "livello_minimo": "zetha",
   "motore_minimo": "2.40.0",
   "categoria": "Arcade",
-  "note": "Portato dal gioco per telefono di Andrea (SuperMauro 6.8, WebView): stesse forme e stessi numeri, aspetto nuovo di Mauro, una moneta vale 1 ovunque. Grafica disegnata dal codice, effetti e voci fatti da prove/suoni.py, colonna sonora (8 brani) scritta e suonata da prove/colonna.py: nessun file preso da fuori."
+  "note": "Portato dal gioco per telefono di Andrea (SuperMauro 6.8, WebView): stessi numeri della fisica, stessa storia, aspetto nuovo di Mauro, livelli arricchiti nella 1.0.0, una moneta vale 1 ovunque. Grafica disegnata dal codice, effetti e voci fatti da prove/suoni.py, colonna sonora (8 brani) scritta e suonata da prove/colonna.py: nessun file preso da fuori."
 }

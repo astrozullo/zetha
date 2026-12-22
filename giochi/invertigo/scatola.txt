@@ -1,6 +1,6 @@
 formato=1
 gioco=invertigo
 versione=0.14.1
-sha256=84e7bd2fede64b081e0237baa8b1fc3d257e86a0ff9ea61f147accd3d6cc0781
+sha256=ea869109fd828c6a6ecd297c306b6f6ff34e04e9ee630ea4cf8a009fa594caf2
 aventi=9000
 dati=chiusi

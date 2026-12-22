@@ -30,7 +30,6 @@ testo=Polvere, fango, ghiaia e il cronometro che corre. Otto auto e quattordici 
 testo=Novanta meraviglie del mondo, nascoste dietro un muro di mattoni. Aiuta Scintilla a fare il giro del mondo in trenta tappe: rompi i mattoni e scopri le foto dell'Atlante, dal Colosseo al Fuji. Tre difficoltà, anche in due.
 
 [sottoscala]
-analogico=si
 eta=18
 testo=Una villa abbandonata da demolire, una notte per prendere delle misure. Novembre 1996, nebbia: appena entri salta la corrente. Le carte del catasto dicono sei stanze al piano terra, tu ne conti cinque. La casa è ferma al 1974: la tavola è ancora apparecchiata per quattro, ma un posto ha solo un cucchiaio di legno. Prendi le misure, leggi le carte e arriva all'alba.
 
@@ -38,7 +37,7 @@ testo=Una villa abbandonata da demolire, una notte per prendere delle misure. No
 testo=Le tessere aspettano in silenzio, impilate a strati. Libera quelle uguali, una coppia alla volta, finché il tavolo non è vuoto: nessuna mescola, tre modalità.
 
 [supermauro]
-testo=Josip è stato rapito da un alieno, e tocca a Mauro. Sette livelli in 2D, ognuno con la sua musica, passaggi segreti, il negozio e una corsa in kart per riportare a casa l'amico.
+testo=Un alieno ha rapito Bruna, la moglie di Mauro, e Mauro parte a riprendersela. Sette livelli in 2D, ognuno con la sua musica, passaggi segreti, il negozio, una corsa in kart e l'amico Josip, che ogni tanto passa a dare una mano a colpi di bottiglia.
 
 [tennis]
 testo=Una racchetta e una carriera intera davanti. Crei il tuo tennista e lo porti fino al ritiro: allenamenti, tornei, classifica, sponsor, procuratore, interviste e rivalità. Terra, erba e cemento, punteggio vero, e sei campioni del passato da sfidare.

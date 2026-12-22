@@ -1,6 +1,6 @@
 formato=1
 gioco=lulu
 versione=0.6.1
-sha256=5a0914ed61c8898b4e07b08a225960ddc84e3d457b8818d72f56c7b0d0d9d76a
+sha256=38c3bac7bf7508fd3983a3aca22c45bc1744137a6799c188c2e401aa5fc74b31
 aventi=9000
 dati=chiusi

@@ -1,6 +1,6 @@
 formato=1
 gioco=strati
 versione=0.4.3
-sha256=7bb1da7f88a243d56bd432ff36e750575a8937f1e4ce9e09074823d145089856
+sha256=fe1aa2c08cf2e63fe67be7ebeb9bd83b5405333d2f4b0fb4408779284ecb3b9f
 aventi=9000
 dati=chiusi

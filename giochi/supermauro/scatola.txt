@@ -1,6 +1,6 @@
 formato=1
 gioco=supermauro
-versione=0.4.2
-sha256=23ad01b3071115ba1a7ff09faf1e998222f5edcfedf0ceefc61c54d170219c36
+versione=1.0.1
+sha256=5d0855d32b838afeb868f0d3f49a3c3d33a98399e48c8fba98c8c17ac6271a8c
 aventi=9000
 dati=chiusi
