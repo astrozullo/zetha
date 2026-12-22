@@ -1,13 +1,13 @@
 {
   "id": "polvere",
   "titolo": "POLVERE RALLY",
-  "versione": "1.0.2",
+  "versione": "1.0.5",
   "contratto": "nativo-1",
   "avvio": "polvere",
-  "novita": "Versione 1.0: la voce del commento torna vicina e senza eco, la fanfara non si sovrappone piu' alla musica, gara fluida a 50 fotogrammi anche sulle piste piene di polvere, freno a mano che lascia tornare la coda dolcemente, adesivi degli sponsor, tifosi a bordo strada, auto fantasma nelle prove libere, audio piu' pieno.",
-  "novita_versione": "1.0.2",
+  "novita": "Nelle prove libere l'auto fantasma si accende e si spegne con Y, scegliendo la pista o mentre si gira, e anche dalla pausa. Nella sfida a due il giocatore 2 entra premendo START sul suo pad. Copertina nuova",
+  "novita_versione": "1.0.5",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.54.0",
+  "motore_minimo": "2.55.0",
   "giocatori": [1, 2],
   "insieme": 2,
   "descrizione": "Rally contro 9 avversari, anche in due: 8 auto, 14 piste e 12 prove speciali; gara singola, sfida a due, tre campionati e prove libere",
@@ -15,8 +15,8 @@
   "categoria": "Sport",
   "genere": "rally",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco polvere (giochi/polvere/prove/copione-copertina.txt)",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "nato": "2026-11-13",
   "note": ""
 }

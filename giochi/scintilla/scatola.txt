@@ -1,6 +1,6 @@
 formato=1
 gioco=scintilla
-versione=0.8.1
-sha256=4eb5e35f895540ca6f74c81d742c5d034fda3cf25559520a8ecba68622917ddd
+versione=0.9.1
+sha256=94a74db7142c64bcb529a734a551ce32ad3963c9279df3118b30cbeacb08c8f2
 aventi=9000
 dati=chiusi

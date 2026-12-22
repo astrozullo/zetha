@@ -1,9 +1,11 @@
 {
   "id": "scintilla",
   "titolo": "SCINTILLA",
-  "versione": "0.8.1",
+  "versione": "0.9.1",
   "contratto": "nativo-1",
   "avvio": "scintilla",
+  "novita": "Indovina la meraviglia dietro il muro; direzione del lancio con L1 e R1; suoni, vibrazione e serie; in due il giocatore 2 entra con START. Copertina nuova",
+  "novita_versione": "0.9.1",
   "nato": "2026-11-30",
   "giocatori": [
     1,
@@ -14,9 +16,9 @@
   "genere": "arcade",
   "categoria": "Arcade",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh giochi/scintilla/completa-pacchetto.sh /tmp/banco",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.40.0",
+  "motore_minimo": "2.55.0",
   "note": "Rompi-mattoni classico con la viaggiatrice Scintilla; Atlante con 90 foto CC0 o pubblico dominio."
 }

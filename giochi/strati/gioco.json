@@ -1,21 +1,23 @@
 {
   "id": "strati",
   "titolo": "STRATI",
-  "versione": "0.4.3",
+  "versione": "0.7.1",
   "contratto": "nativo-1",
   "avvio": "strati",
+  "novita": "Un percorso di 24 tavoli in quattro ambienti con tre stelle per tavolo, i numeri sulle tessere cinesi, la rivincita con le stesse tessere, l'aiuto X che non ti fa più bloccare e la partita che si salva da sola. Copertina nuova",
+  "novita_versione": "0.7.1",
   "nato": "2026-11-30",
   "giocatori": [
     1
   ],
   "insieme": 1,
-  "descrizione": "Mahjong Solitaire: libera le tessere uguali su 8 tavoli a strati sfalsati. Nessuna mescola, tre modalità.",
+  "descrizione": "Mahjong Solitaire: libera le tessere uguali lungo un percorso di 24 tavoli a strati. Tre stelle per tavolo, tre modalità, nessuna mescola.",
   "genere": "puzzle",
   "categoria": "Puzzle",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "prove/copione-copertina.txt (PULITO 1)",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "livello_minimo": "zetha",
   "motore_minimo": "2.40.0",
-  "note": "Tavolo dritto, tessere 3D con strati sfalsati a mezza tessera, 8 tavoli scelti in Nuova partita."
+  "note": "Tavolo dritto, tessere 3D con strati sfalsati a mezza tessera, percorso di 24 tavoli con stelle, quattro ambienti."
 }

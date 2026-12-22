@@ -1,10 +1,9 @@
 SUONI DI STRATI
 - click, match, wrong, hint, clear, end: effetti fatti col codice (prove/genera-suoni.py).
-- musica.mp3: dalla 0.4.1 (19/12/2026, Andrea: "Potremmo usare la stessa che c'e' in altri giochi"), copia identica di
-  giochi/golf/dati/audio/musica_menu.mp3 (BIRDIE, Eleven Music sul conto ElevenLabs di Andrea). Gira in ciclo dal menu
+- musica.mp3: dalla 0.4.1 (19/12/2026), copia identica di
+  giochi/golf/dati/audio/musica_menu.mp3 (BIRDIE, Eleven Music sul conto ElevenLabs di chi fa ZETHA). Gira in ciclo dal menu
   al tavolo, volume 0,5; si spegne con Musica nelle impostazioni. Uso nei giochi permesso, chiusa nei dati (dati-chiusi.txt).
-- musica2.mp3, musica3.mp3, musica4.mp3: dalla 0.4.3 (20/12/2026, Andrea: "Abbiamo musiche da usare su elevenlabs. Puoi
-  prelevare qualcosa di tranquillo gia' generato"). Sono le altre tre versioni della stessa musica del menu di BIRDIE (flusso
+- musica2.mp3, musica3.mp3, musica4.mp3: dalla 0.4.3 (20/12/2026). Sono le altre tre versioni della stessa musica del menu di BIRDIE (flusso
   ElevenLabs "Golf Pawky - suoni", nodo musica_menu, Eleven Music v2.5, 07/11/2026, richiesta "Calm instrumental acoustic
   piece, gentle fingerpicked nylon guitar with soft felt piano..."): generazioni nH8Fgh4welmTNKEvhXPi (musica2),
   CpAYPYLiUqnhxUTUfmxW (musica3), vWkkkk40InXNQpyz2jh9 (musica4). musica.mp3 e' la quarta, UR2UNTuAAbPh39sOpHfJ (MISURATO:
