@@ -4,11 +4,13 @@
 
 Scarichi un file, lo copi su una scheda vuota, accendi. Niente programmi da installare, nessun conto da creare.
 
+Come si usa, dal pad agli aggiornamenti: [**Manuale della console (PDF, 17 pagine)**](https://github.com/astrozullo/zetha/raw/main/ZETHA-manuale-console.pdf)
+
 ## Due scelte
 
 | | |
 |:---|:---|
-| **La scheda completa**<br>Non serve internet. Dentro ci sono già il sistema, ZETHA e sei giochi.<br><br>[**Scarica la scheda completa (600 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda-completa.zip) | **La scheda leggera**<br>Serve il cavo di rete. Scarichi meno: ZETHA e i giochi li prende la console da internet, già alle versioni di oggi.<br><br>[**Scarica la scheda leggera (249 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip) |
+| **La scheda completa**<br>Non serve internet. Dentro ci sono già il sistema, ZETHA e sei giochi.<br><br>[**Scarica la scheda completa (630 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda-completa.zip) | **La scheda leggera**<br>Serve il cavo di rete. Scarichi meno: ZETHA e i giochi li prende la console da internet, già alle versioni di oggi.<br><br>[**Scarica la scheda leggera (249 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda.zip) |
 
 ## Tre mosse
 
@@ -31,7 +33,7 @@ In quattro momenti sembra ferma o rotta. Non lo è: non toccare niente e non sta
 
 Con la scheda completa:
 
-- **I giochi sono sei su quindici:** BIRDIE, DOSSO, ECLISSE, POLVERE RALLY, SOTTOSCALA e STECCA. Gli altri nove si scaricano dal negozio della console, che funziona solo con internet.
+- **I giochi sono sei su quindici:** BIRDIE, DOSSO, ECLISSE, POLVERE RALLY, SOTTOSCALA e STECCA. Gli altri nove si scaricano gratis dalla Ludoteca della console, che funziona solo con internet.
 - **I giochi possono avere piccoli problemi.** Sono fermi al giorno in cui il file è stato fatto: le correzioni uscite dopo non ci sono.
 - **Per aggiornare serve internet.** Anche dopo, quando vuoi: colleghi il cavo di rete oppure scegli il Wi-Fi dal menu (*Impostazioni, Wi-Fi*). Da lì la console si aggiorna da sola.
 
@@ -61,22 +63,28 @@ La console è pensata per il pad ed è provata con questi due modelli. Tutti e d
 
 I link portano ai negozi dove li abbiamo comprati noi: prezzi e disponibilità cambiano, e un negozio può togliere l'articolo.
 
-**E la tastiera?** Una tastiera USB vale come un pad senza levette: frecce per muoversi, Z e X per i due tasti principali, INVIO per START. Va in 13 giochi su 15: in DOSSO, ECLISSE e POLVERE RALLY è sconsigliata (il carosello lo dice), in BIELLA WORKS e TIE-BREAK serve il pad. I tasti si cambiano da *Impostazioni, Joystick*. È una novità ancora da provare su una console vera. Il mouse non si usa.
+**E la tastiera?** Una tastiera USB vale come un pad senza levette, e va in 14 giochi su 15. Frecce per muoversi; A, B, X e Y sono le stesse lettere scritte sullo schermo; Q e W per L1 e R1, 1 e 2 per L2 e R2, INVIO per START, BACKSPACE per SELECT. Si usa anche per scrivere il nome e la password del Wi-Fi. È una novità ancora da provare su una console vera. Il mouse non si usa.
+
+**Quale gioco vuole cosa.** La console lo scrive su ogni gioco, con un'etichetta:
+
+- **Serve il pad analogico** (come il GameSir): SOTTOSCALA.
+- **Meglio col pad analogico:** DOSSO, POLVERE RALLY, SCINTILLA, TIE-BREAK. Si giocano anche col Twin o con la tastiera.
+- **Tastiera o qualsiasi pad:** tutti gli altri.
 
 </details>
 
 <details>
 <summary><b>I quindici giochi</b></summary>
 
-Tutti gratis. I primi sei arrivano da soli, uno alla volta, nei minuti dopo la prima accensione. Gli altri nove si scaricano dal negozio della console, con internet. Con internet la console si aggiorna da sola quando arrivano versioni nuove.
+Tutti gratis. I primi sei arrivano da soli, uno alla volta, nei minuti dopo la prima accensione. Gli altri nove si scaricano dalla Ludoteca della console, con internet. Con internet la console si aggiorna da sola quando arrivano versioni nuove.
 
 | | | |
 |:---:|:---:|:---:|
 | ![BIRDIE](immagini/gioco-golf.jpg)<br>**BIRDIE**<br>Golf 3D, sette percorsi, tre tornei | ![DOSSO](immagini/gioco-dosso.jpg)<br>**DOSSO**<br>Motocross con i salti, anche in due | ![POLVERE RALLY](immagini/gioco-polvere.jpg)<br>**POLVERE RALLY**<br>Rally contro 9 avversari, anche in due |
 | ![STECCA](immagini/gioco-biliardo.jpg)<br>**STECCA**<br>Biliardo, sei tornei, anche in due | ![INVERTIGO](immagini/gioco-invertigo.jpg)<br>**INVERTIGO**<br>Rompicapo: rotola sui muri, 18 livelli | ![ECLISSE](immagini/gioco-eclisse.jpg)<br>**ECLISSE**<br>Picchiaduro 3D, 16 combattenti, anche in due |
-| ![SOTTOSCALA](immagini/gioco-sottoscala.jpg)<br>**SOTTOSCALA**<br>Horror in una villa. Vietato ai minori di 18 anni | ![FAGLIA](immagini/gioco-faglia.jpg)<br>**FAGLIA** (in prova)<br>Rompicapo a blocchi | ![STRATI](immagini/gioco-strati.jpg)<br>**STRATI** (in prova)<br>Mahjong solitario |
-| ![SCINTILLA](immagini/gioco-scintilla.jpg)<br>**SCINTILLA** (in prova)<br>Rompi i mattoni e scopri 90 foto | ![SUPER MAURO](immagini/gioco-supermauro.jpg)<br>**SUPER MAURO** (in prova)<br>Platform in 2D, sette livelli | ![BIELLA WORKS](immagini/gioco-biella.jpg)<br>**BIELLA WORKS** (in prova)<br>Una ditta di motori dal 1901 al 2000 |
-| ![JARL](immagini/gioco-jarl.jpg)<br>**JARL** (in prova)<br>Una saga vichinga in 10 livelli | ![LULÙ](immagini/gioco-lulu.jpg)<br>**LULÙ** (in prova)<br>Un giorno da bassotto in giardino | ![TIE-BREAK](immagini/gioco-tennis.jpg)<br>**TIE-BREAK** (in prova)<br>Tennis con punteggio vero e carriera |
+| ![SOTTOSCALA](immagini/gioco-sottoscala.jpg)<br>**SOTTOSCALA**<br>Horror in una villa. Vietato ai minori di 18 anni | ![FAGLIA](immagini/gioco-faglia.jpg)<br>**FAGLIA**<br>Rompicapo a blocchi, con il terremoto | ![STRATI](immagini/gioco-strati.jpg)<br>**STRATI** (in prova)<br>Mahjong solitario |
+| ![SCINTILLA](immagini/gioco-scintilla.jpg)<br>**SCINTILLA** (in prova)<br>Rompi i mattoni e scopri 90 foto | ![SUPER MAURO](immagini/gioco-supermauro.jpg)<br>**SUPER MAURO**<br>Platform in 2D, sette livelli | ![BIELLA WORKS](immagini/gioco-biella.jpg)<br>**BIELLA WORKS** (in prova)<br>Una ditta di motori dal 1901 al 2000 |
+| ![JARL](immagini/gioco-jarl.jpg)<br>**JARL** (in prova)<br>Una saga vichinga in 10 livelli | ![LULÙ](immagini/gioco-lulu.jpg)<br>**LULÙ** (in prova)<br>Un giorno da bassotto in giardino | ![TIE-BREAK](immagini/gioco-tennis.jpg)<br>**TIE-BREAK** (in prova)<br>Tennis con punteggio vero, contro sei campioni del passato |
 
 I giochi "in prova" si possono già giocare, ma possono ancora cambiare.
 
