@@ -1,6 +1,6 @@
 formato=1
 gioco=faglia
-versione=1.0.2
-sha256=08918e2114966289c9b0b46345853bd7286a24e0d2b3d2e9e3271f6b77ffcd31
+versione=1.0.3
+sha256=a75aa5d74e1125de928e2a5d75d6d39e7fbf17e3bf74f47be29d816081c58646
 aventi=9000
 dati=chiusi

@@ -1,7 +1,7 @@
 {
   "id": "faglia",
   "titolo": "FAGLIA",
-  "versione": "1.0.2",
+  "versione": "1.0.3",
   "contratto": "nativo-1",
   "avvio": "faglia",
   "nato": "2026-11-30",
@@ -18,6 +18,6 @@
   "note": "1.0.0: scossa animata, campo nella roccia, magma al posto della barra dell'energia, menu a una riga, musica, vibrazione. Regole e salvataggi della 0.5.0.",
   "categoria": "Puzzle",
   "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
-  "novita": "Versione 1.0: il terremoto si vede, si sente e fa vibrare il pad, le colonne crollano e le righe in regalo spariscono una per volta. Campo più grande dentro la roccia, menu nuovo, musica. Copertina nuova",
-  "novita_versione": "1.0.2"
+  "novita": "Più musica: otto brani nuovi in partita, in ordine sempre diverso. Si cambia quando il brano finisce, a ogni partita e a ogni faglia",
+  "novita_versione": "1.0.3"
 }

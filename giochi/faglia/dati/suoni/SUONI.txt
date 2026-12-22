@@ -4,7 +4,13 @@ SUONI DI FAGLIA
 - scossa.mp3: 1.0.0, copia identica di giochi/eclisse/dati/effetti/terremoto.mp3.
 - frana.mp3: 1.0.0, copia identica di giochi/drago/dati/suoni/atterra_terra.mp3.
 - musica_menu.mp3: 1.0.0, copia identica di giochi/jarl/dati/suoni/musica_oscura.mp3 (menu, volume 0,50).
-- musica_partita.mp3: 1.0.0, copia identica di giochi/jarl/dati/suoni/musica_fuoco.mp3 (partita, volume 0,34).
+- partita_1 ... partita_8.mp3: 1.0.3, la scaletta della partita (ordine mescolato, volume 0,34), al posto di musica_partita.mp3.
+  Licenza CC0 1.0 (letta sulle pagine itch.io il 17/12/2026), citazione non obbligatoria. Convertiti in mp3 a 112 kbit e portati
+  tutti allo stesso volume (circa -18,4 LUFS), nient'altro.
+    1 CriticalTheme, 2 DragAndDreadTheme, 3 KleptoLindaCavernsA, 4 MeltdownTheme: Not Jam, "Not Jam Music Pack",
+      https://not-jam.itch.io/not-jam-music-pack
+    5 locrian_chipdoom: Not Jam, "Not Jam Music Pack 2", https://not-jam.itch.io/not-jam-music-pack-2
+    6 DRUMMY, 7 Dance of the mechanical rabbits, 8 Firedance: Lunackt, "OmniCreamo", https://lunackt.itch.io/omnicreamo
 Per la 1.0.0 nessuna generazione nuova e nessun credito speso: sono file gia' presenti negli altri giochi di ZETHA, la loro
 provenienza e' scritta nei documenti di quei giochi e in documenti/LICENZE-DI-TERZI.md. Suoni e musiche si chiudono sulla SD
 (dati-chiusi.txt). Il suono vecchio della faglia (quake.mp3) e' stato tolto: non lo usa piu' nessuno.
