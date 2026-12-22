@@ -1,9 +1,11 @@
 {
   "id": "golf",
   "titolo": "BIRDIE",
-  "versione": "0.14.2",
+  "versione": "0.18.0",
   "contratto": "nativo-1",
   "avvio": "birdie",
+  "novita": "Primo tiro guidato: la barra si ferma e ti insegna quando premere. Potenza suggerita corretta",
+  "novita_versione": "0.18.0",
   "livello_minimo": "zetha",
   "motore_minimo": "2.40.0",
   "giocatori": [1],
@@ -12,8 +14,8 @@
   "categoria": "Sport",
   "genere": "sport",
   "copertina": "dati/copertina.png",
-  "copertina_scena": true,
-  "copertina_come": "sh prove/copertine/rifai-copertine.sh /tmp/banco golf (giochi/golf/prove/copione-copertina.txt)",
-  "nato": "",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
+  "nato": "2026-11-12",
   "note": ""
 }
