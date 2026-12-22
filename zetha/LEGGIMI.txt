@@ -1,10 +1,12 @@
-CARTELLA ZETHA SULLA SD (messa da ZETHA-PREPARA-SD.bat)
+CARTELLA ZETHA SULLA SD
 
 Questa SD e' Armbian (Raspberry Pi 4) che al primo avvio diventa una console ZETHA da sola.
 - Al primo avvio il Raspberry lancia primo-avvio.sh (una volta sola): spegne l'accesso con password, prepara il
   passo 2 e riavvia. Com'e' andata: esito-primo-avvio.txt.
 - Dal secondo avvio, col cavo di rete, prepara.sh scarica la console da internet (pezzi gia' compilati) e la
   installa; sullo schermo scrive a che punto e'. Com'e' andata: esito-prepara.txt.
-- Poi parte ZETHA: i giochi di partenza arrivano da soli, gli altri si scaricano dal negozio.
+- Poi parte ZETHA: i giochi di partenza arrivano da soli, gli altri si scaricano dalla Ludoteca.
+zetha-completa.tar e zetha-completa.txt ci sono solo nella scheda completa: sono i programmi di sistema, ZETHA e i giochi
+che altrimenti si scaricano da internet. La console li usa e alla fine li toglie da sola.
 store.der e' la chiave con cui ogni ZETHA apre i giochi dello store: e' uguale per tutti, non e' un segreto.
 Non cancellare questa cartella prima che sullo schermo compaia ZETHA.

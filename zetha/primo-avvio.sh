@@ -1,5 +1,5 @@
 #!/bin/sh
-# primo-avvio.sh 1.1.1 (18/12/2026 sera: tolto l'accesso automatico di root di Armbian; 1.1.0 del 18/12/2026 sera: LO STORE LIBERO, due modi; 1.0.0 del 18/12/2026) - SD ZETHA CHE SI PREPARA DA SOLA,
+# primo-avvio.sh 1.2.0 (18/12/2026 notte: IL WI-FI DELLA PRIMA ACCENSIONE, zetha/wifi.txt; 1.1.1 del 18/12/2026 sera: tolto l'accesso automatico di root di Armbian; 1.1.0 del 18/12/2026 sera: LO STORE LIBERO, due modi; 1.0.0 del 18/12/2026) - SD ZETHA CHE SI PREPARA DA SOLA,
 # PASSO 1 DI 2 (lavoro F del piano "ZETHA per tutti", strada 3 scelta da Andrea il 16/12/2026: "pochi file sulla SD e la Pi
 # scarica il resto al primo avvio").
 #
@@ -33,11 +33,29 @@
 #      con root/1234, che dalla rete non deve funzionare);
 #   5. toglie la password di root ("*": non si entra con nessuna password; con la chiave si') e il segno del primo accesso
 #      di Armbian (/root/.not_logged_in_yet: niente procedura guidata, niente accesso automatico sullo schermo);
+#   5b. (1.2.0) IL WI-FI DELLA PRIMA ACCENSIONE, facoltativo (Andrea, 18/12/2026 20:35: "Serve sempre cavo vero?", "Proviamo").
+#      Se in zetha/wifi.txt qualcuno ha scritto il nome di una rete (righe "nome=", "password=", "paese="), la console si
+#      prepara anche senza cavo. Si usa SOLO quello che l'immagine di Armbian ha gia' (qui non c'e' rete): wpa_supplicant
+#      per entrare nella rete e systemd-networkd per l'indirizzo. Si scrivono:
+#        /root/zetha-sd/wifi-inizio.conf (solo root): il nome della rete in cifre esadecimali e la chiave GIA' calcolata
+#          con wpa_passphrase (64 cifre): cosi' nessun carattere strano del nome o della password puo' rompere il file,
+#          e la password com'e' scritta non resta da nessuna parte;
+#        /usr/local/sbin/zetha-wifi-inizio + zetha-wifi-inizio.service: aspetta la scheda Wi-Fi e lancia wpa_supplicant;
+#        /etc/systemd/network/20-zetha-wifi-inizio.network: l'indirizzo per le schede Wi-Fi (il cavo resta com'e');
+#        /etc/modprobe.d/zetha-wifi-paese.conf: il paese (di serie IT) per i canali radio;
+#        systemd-networkd-wait-online.service.d/10-zetha-wifi.conf: l'avvio non aspetta due minuti il cavo che non c'e'
+#          (basta UNA rete collegata, al massimo 90 secondi).
+#      La password viene TOLTA da wifi.txt (prima ricoperta sul posto, poi il file riscritto): nella parte della scheda
+#      che Windows vede non resta. Quando la console e' pronta prepara.sh passa la rete a NetworkManager (profilo
+#      zetha-wifi, quello della schermata Wi-Fi del carosello) e cancella tutto questo. Se wifi.txt non va bene (password
+#      corta, nome lungo) NON si prepara niente, si dice perche' (anche sulla TV, dal passo 2) e la console va col cavo.
+#      Limiti: reti WPA/WPA2 con password (anche miste WPA2/WPA3) e reti aperte; niente reti solo WPA3, niente reti
+#      nascoste, niente reti aziendali; gli spazi all'inizio e alla fine di nome e password non contano.
 #   6. SEMPRE, anche se qualcosa va storto: toglie da cmdline.txt le parole di systemd.run, cosi' il prossimo avvio e'
 #      normale. Com'e' andata: zetha/esito-primo-avvio.txt (si legge dal PC mettendo la SD nel lettore).
 # Al banco: ZSD_FAT (cartella al posto di /boot/firmware) e ZSD_RADICE (cartella al posto di /), ZSD_CHROOT=1 se la radice e'
 # un sistema intero in cui si puo' entrare con chroot. Esce sempre con 0 (un'uscita diversa per systemd = spegnere la Pi).
-VERSIONE=1.1.1
+VERSIONE=1.2.0
 STORE_N=9000                                                       # 1.1.0: il numero della console dello store nel repo dello store
 FAT=${ZSD_FAT:-/boot/firmware}
 R=${ZSD_RADICE:-}
@@ -55,10 +73,104 @@ pulisci_avvio() { # le parole messe dal .bat in cmdline.txt (una riga sola); il 
   sed -i 's/\r$//; s| systemd\.run=[^ ]*||g; s| systemd\.run_success_action=[^ ]*||g; s| systemd\.run_failure_action=[^ ]*||g; s| systemd\.unit=kernel-command-line\.target||g' "$FAT/cmdline.txt"
   if grep -q 'systemd\.run' "$FAT/cmdline.txt"; then dice "ATTENZIONE: in cmdline.txt e' rimasto systemd.run"; else dice "cmdline.txt rimesso com'era: $(cat "$FAT/cmdline.txt")"; fi
   sync; }
-fine() { pulisci_avvio; [ -n "$ERR" ] && dice "== FINITO CON ERRORI: la SD resta Armbian senza ZETHA (rifare la SD)" || dice "== FATTO: al prossimo avvio la Pi si prepara da sola (serve il cavo di rete)"; sync; }
+fine() { pulisci_avvio
+  if [ -n "$ERR" ]; then dice "== FINITO CON ERRORI: la SD resta Armbian senza ZETHA (rifare la SD)"
+  elif [ -n "$WIFI_OK" ]; then dice "== FATTO: al prossimo avvio la Pi si prepara da sola (col Wi-Fi scritto in wifi.txt, o col cavo di rete)"
+  else dice "== FATTO: al prossimo avvio la Pi si prepara da sola (serve il cavo di rete)"; fi; sync; }
 trap fine EXIT
 mkdir -p "$K"
 echo "== primo-avvio.sh $VERSIONE, $(date '+%d/%m/%Y %H:%M:%S') (l'orologio della Pi senza rete puo' essere indietro)" >> "$E"
+
+# ---- 1.2.0: il Wi-Fi della prima accensione (zetha/wifi.txt) ----
+W=$K/wifi.txt; WD=$R/root/zetha-sd; WIFI_OK=""
+wifi_txt() { # una voce di wifi.txt: quello che c'e' dopo "voce=" (via il segno UTF-8 di Blocco note, i fine riga di Windows, gli spazi intorno)
+  LC_ALL=C sed -e '1s/^\xef\xbb\xbf//' -e 's/\r$//' "$W" | LC_ALL=C sed -n "s/^[ \t]*$1[ \t]*=[ \t]*//Ip" | head -1 | LC_ALL=C sed 's/[ \t]*$//'; }
+wifi_chiave() { # la chiave della rete (64 cifre) da nome e password, col programma del sistema; la password arriva dall'ingresso
+  if [ -n "$ZSD_WPA_PASSPHRASE" ]; then "$ZSD_WPA_PASSPHRASE" "$1"; elif [ -n "$R" ] && [ -n "$ZSD_CHROOT" ]; then chroot "$R" wpa_passphrase "$1"; else wpa_passphrase "$1"; fi; }
+wifi_pulisci() { # la password non deve restare nella parte della scheda che Windows vede: prima ricoperta sul posto, poi il file riscritto senza
+  [ -s "$W" ] || return 0
+  LC_ALL=C sed -e '1s/^\xef\xbb\xbf//' -e 's/\r$//' -e 's/^\([ \t]*[Pp][Aa][Ss][Ss][Ww][Oo][Rr][Dd][ \t]*=\).*$/\1/' -e 's/$/\r/' "$W" > "$WD/wifi-txt.nuovo" 2>/dev/null || return 1
+  head -c "$(wc -c < "$W")" /dev/zero | tr '\000' ' ' | dd of="$W" conv=notrunc 2>/dev/null; sync
+  cat "$WD/wifi-txt.nuovo" > "$W" && rm -f "$WD/wifi-txt.nuovo"; sync
+  ! LC_ALL=C grep -qi '^[[:space:]]*password[[:space:]]*=[[:space:]]*[^[:space:]]' "$W"; }
+wifi_no() { dice "ATTENZIONE: Wi-Fi NON preparato: $*. La console va col cavo di rete (o si rifa' la scheda)"; mkdir -p "$WD"; echo "$*" > "$WD/wifi-inizio-no.txt"
+  rm -f "$WD/wifi-inizio.conf" "$WD/wifi-inizio.txt"; wifi_pulisci || dice "ATTENZIONE: la password NON e' stata tolta da wifi.txt"; }
+wifi_inizio() {
+  [ -f "$W" ] || { dice "Wi-Fi della prima accensione: non chiesto (non c'e' wifi.txt): serve il cavo di rete"; return 0; }
+  mkdir -p "$WD"; rm -f "$WD/wifi-inizio-no.txt"
+  if [ "$(LC_ALL=C tr -d '\000' < "$W" | wc -c)" != "$(wc -c < "$W")" ]; then
+    dice "ATTENZIONE: Wi-Fi NON preparato: wifi.txt e' salvato in un formato che non leggo (Unicode a 16 bit). La console va col cavo di rete"
+    echo "wifi.txt e' salvato in un formato che non leggo" > "$WD/wifi-inizio-no.txt"; : > "$W"; sync; return 0; fi
+  WNOME=$(wifi_txt nome); WPW=$(wifi_txt password); WPAESE=$(wifi_txt paese | LC_ALL=C tr 'a-z' 'A-Z')
+  if [ -z "$WNOME" ]; then
+    [ -z "$WPW" ] || wifi_pulisci || dice "ATTENZIONE: la password NON e' stata tolta da wifi.txt"
+    dice "Wi-Fi della prima accensione: non chiesto (in wifi.txt il nome della rete e' vuoto): serve il cavo di rete"; return 0; fi
+  case "$WPAESE" in [A-Z][A-Z]) ;; *) WPAESE=IT ;; esac
+  WVISTO=$(printf '%s' "$WNOME" | LC_ALL=C tr -c ' -~' '?')          # per le scritte: solo caratteri semplici
+  NB=$(printf '%s' "$WNOME" | wc -c); PB=$(printf '%s' "$WPW" | wc -c)
+  [ "$NB" -le 32 ] || { wifi_no "il nome della rete Wi-Fi e' piu' lungo di 32 caratteri"; return 0; }
+  WHEX=$(printf '%s' "$WNOME" | od -An -v -tx1 | tr -d ' \n')
+  if [ "$PB" -eq 0 ]; then WPSK=""
+  elif [ "$PB" -eq 64 ] && [ -z "$(printf '%s' "$WPW" | LC_ALL=C tr -d '0-9a-fA-F')" ]; then WPSK=$(printf '%s' "$WPW" | LC_ALL=C tr 'A-F' 'a-f')
+  elif [ "$PB" -ge 8 ] && [ "$PB" -le 63 ]; then
+    WPSK=$(printf '%s\n' "$WPW" | wifi_chiave "$WNOME" 2>/dev/null | LC_ALL=C sed -n 's/^[ \t]*psk=\([0-9a-f]\{64\}\)$/\1/p' | head -1)
+    [ "${#WPSK}" -eq 64 ] || { wifi_no "la password del Wi-Fi ha caratteri che non so usare (o manca wpa_passphrase)"; return 0; }
+  else wifi_no "la password del Wi-Fi deve avere da 8 a 63 caratteri (ne ha $PB)"; return 0; fi
+  WPW=""
+  mkdir -p "$R/usr/local/sbin" "$R/etc/systemd/network" "$R/etc/modprobe.d" "$R/etc/systemd/system/systemd-networkd-wait-online.service.d" "$R/etc/systemd/system/multi-user.target.wants"
+  ( umask 077
+    { echo "# ZETHA, il Wi-Fi della prima accensione (primo-avvio.sh $VERSIONE). Lo legge wpa_supplicant (zetha-wifi-inizio.service);"
+      echo "# prepara.sh lo passa a NetworkManager quando la console e' pronta, poi cancella questo file."
+      echo "country=$WPAESE"; echo "network={"; echo "	ssid=$WHEX"
+      if [ -n "$WPSK" ]; then echo "	key_mgmt=WPA-PSK"; echo "	psk=$WPSK"; else echo "	key_mgmt=NONE"; fi
+      echo "}"; } > "$WD/wifi-inizio.conf" ) && [ -s "$WD/wifi-inizio.conf" ] || { wifi_no "non riesco a scrivere dentro il sistema"; return 0; }
+  WPSK=""
+  { echo "NOME=$WVISTO"; echo "PAESE=$WPAESE"; } > "$WD/wifi-inizio.txt"
+  cat > "$R/usr/local/sbin/zetha-wifi-inizio" <<'FINE'
+#!/bin/sh
+# ZETHA: il Wi-Fi della prima accensione (messo da primo-avvio.sh; lo toglie prepara.sh quando la console e' pronta).
+# Aspetta che il sistema veda una scheda Wi-Fi, la sblocca e lancia wpa_supplicant con la rete scritta in wifi.txt.
+C=/root/zetha-sd/wifi-inizio.conf
+[ -s "$C" ] || exit 0
+n=0; S=""
+while [ $n -lt 90 ]; do
+  for d in /sys/class/net/*; do
+    if [ -d "$d/wireless" ] || [ -e "$d/phy80211" ]; then S=${d##*/}; break; fi
+  done
+  [ -n "$S" ] && break
+  sleep 1; n=$((n + 1))
+done
+[ -n "$S" ] || { echo "zetha-wifi-inizio: questa console non ha una scheda Wi-Fi"; sleep 30; exit 1; }
+for f in /sys/class/rfkill/*/soft; do [ -e "$f" ] && echo 0 > "$f" 2>/dev/null; done
+echo "zetha-wifi-inizio: scheda Wi-Fi $S"
+exec /usr/sbin/wpa_supplicant -c "$C" -i "$S" -D nl80211,wext
+FINE
+  chmod 755 "$R/usr/local/sbin/zetha-wifi-inizio"
+  cat > "$R/etc/systemd/system/zetha-wifi-inizio.service" <<'FINE'
+[Unit]
+Description=ZETHA: il Wi-Fi della prima accensione (finche' la console non e' pronta)
+ConditionPathExists=/root/zetha-sd/wifi-inizio.conf
+Wants=network.target
+Before=network.target
+
+[Service]
+ExecStart=/usr/local/sbin/zetha-wifi-inizio
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+FINE
+  ln -sf /etc/systemd/system/zetha-wifi-inizio.service "$R/etc/systemd/system/multi-user.target.wants/zetha-wifi-inizio.service"
+  printf '# Console ZETHA (primo-avvio.sh %s): il Wi-Fi della prima accensione riceve il suo indirizzo da systemd-networkd.\n# Lo toglie prepara.sh quando il Wi-Fi passa a NetworkManager. Il cavo resta a netplan, come prima.\n[Match]\nType=wlan\n\n[Network]\nDHCP=yes\nIPv6PrivacyExtensions=yes\n\n[DHCPv4]\nRouteMetric=600\n\n[IPv6AcceptRA]\nRouteMetric=600\n' "$VERSIONE" > "$R/etc/systemd/network/20-zetha-wifi-inizio.network"
+  printf '# Console ZETHA (primo-avvio.sh %s): il paese scritto in wifi.txt, per i canali radio del Wi-Fi.\noptions cfg80211 ieee80211_regdom=%s\n' "$VERSIONE" "$WPAESE" > "$R/etc/modprobe.d/zetha-wifi-paese.conf"
+  printf '# Console ZETHA (primo-avvio.sh %s): senza cavo la console non aspetta due minuti la presa di rete vuota:\n# basta UNA rete collegata (Wi-Fi o cavo), al massimo 90 secondi.\n[Service]\nExecStart=\nExecStart=/usr/lib/systemd/systemd-networkd-wait-online --any --timeout=90\n' "$VERSIONE" > "$R/etc/systemd/system/systemd-networkd-wait-online.service.d/10-zetha-wifi.conf"
+  for f in "$R/usr/local/sbin/zetha-wifi-inizio" "$R/etc/systemd/system/zetha-wifi-inizio.service" "$R/etc/systemd/network/20-zetha-wifi-inizio.network"; do
+    [ -s "$f" ] || { wifi_no "non riesco a scrivere dentro il sistema"; rm -f "$R/etc/systemd/system/multi-user.target.wants/zetha-wifi-inizio.service"; return 0; }; done
+  if wifi_pulisci; then TOLTA="la password e' stata tolta da wifi.txt"; else TOLTA="ATTENZIONE: la password NON e' stata tolta da wifi.txt"; fi
+  WIFI_OK=1
+  dice "Wi-Fi della prima accensione: preparato per la rete \"$WVISTO\" ($( [ -s "$WD/wifi-inizio.conf" ] && grep -q 'key_mgmt=NONE' "$WD/wifi-inizio.conf" && echo "rete aperta, senza password" || echo "con password"), paese $WPAESE); $TOLTA"
+}
 
 lavoro() {
   # ---- 1. che console e': registrata (console.txt) o dello store (store.der) ----
@@ -160,6 +272,8 @@ FINE
       dice "accesso automatico di root tolto ($_g)"
     fi
   done
+  # ---- 5b. il Wi-Fi della prima accensione (1.2.0): solo se in wifi.txt c'e' scritto il nome di una rete ----
+  wifi_inizio
   if [ -f "$K/chiave-pc.pub" ]; then cp "$K/chiave-pc.pub" "$R/root/zetha-sd/"; fi   # 1.1.0: console.txt dentro il sistema e' quello scritto qui sopra, controllato
   dice "passo 1 finito alle $(date '+%H:%M:%S')"
 }

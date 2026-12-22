@@ -2,10 +2,11 @@ ZETHA - la scheda che si prepara da sola
 ========================================
 
 COSA SERVE
-- una Raspberry Pi 4 col suo alimentatore, collegata alla TV;
+- una Raspberry Pi 4 col suo alimentatore e i dissipatori (meglio un case con ventola), collegata alla TV;
 - una scheda micro SD da 8 a 32 GB, vuota (quello che c'e' sopra viene cancellato);
-- un cavo di rete tra la Pi e il modem di casa (serve solo per prepararsi e per scaricare i giochi);
-- un joypad.
+- un cavo di rete tra la Pi e il modem di casa (serve per prepararsi e per scaricare i giochi);
+  il Wi-Fi si sceglie dopo, dalla console: Impostazioni, Wi-Fi;
+- un joypad (per SOTTOSCALA con le levette analogiche).
 
 COSA FARE
 1. Copia sulla scheda TUTTI i file che stanno accanto a questo LEGGIMI.txt (anche la cartella zetha),
@@ -13,13 +14,28 @@ COSA FARE
    aprendo la scheda si devono vedere subito LEGGIMI.txt e config.txt.
 2. Togli la scheda dal computer e mettila nella Pi. Collega TV, cavo di rete e per ultima la corrente.
 3. Aspetta. La console fa tutto da sola: scrive il suo sistema sulla scheda, si riavvia un paio di volte,
-   scarica ZETHA e i giochi. Ci vuole circa mezz'ora, secondo la linea di casa. Non spegnere.
+   scarica ZETHA e i giochi. Ci vogliono circa dieci minuti con una linea veloce, di piu' con una lenta.
+   Non spegnere.
    Quando compare ZETHA coi giochi, e' pronta.
+
+MENTRE LAVORA SEMBRA FERMA, MA NON LO E'
+- All'inizio va piano: sta scrivendo la scheda.
+- Si spegne e si riaccende piu' volte, con un quadrato colorato: e' previsto.
+- Compare la scritta "login": non scrivere niente, va avanti da sola.
+- Dopo che hai scritto il tuo nome sembra vuota: aspetta un minuto, i giochi arrivano.
+
+DA SAPERE
+- LA GRAFICA VA A 700 MHz invece di 500: per questo servono i dissipatori. La prova la fa la console da
+  sola, nei primi giorni, con un riavvio. Se dopo quel riavvio lo schermo resta nero, stacca e riattacca
+  la corrente: torna a 500.
+- LA SCHEDA DIVENTA UNA ZETHA e non si puo' usare per altro. Il Raspberry Pi resta libero: togli la
+  scheda e torna quello di prima.
 
 SE QUALCOSA NON VA
 - Lo schermo resta nero o compare una schermata colorata: i file non sono direttamente sulla scheda
   (sono finiti in una cartella), oppure la scheda non e' formattata FAT32. Le schede fino a 32 GB
   lo sono gia' quando si comprano; nel computer: tasto destro sulla scheda, Formatta, FAT32.
+- Resta su "Aspetto la rete": controlla il cavo di rete verso il modem. Poi va avanti da sola.
 - La console scrive che non riesce: fai quello che dice lo schermo. Si puo' sempre ricominciare:
   formatta la scheda nel computer e copia di nuovo i file.
 
