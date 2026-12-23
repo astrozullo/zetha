@@ -1,0 +1,16 @@
+LEGNO E PANNO DI STECCA (dalla 1.1.0, 23/12/2026), da dove vengono. Come si usano: motore-g2/gw_materiali.h e giochi/biliardo/tavolo.c.
+Licenza: CC0. LETTA il 22/12/2026 su https://polyhaven.com/license : "Our assets are all licensed as CC0"; si possono usare anche in
+prodotti venduti, chiudere e ridistribuire, senza obbligo di citare. Misure MD5 dei file scaricati (23/12/2026) uguali a quelle
+dichiarate dal sito (api.polyhaven.com/files/<nome>); autori letti il 23/12/2026 su api.polyhaven.com/info/<nome>.
+nome    materiale Poly Haven                  autori                                             lato vero  dove nel gioco
+panno   polyhaven.com/a/caban                 colormass (foto), Rico Cilliers (lavorazione)      0,274 m    panno e sponde
+mogano  polyhaven.com/a/wood_table_001        Dimitrios Savva (foto), Rico Cilliers (lavoraz.)   1,5 m      tavolo, sala, mensole, calciolo
+acero   polyhaven.com/a/white_maple_veneer    Jenelle van Heerden                                1,0 m      stecche
+I nomi "mogano" e "acero" dicono l'aspetto nel gioco: il sito dice acero solo per il terzo, del secondo non dice la specie.
+Un giro dell'immagine copre 0,27 m (panno, misura vera), 1,10 m (legno, a occhio), 0,80 x 0,16 m (stecca, a occhio).
+File *_diff_1k.jpg, resi neutri nel colore e fatti con motore-g2/prepara-materiale.py (512x512, compressi ETC1, 174.784 byte l'uno):
+  panno: foto in grigi, forza 1.3     mogano: blu sostituito col verde (il blu quasi nullo dava macchie), forza 1, girata     acero: forza 3.5
+SHA256 delle foto di partenza:
+e6502a2516772c3158d11fc447a4d0972900dc81347334465b99b18f3b09524c  caban_diff_1k.jpg
+460dd08d240f4a1f02982415048c3c5c200f385db212da18dc7e2df68bf4d0be  wood_table_001_diff_1k.jpg
+0cdcb6d726ca7e6039ab0eeb2b1828a0ef188b43c2370972cf6eebeaff76aaa0  white_maple_veneer_diff_1k.jpg

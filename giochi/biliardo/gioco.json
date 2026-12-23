@@ -1,13 +1,13 @@
 {
   "id": "biliardo",
   "titolo": "STECCA",
-  "versione": "1.0.0",
+  "versione": "1.1.0",
   "contratto": "nativo-1",
   "avvio": "biliardo",
-  "novita": "Versione 1.0: il gioco esce dalla fase di sviluppo. Dall'alto le buche d'angolo restano libere",
-  "novita_versione": "1.0.0",
+  "novita": "Legno e panno veri: il tavolo, le stecche e la sala hanno le venature e la lana prese da fotografie",
+  "novita_versione": "1.1.0",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.40.0",
+  "motore_minimo": "2.65.0",
   "giocatori": [
     1,
     2

@@ -1,6 +1,6 @@
 formato=1
 gioco=biliardo
-versione=1.0.0
-sha256=11e0675b2841ff5fbc20167a01d1888c98ed01a49f1154fdb27574b4915898e0
+versione=1.1.0
+sha256=330b2270e2fbfed14e8f5f325a13c0d927fc3c17c8906b304eefcdfa2053ab56
 aventi=9000
 dati=chiusi
