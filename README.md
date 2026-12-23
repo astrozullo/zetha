@@ -63,7 +63,7 @@ La console è pensata per il pad ed è provata con questi due modelli. Tutti e d
 
 I link portano ai negozi dove li abbiamo comprati noi: prezzi e disponibilità cambiano, e un negozio può togliere l'articolo.
 
-**E la tastiera?** Una tastiera USB vale come un pad senza levette, e va in 14 giochi su 15. Frecce per muoversi; A, B, X e Y sono le stesse lettere scritte sullo schermo; Q e W per L1 e R1, 1 e 2 per L2 e R2, INVIO per START, BACKSPACE per SELECT. Si usa anche per scrivere il nome e la password del Wi-Fi. È una novità ancora da provare su una console vera. Il mouse non si usa.
+**E la tastiera?** Una tastiera USB vale come un pad senza levette, e va in 14 giochi su 15. Come nei giochi per PC: W A S D (o le frecce) per muoversi e, a destra, K, L, J e I per A, B, X e Y; anche SPAZIO vale A. Q ed E per L1 e R1, U e O per L2 e R2, INVIO per START, BACKSPACE per SELECT. Sullo schermo leggi le lettere del pad: al primo tasto una legenda ti dice quale premere. Si usa anche per scrivere il nome e la password del Wi-Fi. È una novità ancora da provare su una console vera. Il mouse non si usa.
 
 **Quale gioco vuole cosa.** La console lo scrive su ogni gioco, con un'etichetta:
 
