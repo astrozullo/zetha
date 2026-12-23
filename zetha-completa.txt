@@ -1,0 +1,6 @@
+# ZETHA, scheda completa: il pacco zetha-completa.tar a pezzi (lo leggono l'installatore e zetha/prepara.sh)
+byte=399507456
+sha256=789cf413fc7f1ba4ee3a027a489d78acb3127f2afd793a5e93b1bda14ca5d1a6
+pezzi=5
+console=75926c6993d3f21594e05730d0ad576961868e14
+pacchetti=74

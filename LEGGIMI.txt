@@ -1,0 +1,51 @@
+ZETHA - la scheda completa (non serve internet)
+===============================================
+
+COSA SERVE
+- una Raspberry Pi 4 col suo alimentatore e i dissipatori (meglio un case con ventola), collegata alla TV;
+- una scheda micro SD da 8 a 32 GB, vuota (quello che c'e' sopra viene cancellato);
+- un joypad (per SOTTOSCALA con le levette analogiche).
+Internet NON serve: sulla scheda ci sono gia' il sistema, ZETHA e i primi giochi.
+Gli altri giochi si scaricano gratis dalla Ludoteca della console il giorno che le dai internet.
+
+COSA FARE
+1. Copia sulla scheda TUTTI i file che stanno accanto a questo LEGGIMI.txt (anche la cartella zetha),
+   cosi' come sono. Devono stare direttamente sulla scheda, non dentro un'altra cartella:
+   aprendo la scheda si devono vedere subito LEGGIMI.txt e config.txt.
+2. Togli la scheda dal computer e mettila nella Pi. Collega la TV e per ultima la corrente.
+3. Aspetta. La console fa tutto da sola: scrive il suo sistema sulla scheda, si riavvia un paio di volte,
+   mette ZETHA. Non spegnere. Quando compare ZETHA e' pronta; i primi giochi entrano uno alla volta nei
+   minuti dopo, mentre e' accesa.
+
+MENTRE LAVORA SEMBRA FERMA, MA NON LO E'
+- All'inizio va piano: sta scrivendo la scheda.
+- Si spegne e si riaccende piu' volte, con un quadrato colorato: e' previsto.
+- Compare la scritta "login": non scrivere niente, va avanti da sola.
+- Dopo che hai scritto il tuo nome sembra vuota: aspetta un minuto, i giochi arrivano.
+
+DA SAPERE, PRIMA DI TUTTO (e' il prezzo di non usare internet)
+- NON CI SONO TUTTI I GIOCHI. Sulla scheda ci sono solo i primi (6 su 15 quando questi file sono
+  stati fatti). Gli altri si scaricano gratis dalla Ludoteca della console, che funziona
+  solo con internet.
+- I GIOCHI POSSONO AVERE PICCOLI PROBLEMI. Sono fermi al giorno in cui questi file sono stati
+  fatti: le correzioni e le versioni uscite dopo qui non ci sono.
+- PER AGGIORNARE SERVE INTERNET. Va bene anche dopo, quando vuoi: colleghi il cavo di rete,
+  oppure scegli il Wi-Fi dalla console (Impostazioni, Wi-Fi). Da quel momento la console si
+  aggiorna da sola e la Ludoteca funziona.
+- Senza internet l'orologio della console non e' giusto: non cambia niente per giocare.
+- Se hai gia' internet puoi usare anche questa scheda: funziona uguale e poi si aggiorna.
+- LA GRAFICA VA A 700 MHz invece di 500: per questo servono i dissipatori. La prova la fa la console da
+  sola, nei primi giorni, con un riavvio. Se dopo quel riavvio lo schermo resta nero, stacca e riattacca
+  la corrente: torna a 500.
+- LA SCHEDA DIVENTA UNA ZETHA e non si puo' usare per altro. Il Raspberry Pi resta libero: togli la
+  scheda e torna quello di prima.
+
+SE QUALCOSA NON VA
+- Lo schermo resta nero o compare una schermata colorata: i file non sono direttamente sulla scheda
+  (sono finiti in una cartella), oppure la scheda non e' formattata FAT32. Le schede fino a 32 GB
+  lo sono gia' quando si comprano; nel computer: tasto destro sulla scheda, Formatta, FAT32.
+- La console scrive che non riesce: fai quello che dice lo schermo. Si puo' sempre ricominciare:
+  formatta la scheda nel computer e copia di nuovo i file.
+
+Dentro ci sono anche programmi fatti da altri (il sistema Armbian, i programmi di Debian, il firmware
+della Raspberry Pi): vedi LICENZE-SISTEMA.txt e zetha-completa-elenco.txt.

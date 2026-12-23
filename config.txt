@@ -1,0 +1,7 @@
+# ZETHA: questo file serve solo la prima volta, quando la console si prepara da sola (zetha-installa).
+# Poi la scheda viene riscritta e ne ha uno suo. Non va cambiato.
+arm_64bit=1
+kernel=vmlinuz
+initramfs zetha-installa.img followkernel
+disable_overscan=1
+enable_uart=1

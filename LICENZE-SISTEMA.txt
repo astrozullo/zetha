@@ -1,0 +1,36 @@
+ZETHA.zip - le parti fatte da altri
+===================================
+
+zetha-sistema.img.xz
+  E' l'immagine "Armbian_26.11.3_Rpi4b_trixie_current_6.18.65_minimal" del progetto Armbian
+  (https://www.armbian.com), uguale al byte a quella pubblicata da Armbian
+  (sha256 71486b4cbb469d9ffca4b1518893566910b5750bd44d3212f3c0bd73840cc610).
+  Contiene Debian e il nucleo Linux: programmi liberi, ognuno con la sua licenza (GPL, LGPL, BSD, MIT e altre),
+  scritta dentro l'immagine in /usr/share/doc/<pacchetto>/copyright.
+  I sorgenti: https://github.com/armbian/build (come si costruisce l'immagine), https://github.com/armbian/linux-rpi
+  e https://github.com/raspberrypi/linux (il nucleo), https://sources.debian.org (i pacchetti di Debian).
+
+vmlinuz
+  Il nucleo Linux preso da quell'immagine, non cambiato. Licenza GPL versione 2. Sorgenti come sopra.
+
+zetha-installa.img
+  Dentro ci sono BusyBox 1.37.0 (licenza GPL versione 2, https://busybox.net, sorgenti del pacchetto Debian
+  "busybox" su https://sources.debian.org) e la libreria GNU C (licenza LGPL 2.1, pacchetto Debian "glibc"),
+  presi dall'immagine di Armbian e non cambiati, piu' il programma di ZETHA che prepara la scheda (init).
+
+start4.elf, fixup4.dat
+  Il firmware della Raspberry Pi 4, preso dall'immagine di Armbian. Licenza nel file LICENCE.broadcom:
+  si puo' ridistribuire cosi' com'e', solo per usarlo su una Raspberry Pi.
+
+bcm2711-*.dtb
+  Le descrizioni delle schede Raspberry Pi 4, dai sorgenti del nucleo Linux (GPL versione 2).
+
+zetha-completa.tar.1 .2 ... (la scheda completa)
+  Rimessi in fila fanno un pacco con dentro:
+  - 74 pacchetti di Debian 13 (trixie) per arm64, uguali al byte a quelli pubblicati da Debian: sono i programmi di
+    sistema che la console altrimenti scaricherebbe da internet. Programmi liberi, ognuno con la sua licenza (GPL, LGPL,
+    BSD, MIT e altre), scritta nel pacchetto in /usr/share/doc/<pacchetto>/copyright. Nomi, versioni e impronte:
+    zetha-completa-elenco.txt. I sorgenti: https://sources.debian.org (per nome e versione).
+  - la copia del ramo "console" dello store di ZETHA (https://github.com/astrozullo/zetha.git), commit 75926c6993d3f21594e05730d0ad576961868e14:
+    ZETHA e i giochi, gli stessi file che la console scaricherebbe. Le parti fatte da altri che stanno li' dentro sono
+    elencate nella cartella LICENZE di quel ramo.
