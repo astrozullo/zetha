@@ -1,6 +1,6 @@
 formato=1
 gioco=golf
-versione=0.18.0
-sha256=8820bfa3d6adce6dab30ae942980d54bfdb70c27cd07098a96443eb0bf7e44bc
+versione=1.0.0
+sha256=664f8eabf398ea2493772ee72dd1df71dc6b2053e8857c39ae0ab59f2f744a90
 aventi=9000
 dati=chiusi

@@ -1,6 +1,6 @@
 formato=1
 gioco=sottoscala
-versione=0.26.2
-sha256=cb36be5274eb03159c01c3ba4a8ee1491777a47135f4473d19bd04c55bf58c88
+versione=1.0.0
+sha256=1125e6e592dcffa78b3f2d31e8d8de227a9b36d7275e3ababa57a18afbd2af86
 aventi=9000
 dati=chiusi

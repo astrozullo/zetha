@@ -1,11 +1,11 @@
 {
   "id": "sottoscala",
   "titolo": "SOTTOSCALA",
-  "versione": "0.26.2",
+  "versione": "1.0.0",
   "contratto": "nativo-1",
   "avvio": "sottoscala",
-  "novita": "Copertina nuova",
-  "novita_versione": "0.26.2",
+  "novita": "Versione 1.0: il gioco esce dalla fase di sviluppo",
+  "novita_versione": "1.0.0",
   "giocatori": [
     1
   ],

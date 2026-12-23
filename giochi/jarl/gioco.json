@@ -1,11 +1,11 @@
 {
   "id": "jarl",
   "titolo": "JARL",
-  "versione": "0.5.1",
+  "versione": "0.5.2",
   "contratto": "nativo-1",
   "avvio": "jarl",
-  "novita": "Nemici nuovi, voci e suoni nuovi, una storia più completa e la copertina nuova",
-  "novita_versione": "0.5.1",
+  "novita": "Il gioco è più fluido; l'aspetto non cambia",
+  "novita_versione": "0.5.2",
   "nato": "2026-11-10",
   "giocatori": [
     1

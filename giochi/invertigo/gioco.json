@@ -1,11 +1,11 @@
 {
   "id": "invertigo",
   "titolo": "INVERTIGO",
-  "versione": "0.15.0",
+  "versione": "1.0.0",
   "contratto": "nativo-1",
   "avvio": "invertigo",
-  "novita": "Ti guardi intorno con la levetta destra o con X Y A B, anche sotto il pavimento. Per annullare ora si preme L2",
-  "novita_versione": "0.15.0",
+  "novita": "Versione 1.0: il gioco esce dalla fase di sviluppo",
+  "novita_versione": "1.0.0",
   "nato": "2026-11-09",
   "giocatori": [
     1,
