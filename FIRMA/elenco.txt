@@ -1,6 +1,6 @@
 zetha-firma 1
-numero=1798572253
-data=29/12/2026 20:24
+numero=1798575179
+data=29/12/2026 21:12
 chiave=414a50978cae3e31
 --
 705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da  ./.gitattributes
@@ -20,6 +20,7 @@ cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENZE/moto
 0e441ae9f18ad0c294cc5b6ae3974c2db1614cab220598578b1b58c4cc334485  ./LICENZE/motore/scritture/LICENZA-LaBelleAurore-OFL.txt
 3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd  ./LICENZE/motore/scritture/LICENZA-LibreBaskerville-OFL.txt
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENZE/motore/scritture/LICENZA-SpecialElite-Apache-2.0.txt
+d8e12ff3578c9d84f79f85d2160713a27d055bfdeee01bc2c1ba245eb9dbadae  ./PROVA-FIRMATA.txt
 3a6d268ca7d46e290c4b932170d0a9401a8ec33aea13de7375511b9ef8799488  ./aggiorna/pacchetti.txt
 b73d5c2ffee1735186ed234a7e86dfdbb440fe40e748fd221834eceb98802ed1  ./aggiorna/zetha-aggiorna-richiesta.path
 a88764ddddb65d870d1ee080fb324718eccf1f70bd471cc9047ecf769007c0ef  ./aggiorna/zetha-aggiorna-richiesta.service
