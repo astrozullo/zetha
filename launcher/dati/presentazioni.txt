@@ -1,9 +1,17 @@
 # presentazioni.txt - i testi della vetrina del carosello per i giochi dello store. Lo scrive riempi-console.sh.
 [biella]
 testo=1901: una piccola officina e un nome tutto da scegliere. Disegni motori con la tecnica di ogni epoca, tratti coi fornitori, li provi al banco accanto al collaudatore. L'officina diventa fabbrica, arrivano i collaboratori, il tuo pilota corre in gara, e quando tocca agli eredi la storia continua fino al 2000.
+crediti=== Il grammofono
+crediti=115 dischi a 78 giri del 1901-1925, dalla raccolta George Blood (Great 78 Project, Internet Archive). Titolo, autore, interprete e anno di ognuno si leggono nel gioco.
+crediti=~ archive.org/details/georgeblood
 
 [biliardo]
 testo=Biliardo 8-15: il panno verde, le buche strette, il colpo che decide la serata. Si comincia al bar sotto casa, col juke box che suona, e si arriva al campionato nazionale con la telecronaca: sei tornei, contro il computer o in due con un joystick solo.
+crediti=== Il juke box
+crediti=27 dischi a 78 giri del 1911-1924, dalla raccolta George Blood (Great 78 Project, Internet Archive). Suonano: James Reese Europe e le sue bande, New York Military Band, Michael Coleman, Tom Ennis e James Morrison, Pietro Frosini, Pietro Deiro, Guido Deiro, Palace Trio, Rudy Wiedoeft, The Peerless Orchestra, Orquesta Roberto Firpo, Patrick J. Gaffney, Frank Quinn ed Eddie Geoghegan, Flanagan Brothers, Charles Daab, Bohumir Kryl, la banda di Alessandro Vessella, Tito Schipa, Jules Levy jr., Yerkes' S.S. Flotilla Orchestra.
+crediti=~ archive.org/details/georgeblood
+crediti=== Il tavolo
+crediti=Legno e panno da foto di Poly Haven, CC0 1.0.
 
 [dosso]
 testo=Gas, salto, atterraggio: il motocross è tutto lì, ed è difficilissimo farlo bene. Sei piste all'aperto e sei arene da aprire, due campionati, moto nuove da guadagnare vincendo; nelle arene ogni figura in volo vale secondi di abbuono. Da soli o in due a schermo diviso.
@@ -13,6 +21,9 @@ testo=Ogni cento anni la luna nera divora il sole, e quando l'ultima luce si spe
 
 [faglia]
 testo=La terra trema sotto i tuoi blocchi. Incastrali, completa le righe e scatena la faglia: tre difficoltà, dalla scossa leggera al terremoto.
+crediti=== Le musiche
+crediti=Not Jam (Music Pack 1 e 2) e Lunackt (OmniCreamo). CC0 1.0.
+crediti=~ not-jam.itch.io · lunackt.itch.io
 
 [golf]
 testo=Il silenzio prima dello swing, la pallina che vola sul verde. Sette percorsi da nove buche, tre tornei contro il computer col telecronista che racconta ogni colpo, i record da battere e il Pro shop per prepararti al prossimo giro.
@@ -28,6 +39,12 @@ testo=Polvere, fango, ghiaia e il cronometro che corre. Otto auto e quattordici 
 
 [scintilla]
 testo=Novanta meraviglie del mondo, nascoste dietro un muro di mattoni. Aiuta Scintilla a fare il giro del mondo in trenta tappe: rompi i mattoni e scopri le foto dell'Atlante, dal Colosseo al Fuji. Tre difficoltà, anche in due.
+crediti=== Le foto dell'Atlante
+crediti=90 foto da Wikimedia Commons: 67 CC0 e 23 di pubblico dominio. L'autore di ognuna è scritto sulla sua scheda.
+crediti=~ commons.wikimedia.org
+crediti=== La carta del mondo
+crediti=Made with Natural Earth.
+crediti=~ naturalearthdata.com
 
 [sottoscala]
 eta=18
@@ -41,4 +58,10 @@ testo=Un alieno ha rapito Bruna, la moglie di Mauro, e Mauro parte a riprenderse
 
 [tennis]
 testo=Una racchetta e una carriera intera davanti. Crei il tuo tennista e lo porti fino al ritiro: allenamenti, tornei, classifica, sponsor, procuratore, interviste e rivalità. Terra, erba e cemento, punteggio vero, e sei campioni del passato da sfidare.
+crediti=== I movimenti dei tennisti
+crediti=Tennis-MoCap di J. D. Pulgarin-Giraldo e altri, licenza CC BY-SA 3.0. I movimenti sono stati modificati e adattati ai nostri personaggi; i file modificati restano con la stessa licenza.
+crediti=~ github.com/jdpulgarin/Tennis-MoCap · creativecommons.org/licenses/by-sa/3.0
+crediti=Pulgarin-Giraldo J.D., Alvarez-Meza A.M., Melo-Betancourt L.G., Ramos-Bermudez S., Castellanos-Dominguez G.: A Similarity Indicator for Differentiating Kinematic Performance Between Qualified Tennis Players. LNCS 10125, pp. 309-317, 2017. doi 10.1007/978-3-319-52277-7_38
+crediti=== Gli altri movimenti
+crediti=The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Conversione di Bruce Hahne.
 
