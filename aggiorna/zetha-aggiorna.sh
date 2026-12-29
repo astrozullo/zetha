@@ -1,7 +1,28 @@
 #!/bin/sh
-# zetha-aggiorna.sh 2.5.0 (21/12/2026; 2.4.0 del 21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
+# zetha-aggiorna.sh 2.6.3 (27/12/2026; 2.6.2 del 24/12/2026; 2.6.1 del 24/12/2026; 2.6.0 del 23/12/2026; 2.5.0 del 21/12/2026; 2.4.0 del 21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
 # La riga qui sotto la leggono il carosello e gli installatori: resta nelle prime righe, scritta cosi'.
-VERSIONE_AGG=2.5.0
+VERSIONE_AGG=2.6.3
+# 2.6.3 (27/12/2026; Andrea, rientrato: "Ora se accendo la Pi possiamo terminare il discorso sicurezza?"). MODO "RIFIUTA": di un
+#   commit non firmato bene con la chiave di ZETHA la console non installa NIENTE e resta all'ultimo firmato bene. Cambia una
+#   riga sola (FIRMA_MODO). Si promuove solo con la parola di Andrea e solo dopo aver letto "buona" negli esiti della sua Pi.
+# 2.6.2 (24/12/2026; Andrea sceglie "Sul tuo PC, firmo li'"). LA CHIAVE PUBBLICA E' QUI (FIRMA_PUB, impronta 414a50978cae3e31): la
+#   privata e' nata sul suo PC il 24/12/2026 alle 11:15 e sta solo li'. Modo "avvisa": dice com'e' la firma, installa lo stesso.
+# 2.6.1 (24/12/2026; Andrea: "Occupiamoci della firma si'"). LA CHIAVE STA SOLO SUL PC DI ANDREA. Windows da solo firma con le RSA
+#   e non con le Ed25519: firma_controlla accetta una chiave pubblica RSA 3072 (564 lettere) o Ed25519 (60). Il resto e' la 2.6.0.
+# 2.6.0 (23/12/2026; Andrea, dopo lo studio "cosa manca a ZETHA per essere una vera console": "Sugli aggiornamenti firmati devi
+#   dirmi tu cosa si puo' fare", poi "e la firma?"). LA FIRMA DEGLI AGGIORNAMENTI. aggiorna/firma.sh, documenti/FIRMA-23-12.md.
+#   Chi riempie i depositi (riempi-console.sh 2.3.0) mette nella cartella FIRMA/ l'elenco delle impronte di tutti i file,
+#   firmato con la chiave privata di ZETHA, che non sta su GitHub. Qui: scaricato un commit nuovo, firma_ramo controlla la
+#   firma dell'elenco con la chiave PUBBLICA scritta in questo file (FIRMA_PUB), poi che i file siano quelli dell'elenco, poi
+#   che l'elenco non sia piu' vecchio di uno gia' visto. L'esito va nel rapporto e in stato.txt ("firma degli aggiornamenti").
+#   FIRMA_MODO=avvisa: lo dice e installa lo stesso (per cominciare, finche' non si e' visto che tutto arriva firmato).
+#   FIRMA_MODO=rifiuta: di un commit non firmato bene non installa NIENTE e rimette il deposito all'ultimo commit firmato bene
+#   (refs/zetha/firmato); se non ce n'e' ancora uno, si ferma li'. Si passa a "rifiuta" con un aggiornatore nuovo, quando lo
+#   dice Andrea.
+#   CON FIRMA_PUB VUOTA LA FIRMA E' SPENTA: non controlla niente e lo scrive in stato.txt. La chiave privata nasce sul PC
+#   di Andrea (prove/pc/firma/zetha-firma-crea.bat) e non esce da li'; la pubblica e' la riga di pubblica.txt, li' accanto.
+#   Al banco: AGG_FIRMA_PUB e AGG_FIRMA_MODO (solo con AGG_BANCO); senza AGG_FIRMA_PUB al banco la firma e' spenta anche se
+#   qui dentro c'e' una chiave, cosi' le prove di prima non cambiano. Prova: prove/store/prova-store.sh, punto N.
 # 2.5.0 (21/12/2026; Andrea: "la ZETHA in accensione impiega un po' troppo", e il 21/12 "Si" alle due modifiche dell'avvio):
 #   1. LA CONSOLE NON ASPETTA PIU' LA RETE (avvio_senza_rete). La riga After= di zetha-nativa.service diceva
 #      systemd-user-sessions.service, che parte dopo network.target, cioe' dopo NetworkManager: MISURATO sulla Pi 4 il 21/12,
@@ -279,6 +300,11 @@ DPKGQ=${AGG_DPKGQ-dpkg-query}
 if [ -n "$BANCO" ]; then APT=${AGG_APT-}; DPKGQ=${AGG_DPKGQ-}; fi
 PACSTATO=$A/pacchetti-stato.txt
 PACLOG=$A/pacchetti.log
+FIRMA_PUB="MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAxmIk+qqM8vSTGM+sHH2c9D5eQuV8uX2dtxnlQh+Z1TwsV0Oow8MhzhpKxC61meFaB6jwZDnVZGz6j7CFgAQfINlVLT4rayoi/7I6pNdHA0GW6VG2UfCCw3hVPqwaPXLm6c4+ux6GL9ZC4gYG021yPnmSTX4lSvnW0QTFDJ0zyrxwFVPTPvimE0JAKXgre3yAOfWK7d9DgQ9vkfEJTn5cwo5FicuKGk1jlFB5PFEvKGApbY4x8SjnoEEu0PMpqS4bN1KZV8wPF27eGtQqQbDZuZjXwmOQQYcZ1HxM2LQSqhezdxYK6xEVb+PIglJdz9RPAX4XlrIw8VW09HmEA4eWty8Tx53Kcip1BQS45FaxNUe/dH4/rrzGvLUyTe4Kz4+jtkduA0nvWgSbCfhr+ncZmHIvNSL00tjFSqq7wHBu1+MPj6U0c03VcoL2xTlVXKUgLhtyoSBeC6Q5+OlSHCx2KIfwYbMkNAybmNHVKzjXA0C1/xxcX9MspHeHrFHmESapAgMBAAE="                                         # 2.6.0: la chiave pubblica di ZETHA, UNA RIGA (pubblica.txt del PC). Vuota = firma spenta
+FIRMA_MODO=rifiuta                                   # 2.6.3: rifiuta (fino alla 2.6.2: avvisa; vedi in cima)
+if [ -n "$BANCO" ]; then FIRMA_PUB=${AGG_FIRMA_PUB-}; FIRMA_MODO=${AGG_FIRMA_MODO-$FIRMA_MODO}; fi   # al banco: spenta se la prova non da' la sua chiave
+FIRMA_STATO=$A/firma-stato.txt                       # il commit e l'esito dell'ultimo controllo della firma
+FIRMA_NUMERO=$A/firma-numero                         # il numero piu' alto letto in un elenco firmato bene
 G7=$A/grafica-700.txt                                # 2.4.0: la grafica a 700 MHz
 G7_TENTATIVI=${AGG_G7_TENTATIVI:-2}
 export HOME=${HOME:-/root} GIT_TERMINAL_PROMPT=0
@@ -593,15 +619,68 @@ risposta() { # risposta <stato> <messaggio> [ricarica]: solo quando lavora per i
 scrivi_ultimo() { { echo "ora=$(date +%s)"; echo "esito=$1"; } > "$ULTIMO.tmp" && mv -f "$ULTIMO.tmp" "$ULTIMO"; }
 
 # ------------------------------------------------------------------ il ramo
-scarica_repo() { # porta $REPO all'ultimo commit del ramo: 0 fatto, 1 rete o errore
+# ------------------------------------------------------------------ 2.6.0: la firma degli aggiornamenti (vedi in cima)
+firma_accesa() { [ -n "$FIRMA_PUB" ]; }
+firma_buono() { git -C "$REPO" rev-parse -q --verify refs/zetha/firmato 2>/dev/null; }   # l'ultimo commit firmato bene visto qui
+firma_stato() { sed -n "s/^$1=//p" "$FIRMA_STATO" 2>/dev/null | head -1; }
+# le righe dell'elenco: UGUALE alla funzione "corpo" di aggiorna/firma.sh (la prova controlla che lo restino)
+firma_corpo() ( cd "$1" || exit 1
+  find . \( -path ./.git -o -path ./FIRMA \) -prune -o -type f -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum || exit 1
+  find . \( -path ./.git -o -path ./FIRMA \) -prune -o -type l -print | LC_ALL=C sort | while IFS= read -r _l; do printf 'L %s  %s\n' "$(readlink "$_l")" "$_l"; done )
+firma_controlla() { # <cartella del deposito>: scrive l'esito in una riga; 0 solo se la firma e' buona
+  _fd=$1/FIRMA; _ft=$A/.firma-lavoro; rm -rf "$_ft"; mkdir -p "$_ft" || { echo "NON CONTROLLATA: non riesco a scrivere in $A"; return 1; }
+  if [ ! -f "$_fd/elenco.txt" ] || [ ! -f "$_fd/elenco.txt.firma" ]; then echo "MANCA: nel deposito non c'e' l'elenco firmato"; rm -rf "$_ft"; return 1; fi
+  if ! [ "$(openssl version 2>/dev/null | sed -n 's/^OpenSSL \([0-9]*\)\..*/\1/p')" -ge 3 ] 2>/dev/null; then
+    echo "NON CONTROLLABILE: su questa console openssl e' troppo vecchio (serve il 3.0)"; rm -rf "$_ft"; return 1; fi
+  printf -- '-----BEGIN PUBLIC KEY-----\n%s\n-----END PUBLIC KEY-----\n' "$(printf '%s' "$FIRMA_PUB" | fold -w 64)" > "$_ft/pub.pem"
+  if [ ${#FIRMA_PUB} = 60 ]; then _fo="-rawin"; else _fo="-rawin -digest sha256"; fi                 # 2.6.1: Ed25519 | RSA
+  if [ "$(sed -n 1p "$_fd/elenco.txt")" != "zetha-firma 1" ] \
+     || ! openssl pkeyutl -verify -pubin -inkey "$_ft/pub.pem" $_fo -in "$_fd/elenco.txt" -sigfile "$_fd/elenco.txt.firma" > /dev/null 2>&1; then
+    echo "SBAGLIATA: l'elenco dei file non e' firmato con la chiave di ZETHA"; rm -rf "$_ft"; return 1; fi
+  firma_corpo "$1" > "$_ft/corpo" 2>/dev/null; sed '1,/^--$/d' "$_fd/elenco.txt" > "$_ft/elenco"
+  if ! cmp -s "$_ft/elenco" "$_ft/corpo"; then
+    echo "SBAGLIATA: i file non sono quelli dell'elenco firmato (il primo diverso: $(diff "$_ft/elenco" "$_ft/corpo" | sed -n 's/^[<>] [^ ]* *//p' | head -1 | tr -cd 'A-Za-z0-9._/ -' | cut -c1-120))"; rm -rf "$_ft"; return 1; fi
+  _fn=$(sed -n '1,/^--$/s/^numero=\([0-9]*\)$/\1/p' "$_fd/elenco.txt" | head -1); _fv=$(tr -cd '0-9' < "$FIRMA_NUMERO" 2>/dev/null)
+  if [ -z "$_fn" ] || { [ -n "$_fv" ] && [ "$_fn" -lt "$_fv" ]; }; then
+    echo "VECCHIA: l'elenco e' firmato bene ma e' piu' vecchio di uno gia' visto su questa console"; rm -rf "$_ft"; return 1; fi
+  echo "$_fn" > "$FIRMA_NUMERO.nuovo" && mv -f "$FIRMA_NUMERO.nuovo" "$FIRMA_NUMERO"
+  echo "buona (elenco del $(sed -n '1,/^--$/s/^data=//p' "$_fd/elenco.txt" | head -1 | tr -cd '0-9/: '))"; rm -rf "$_ft"; return 0; }
+firma_ramo() { # il deposito e' a un commit mai controllato. 0 = si va avanti; 1 = (solo "rifiuta") qui non c'e' niente di firmato bene
+  firma_accesa || return 0
+  _fc=$(git -C "$REPO" rev-parse HEAD 2>/dev/null); FIRMA_FERMA=""
+  _fe=$(firma_controlla "$REPO"); _fr=$?
+  { echo "commit=$_fc"; echo "esito=$_fe"; } > "$FIRMA_STATO.nuovo" && mv -f "$FIRMA_STATO.nuovo" "$FIRMA_STATO"
+  if [ $_fr = 0 ]; then git -C "$REPO" update-ref refs/zetha/firmato "$_fc" 2>> "$A/git-errori.txt"; rap "firma degli aggiornamenti: $_fe"; return 0; fi
+  EVENTO=1
+  if [ "$FIRMA_MODO" != rifiuta ]; then rap "ATTENZIONE, firma degli aggiornamenti $_fe. Per ora avviso soltanto: quello che c'e' nel deposito si installa lo stesso"; return 0; fi
+  if _fb=$(firma_buono) && git -C "$REPO" checkout -q -f --detach "$_fb" 2>> "$A/git-errori.txt"; then
+    git -C "$REPO" clean -q -f -d -x
+    rap "ATTENZIONE, firma degli aggiornamenti $_fe. NON INSTALLO NIENTE del commit $(echo "$_fc" | cut -c1-7): il deposito sulla console torna all'ultimo commit firmato bene ($(echo "$_fb" | cut -c1-7))"; return 0; fi
+  FIRMA_FERMA=1
+  rap "ATTENZIONE, firma degli aggiornamenti $_fe. NON INSTALLO NIENTE: su questa console non e' ancora arrivato un commit firmato bene"; return 1; }
+firma_testa() { # il deposito e' fermo allo stesso commit. 0 = si va avanti
+  firma_accesa || return 0
+  _fh=$(git -C "$REPO" rev-parse HEAD 2>/dev/null)
+  if [ "$_fh" != "$(firma_stato commit)" ] && [ "$_fh" != "$(firma_buono)" ]; then firma_ramo; return; fi   # mai controllato (la prima volta con la chiave)
+  [ "$FIRMA_MODO" != rifiuta ] || [ "$_fh" = "$(firma_buono)" ] || { FIRMA_FERMA=1; return 1; }; }
+firma_riga() { # la riga di stato.txt
+  if ! firma_accesa; then echo "firma degli aggiornamenti: spenta (questo aggiornatore non ha ancora la chiave di ZETHA)"; return; fi
+  _fe=$(firma_stato esito)
+  echo "firma degli aggiornamenti: ${_fe:-non ancora controllata}$([ "$FIRMA_MODO" = rifiuta ] && echo '; quello che non e'"'"' firmato bene non si installa' || echo '; per ora avviso soltanto')"; }
+
+scarica_repo() { # porta $REPO all'ultimo commit del ramo: 0 fatto, 1 rete o errore (2.6.0: o niente di firmato bene, FIRMA_FERMA)
   [ -d "$REPO/.git" ] || return 1
+  FIRMA_FERMA=""
   _r=$(timeout 60 git -C "$REPO" ls-remote origin "refs/heads/$RAMO" 2>> "$A/git-errori.txt" | cut -f1)
   [ -n "$_r" ] || return 1
-  [ "$_r" = "$(git -C "$REPO" rev-parse HEAD 2>/dev/null)" ] && return 0
+  if [ "$_r" = "$(git -C "$REPO" rev-parse HEAD 2>/dev/null)" ]; then firma_testa; return; fi
+  # 2.6.0: quel commit e' gia' stato scaricato, non era firmato bene e il deposito e' tornato all'ultimo buono: non lo riscarico ogni volta
+  if firma_accesa && [ "$FIRMA_MODO" = rifiuta ] && [ "$_r" = "$(firma_stato commit)" ] && [ "$(git -C "$REPO" rev-parse HEAD 2>/dev/null)" = "$(firma_buono)" ]; then return 0; fi
   timeout 1800 git -C "$REPO" fetch -q --depth 1 origin "+refs/heads/$RAMO:refs/remotes/origin/$RAMO" 2>> "$A/git-errori.txt" || return 1
   git -C "$REPO" checkout -q -f --detach "origin/$RAMO" 2>> "$A/git-errori.txt" || return 1
   git -C "$REPO" clean -q -f -d -x
   rap "scaricato il ramo $RAMO: commit $(git -C "$REPO" rev-parse --short HEAD) del $(git -C "$REPO" log -1 --format=%cd --date=format:'%d/%m %H:%M')"
+  firma_ramo
 }
 dopo_il_ramo() { # la tabella delle generazioni e i permessi di questa console, dal ramo alla console
   if [ -f "$REPO/generazioni.txt" ] && ! cmp -s "$REPO/generazioni.txt" "$GENQUI"; then cp "$REPO/generazioni.txt" "$GENQUI.nuovo" && mv -f "$GENQUI.nuovo" "$GENQUI"; fi
@@ -1485,6 +1564,7 @@ elenco() (
   done
   echo "carosello: $(ver_carosello_inst) (nel ramo $(ver_carosello_repo))"
   lucchetto_riga
+  firma_riga
   if scatole_accese; then echo "scatole: console $NUMERO, repo $(echo "$URL_CODICE" | sed 's/.*://'); giochi con la chiave: $(permessi_righe | tr '\n' ' ')"
     if [ -f "$LEGAME" ]; then if pi_giusta; then echo "legata alla sua Pi ($(cat "$LEGAME"))"; else echo "ATTENZIONE: SD SU UN'ALTRA PI: impronta di questa Pi $(impronta_pi), la SD e' legata a $(cat "$LEGAME"); nessun gioco si apre"; fi; fi
   elif permessi_accesi; then echo "permessi: accesi; giochi approvati: $(permessi_righe | tr '\n' ' ')"; else echo "permessi: spenti (questa console apre tutti i giochi)"; fi
@@ -1572,7 +1652,8 @@ if [ "$COMANDO" = inizia ]; then
   if [ ! -d "$REPO/.git" ]; then
     rm -rf "$REPO"; echo "scarico il ramo $RAMO (la prima volta puo' volerci qualche minuto)..."
     timeout 3600 git clone -q --depth 1 --branch "$RAMO" "$URL_CODICE" "$REPO" 2>> "$A/git-errori.txt" || { echo "ERRORE: non riesco a scaricare il ramo $RAMO:"; tail -3 "$A/git-errori.txt"; exit 1; }
-  else scarica_repo || { echo "ERRORE: non riesco ad aggiornare il ramo $RAMO"; exit 1; }; fi
+    firma_ramo || { echo "ERRORE: il ramo $RAMO scaricato non e' firmato bene: non installo niente"; exit 1; }   # 2.6.0
+  else scarica_repo || { echo "ERRORE: non riesco ad aggiornare il ramo $RAMO$([ -z "$FIRMA_FERMA" ] || echo ": non e' firmato bene")"; exit 1; }; fi
   dopo_il_ramo
   : > "$VISTI"
   for c in aggiornatore $(for x in $(gen_numeri); do gen_pezzo "$x"; done) carosello $(for g in $(giochi_repo); do echo "gioco:$g"; done); do segna "$c" "$(impronta "$c")" base; done
@@ -1589,7 +1670,10 @@ if [ "$COMANDO" = controlla ]; then
   inizio_giro; conferma_carosello; impostazioni          # 1.0.5: un carosello installato con un gioco aperto
   grafica700_esito                                      # 2.4.0: com'e' andata l'accensione di prova a 700 MHz
   ora_giusta || { log "ora non ancora sincronizzata: rimando"; conferma; exit 0; }
-  scarica_repo || { scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; log "ramo $RAMO non raggiungibile"; conferma; exit 0; }
+  scarica_repo || {
+    if [ -n "$FIRMA_FERMA" ]; then scrivi_ultimo "aggiornamenti non firmati bene: non installati"; log "ramo $RAMO non firmato bene: niente da installare"; pubblica "firma degli aggiornamenti"   # 2.6.0
+    else scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; log "ramo $RAMO non raggiungibile"; fi
+    conferma; exit 0; }
   dopo_il_ramo
   FATTI=""; ERRORI=""; RIMANDATI=""; SPENTI=""; ATTESA=""; NONAPP=""
   for c in $(pezzi_installati); do
@@ -1681,7 +1765,10 @@ while [ -f "$RICH" ] && [ -z "$RILANCIA" ]; do
   case "$R" in
   cerca)
     risposta cerco "Cerco su internet..."
-    if ! scarica_repo; then risposta errore "Nessuna risposta da internet: controlla la rete della console"; scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; continue; fi
+    if ! scarica_repo; then
+      if [ -n "$FIRMA_FERMA" ]; then risposta errore "Gli aggiornamenti arrivati non sono firmati da ZETHA: non li installo"; scrivi_ultimo "aggiornamenti non firmati bene: non installati"   # 2.6.0
+      else risposta errore "Nessuna risposta da internet: controlla la rete della console"; scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; fi
+      continue; fi
     dopo_il_ramo
     nn=0; na=0; nb=0; nc=0
     aggiungi "permessi=$(permessi_accesi && echo si || echo no)"
