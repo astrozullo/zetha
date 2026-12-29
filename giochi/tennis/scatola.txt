@@ -1,6 +1,6 @@
 formato=1
 gioco=tennis
-versione=0.43.0
-sha256=f127c5a4f2f7e34b79ff778b19372424abeb686f14f1e41223548de0b99b8e6d
+versione=0.49.1
+sha256=b7ff143b2f3c3a80de7c27bac50cb9844a7372207c01f4c0b440ca93dde412bc
 aventi=9000
 dati=chiusi

@@ -1,6 +1,6 @@
 formato=1
 gioco=jarl
-versione=0.5.2
-sha256=e476c02facb7b3d9faefc8e265e0c82b57c578128674d4c9d39f78f26c841a4a
+versione=0.6.2
+sha256=8605f72111d8acb19feb8776c1b23cc72511708de6781851455feca3b157f44d
 aventi=9000
 dati=chiusi

@@ -1,17 +1,17 @@
 {
   "id": "jarl",
   "titolo": "JARL",
-  "versione": "0.5.2",
+  "versione": "0.6.2",
   "contratto": "nativo-1",
   "avvio": "jarl",
-  "novita": "Il gioco è più fluido; l'aspetto non cambia",
-  "novita_versione": "0.5.2",
+  "novita": "Tre difficoltà (Facile, Normale, Difficile) e sei capitoli nuovi, fino al trono di fuoco",
+  "novita_versione": "0.6.2",
   "nato": "2026-11-10",
   "giocatori": [
     1
   ],
   "insieme": 1,
-  "descrizione": "Una saga vichinga: Ulfar il fabbro o Sigrid la scudiera contro i predoni di Grimkel il Nero, in 10 livelli a blocchi.",
+  "descrizione": "Una saga vichinga: Ulfar il fabbro o Sigrid la scudiera contro i predoni di Grimkel il Nero, in 16 capitoli e tre difficoltà.",
   "genere": "azione",
   "categoria": "Azione",
   "livello_minimo": "zetha",

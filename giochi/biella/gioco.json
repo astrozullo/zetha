@@ -1,11 +1,11 @@
 {
   "id": "biella",
   "titolo": "BIELLA WORKS",
-  "versione": "0.32.0",
+  "versione": "0.34.0",
   "contratto": "nativo-1",
   "avvio": "biella",
-  "novita": "Cinque trofei: la prima consegna, tre stelle alla tirata, il primo brevetto, una gara vinta e cento anni di ditta.",
-  "novita_versione": "0.32.0",
+  "novita": "Solo motori per moto e per auto. Le moto in pista cambiano con gli anni, riprese da moto vere del museo di Praga.",
+  "novita_versione": "0.34.0",
   "giocatori": [
     1
   ],
@@ -19,5 +19,5 @@
   "livello_minimo": "zetha",
   "motore_minimo": "2.64.0",
   "categoria": "Gestionale",
-  "note": "Gestionale di motori (STATO.txt): banco prova, archivio, bottega e garage a posti, LA STORIA dal 1901 al 2000 di seguito, a epoche, col salto avanti, con gli eredi, banca, borsa, ricerca, sfide, rivali, officina a quattro livelli con la squadra (fino a 8 collaboratori nello stabilimento), finali. Dalla 0.16: cartellino, prova lunga, \"Come lo provi?\", tecnologie alle date vere, fornitori e distinta, precisione da chi lavora i pezzi, collaudatore in persona, persone MakeHuman, epoche (0.23), squadra e stabilimento (0.24), forniture in serie a lotti (0.25), gare dal muretto, anche di categoria (0.26), 115 dischi veri del 1901-1925 nel grammofono (0.27), tempo di seguito, salto avanti, notizie per data e Radio Valdora (0.28), lire vere con l'inflazione ISTAT (0.29), la tirata: il collaudo guidato dal giocatore in 45 secondi, col premio e il rischio (0.30), gli spigoli smussati (0.31). Prove: prove/."
+  "note": "Gestionale di motori (STATO.txt): banco prova, archivio, bottega e garage a posti, LA STORIA dal 1901 al 2000 di seguito, a epoche, col salto avanti, con gli eredi, banca, borsa, ricerca, sfide, rivali, officina a quattro livelli con la squadra (fino a 8 collaboratori nello stabilimento), finali. Dalla 0.16: cartellino, prova lunga, \"Come lo provi?\", tecnologie alle date vere, fornitori e distinta, precisione da chi lavora i pezzi, collaudatore in persona, persone MakeHuman, epoche (0.23), squadra e stabilimento (0.24), forniture in serie a lotti (0.25), gare dal muretto, anche di categoria (0.26), 115 dischi veri del 1901-1925 nel grammofono (0.27), tempo di seguito, salto avanti, notizie per data e Radio Valdora (0.28), lire vere con l'inflazione ISTAT (0.29), la tirata: il collaudo guidato dal giocatore in 45 secondi, col premio e il rischio (0.30), gli spigoli smussati (0.31), i trofei (0.32), le moto d'epoca in pista (0.33), via i motori per aerei (0.34). Prove: prove/."
 }

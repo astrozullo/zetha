@@ -42,3 +42,13 @@ risultati ottenuti con questi dati, di aggiungere: "The data used in this projec
 database was created with funding from NSF EIA-0196217."
 I file sono portati sulle ossa del tennista (prove/mocap-prova.py) e tagliati in cicli di due passi (prove/mocap-cicli.py).
 COME SI RIFANNO: giochi/tennis/prove/MOCAP-LEGGIMI.txt.
+
+I GESTI (dati/mosse/gesti/*.zmr), dalla 0.44.0 (27/12/2026)
+Esultanze e stizza a fine punto: dieci pezzi della stessa raccolta CMU (stessa conversione, stesse condizioni e stessa citazione
+delle corse qui sopra): 56_03 (pugni), 79_94 (grinta), 79_69 (braccia, festa), 79_74 (scatto, sfogo), 79_71 specchiato (mano),
+18_10 (macome), 80_48 (protesta), 141_21 (spalle). Portati sulle ossa del tennista e tagliati con prove/mocap-gesti.py.
+Dalla 0.45.0 altri due pezzi, stessa raccolta e stesse condizioni: 80_48, un tratto piu' lungo (arbitro), 26_09 (raccogli).
+Dalla 0.47.0 (28/12/2026) altri venti pezzi, stessa raccolta e stesse condizioni: 17_01 e 17_02 (furioso1, furioso2), 19_10 e 19_11 (lite1, lite2),
+22_21 (pugnidito), 74_03 (calcio), 10_01 (rincorsa), 79_72 (pianto1), 80_45 (pianto2), 22_03 (seduto), 82_10 (triste), 79_70 (risata1),
+13_14 (risata2), 80_44 (risata3), 111_02 (inchino), 49_06 (ruota), 87_03 (mortale), 18_15 (pollo), 90_30 (russo), 80_49 (gorilla). Ripuliti
+con prove/gesti-puliti.c.

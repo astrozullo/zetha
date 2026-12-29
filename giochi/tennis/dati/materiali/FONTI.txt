@@ -1,0 +1,97 @@
+MATERIALI DA FOTO DEL MOTORE (dalla 2.65.0, 22/12/2026), da dove vengono. Come si usano: motore-g2/gw_materiali.h.
+Un gioco copia nella sua cartella dati/materiali/ solo quelli che usa (175 KB l'uno).
+Licenza: CC0. LETTA il 22/12/2026 su https://polyhaven.com/license : "Our assets are all licensed as CC0"; si possono usare anche in
+prodotti venduti, chiudere e ridistribuire, senza obbligo di citare. Misure MD5 dei file scaricati uguali a quelle dichiarate dal sito.
+nome   materiale Poly Haven              autori                                              lato vero  file scaricato
+legno  polyhaven.com/a/rough_wood        Rob Tuytel                                          0,5 m      rough_wood_diff_1k.jpg
+ferro  polyhaven.com/a/rust_coarse_01    Dimitrios Savva (foto), Rico Cilliers (lavoraz.)    2,2 m      rust_coarse_01_diff_1k.jpg
+tela   polyhaven.com/a/hessian_230       colormass (foto), Rico Cilliers (lavorazione)       0,27 m     hessian_230_diff_1k.jpg
+Il ferro e' arrugginito. Un giro dell'immagine copre 0,9 / 0,7 / 0,4 metri (GW_GIRO_...): scelta a occhio, non la misura vera.
+Fatti con motore-g2/prepara-materiale.py (512x512, compressi ETC1):
+  legno: ... legno <cartella> 512 1 1      ferro: ... ferro <cartella> 512 1.4      tela: ... tela <cartella>
+SHA256 delle foto di partenza:
+abc46d8e3163d911220f4ec3a4043b68d2b0c6d750513f80871211acfefb2a98  rough_wood_diff_1k.jpg
+369f69eb86a7dcc4e5b6e30b1f3a4da5ce6ba50cf417de937efb4f09101f88d4  rust_coarse_01_diff_1k.jpg
+ef9ac1a0129b6d0f44b6d5beb68db7be7a0adf11e09fe52fd2cdc9370b27d4ba  hessian_230_diff_1k.jpg
+
+AGGIUNTI COL MOTORE 2.73.0 (23/12/2026; Andrea: "forse si puo' aggiungere materiali al motore?", poi "si'"). Stessa licenza: CC0, pagina
+RILETTA il 23/12/2026 (https://polyhaven.com/license: "Our assets are all licensed as CC0, which is effectively Public Domain"). MD5 dei file
+scaricati uguali a quelli dichiarati da api.polyhaven.com/files/<nome>; autori e misure letti il 23/12/2026 su api.polyhaven.com/assets.
+nome       materiale Poly Haven                    autori                                                                            lato vero
+mattone    polyhaven.com/a/red_brick_03            Rob Tuytel                                                                        1 m
+pietra     polyhaven.com/a/medieval_blocks_03      Rob Tuytel                                                                        2 m
+sassi      polyhaven.com/a/castle_wall_slates      Rob Tuytel                                                                        2,5 m
+marmo      polyhaven.com/a/marble_rock_02          Amal Kumar                                                                        2 m
+cemento    polyhaven.com/a/concrete_wall_007       Dario Barresi (lavorazione), Rico Cilliers (ripetizione), Charlotte Baglioni (foto) 2,16 m
+intonaco   polyhaven.com/a/painted_plaster_wall    Amal Kumar                                                                        2 m
+piastrelle polyhaven.com/a/long_white_tiles        Jenelle van Heerden (lavorazione), Sergej Majboroda (foto)                        1,27 m
+tegole     polyhaven.com/a/clay_roof_tiles_03      Amal Kumar                                                                        2,6 m
+asfalto    polyhaven.com/a/asphalt_track           Dimitrios Savva                                                                   2 m
+ciottoli   polyhaven.com/a/cobblestone_floor_08    Rob Tuytel                                                                        2 m
+ghiaia     polyhaven.com/a/gravel_floor            Jenelle van Heerden (lavorazione), Matterfield (foto)                             2,25 m
+terra      polyhaven.com/a/dry_mud_field_001       Rob Tuytel (foto), Rico Cilliers (lavorazione)                                    3 m
+sabbia     polyhaven.com/a/sand_02                 Charlotte Baglioni                                                                2,14 m
+erba       polyhaven.com/a/leafy_grass             Charlotte Baglioni                                                                2 m
+neve       polyhaven.com/a/snow_floor              eye-candy.xyz                                                                     2 m
+roccia     polyhaven.com/a/rock_face_03            Dario Barresi (foto), Rico Cilliers (lavorazione)                                 2,7 m
+parquet    polyhaven.com/a/herringbone_parquet     Jenelle van Heerden (lavorazione), Sergej Majboroda (foto)                        3,4 m
+lamiera    polyhaven.com/a/metal_plate             Rob Tuytel                                                                        0,5 m
+cuoio      polyhaven.com/a/leather_red_02          Rob Tuytel                                                                        0,6 m
+velluto    polyhaven.com/a/velour_velvet           colormass (foto), Rico Cilliers (lavorazione)                                     0,28 m
+Un giro dell'immagine copre la misura vera (GW_GIRO_... in gw_materiali.h).
+panno, mogano e acero sono quelli di STECCA 1.1.0, copiati uguali: fonti, impronte e modo in giochi/biliardo/dati/materiali/FONTI.txt.
+I nomi dicono l'aspetto nel gioco. Da sapere: "marmo" e' una roccia di marmo beige con le crepe, addolcita (forza 0,7) perche' sembri una
+lastra venata, non e' la foto di una lastra lucida; "neve" e' neve schiacciata su asfalto, ridotta a una grana leggera (forza 0,35);
+"erba" e' un prato basso visto dall'alto, non fili d'erba; "lamiera" e' quella coi rilievi antiscivolo.
+Fatti con motore-g2/prepara-materiale.py; dopo il nome e la cartella: lato, forza, gira, colore, macchie.
+  mattone: 512 1 0 1
+  pietra: 512 1 0 1
+  sassi: 512 1 0 1
+  marmo: 512 .7 0 .5
+  cemento: 512 1.2 0 1
+  intonaco: 512 1.2 0 .5
+  piastrelle: 512 1 0 .6
+  tegole: 512 1 0 .6
+  asfalto: 512 1 0 .3
+  ciottoli: 512 1 0 1
+  ghiaia: 512 1 0 .6
+  terra: 512 1.2 0 1
+  sabbia: 512 1 0 .4
+  erba: 512 1.1 0 .3 11
+  neve: 512 .35 0 0
+  roccia: 512 1.1 0 .6
+  parquet: 512 1 0 .6
+  lamiera: 512 .8 0 0 16
+  cuoio: 512 1 0 0
+  velluto: 512 1.5 0 0
+SHA256 delle foto di partenza:
+9c58254c099b2d211478f50a427fcdde622af24249ff2e94da41fb836f8c857f  red_brick_03_diff_1k.jpg
+3852b4a60e0f62d2914c895f884df8d58d8d12d788851d814859dae05b7620cf  medieval_blocks_03_diff_1k.jpg
+1c42fe616560553caf8f61f298750e6a2cee06bf2a4af9156a930057d02da003  castle_wall_slates_diff_1k.jpg
+2fa423b561fd6ce3782deb61de2c727821a128c2f5bdad552cba827cbe31c6d9  marble_rock_02_diff_1k.jpg
+1a5ff668a66e147d9fb795d8407ca67a144a1ca010779a5b8386137a4917a086  concrete_wall_007_diff_1k.jpg
+440310f05af089f2c93353167573403cbc3f805948203237b5d26431eeb9e19c  painted_plaster_wall_diff_1k.jpg
+0aa70e14117e9b1fbf726868675f6afa8fd62a2691f7ba3964f47796df06cd9c  long_white_tiles_diff_1k.jpg
+6719293429932a27c8ed3526b22cd65d1cd1d43194ce30fa5f4590bb3c513844  clay_roof_tiles_03_diff_1k.jpg
+05c4e79cd99160075969d37bfc6ef72be262153a410bb45510b2c23f7303894c  asphalt_track_diff_1k.jpg
+ec131f7a99a1e7f9df25d4725609c55a6dad1df487630685e9a66ecbf41ec33a  cobblestone_floor_08_diff_1k.jpg
+4e6ff82988506676cfd8a79ac3e2964af239764c0064d4566040167704c4838d  gravel_floor_diff_1k.jpg
+fa527aa4eb6151c7dab4f0a7b31722d0aa180f728af694594439d106e76f6c6d  dry_mud_field_001_diff_1k.jpg
+1429b1930308f623f3d9ff56315b0c894004731c239019353ff9bfefabe70ee9  sand_02_diff_1k.jpg
+cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a  leafy_grass_diff_1k.jpg
+8d016825951e84d03417e8e8cf563144539ecc4588a30a0c35b0134d508b58b8  snow_floor_diff_1k.jpg
+ea48e0e47ad42c8bd312476178b1248ec66f0eb19156a26a1c222f2a40caaf2d  rock_face_03_diff_1k.jpg
+d6c66492a6c4cfd4e8ed18c9cdd4e0303f3de4e04613d2adca8bc2b8f2dd2350  herringbone_parquet_diff_1k.jpg
+c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5  metal_plate_diff_1k.jpg
+8b4f967175754b7224c98cfb3f048105dbf3dd7b265c6954f7729ef0f2691112  leather_red_02_diff_1k.jpg
+e6e92d808b3456deb892ff17905f3b44717fcfbcbce9fcf03ad7abcabda799df  velour_velvet_diff_1k.jpg
+
+LE PELLI (motore 2.80.0, 26/12/2026; motore-g2/persone.h, UM_CON_PELLE_FOTO): pelle-uomo pelle-donna pelle-matura pelle-scura
+1024x1024, 699 KB l'una (compresse ETC1). Non sono di Poly Haven: sono le pelli fotografiche di MakeHuman 1.1.1, licenza CC0
+(che cosa e' stato letto e dove: motore-g2/LICENZE-PERSONE.txt, in fondo). Valgono SOLO per il corpo delle persone del motore: non sono un
+materiale da mettere su un muro. Fatte con: python3 motore-g2/genera-pelle.py <makehuman/data> <cartella> (numpy, pillow, scipy, etcpak 0.9.15).
+SHA256 delle foto di partenza (makehuman/data/skins/textures):
+862a26e335e958b70534cb5f0d7c47ef30ab148a56c42b3e9da969cf76f12963  young_lightskinned_male_diffuse.png    -> pelle-uomo
+b2a6ac8cd4f9febdb447368e29c76cd68410bb66e46d9dcfa2d5f75126eea8fc  young_lightskinned_female_diffuse.png  -> pelle-donna
+8b3232676c5b271b4f44ead68845155d93f15de641b6819561781e16701a6c59  old_lightskinned_male_diffuse2.png     -> pelle-matura
+e3f0dbb634e4c68561338f0087f7a122444e84ec56df102212f1222aa12e4d50  young_darkskinned_male_diffuse.png     -> pelle-scura

@@ -1,13 +1,13 @@
 {
   "id": "tennis",
   "titolo": "TIE-BREAK",
-  "versione": "0.43.0",
+  "versione": "0.49.1",
   "contratto": "nativo-1",
   "avvio": "tennis",
-  "novita": "Cinque trofei da prendere in 1 CONTRO COMPUTER: il primo ace, un tie-break vinto, tutti e sei i campioni battuti.",
-  "novita_versione": "0.43.0",
+  "novita": "Ogni campo ha la sua luce: ombre morbide sotto sedie e pannelli, i riflettori veri nelle partite di sera, le lampade del palazzetto al coperto. I campi, i teloni e i muri hanno la loro grana e i tennisti sono più definiti.",
+  "novita_versione": "0.49.1",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.46.0",
+  "motore_minimo": "2.73.0",
   "giocatori": [
     1
   ],

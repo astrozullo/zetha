@@ -1,0 +1,12 @@
+Materiali da foto di LULÙ 0.10.0: copie senza modifiche della raccolta del motore 2.73.0 (motore-g2/materiali).
+Licenza CC0 1.0, Poly Haven: foto, autori e licenza riga per riga in motore-g2/materiali/FONTI.txt.
+
+file               sha256 (uguale al file della raccolta: controllato il 26/12/2026)
+asfalto.etc1       851c9937f5fb7bd405bbd3e5b012a166d29abea7c7770323986934ae63bf4add
+cemento.etc1       a4e2fb7e6b9a3cf3c1b2436973ae60fd1b9cbe62074047d21278c0f2f2b8d970
+erba.etc1          315ac34f91a5ed3417d33cf576cccf3ab7755a9f77d6f5df20c3702f1d6d7ad8
+intonaco.etc1      0c16271d000e416e895ade5d7a6f4a899f86319500fadb5b11ed689e49ed2f0a
+legno.etc1         7e161022caab65a10ad58a4a0d8190dae3980109569af80da337fb83a7dc8eac
+sassi.etc1         44f4638ba4209130a406edc34d45ee8046b345a65f952c85ce0f6f5e920ca322
+tegole.etc1        2d9b847e79f9261726dfddf39d9aa4892012ddbeb5ff41599bf4640b8cb15492
+terra.etc1         12eac5f3fc410718ac628b4a958612529daea8c5a2304b755b8da437c679ead6

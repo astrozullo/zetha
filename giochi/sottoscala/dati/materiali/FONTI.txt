@@ -1,0 +1,44 @@
+MATERIALI DI SOTTOSCALA (dalla 1.1.0, 23/12/2026), da dove vengono. Si rifanno con prove/materiali/fai-materiali.py (parametri li' dentro).
+Licenza: CC0. LETTA il 23/12/2026 su https://polyhaven.com/license ; si possono usare anche in prodotti venduti, chiudere e
+ridistribuire, senza obbligo di citare. MD5 dei file scaricati (*_diff_1k.jpg) uguali a quelli dichiarati dal sito
+(api.polyhaven.com/files/<nome>); autori letti lo stesso giorno su api.polyhaven.com/info/<nome>.
+Il nome del file dice l'aspetto nel gioco, non che cosa fosse l'oggetto fotografato.
+
+file | materiale Poly Haven (polyhaven.com/a/...) | autori | dove nel gioco
+carta | decrepit_wallpaper | Rob Tuytel | carta da parati (sopra: righe e rombi di sempre, disegnati)
+zoccolo | painted_concrete | Dario Barresi (lavorazione), Dimitrios Savva (foto) | fascia verde bassa dei muri
+graniglia | worn_tile_floor | Dimitrios Savva | pavimento dell'ingresso: fughe e usura
+graniglia | terrazzo_tiles | Amal Kumar | pavimento dell'ingresso: scaglie
+lenzuolo | rough_linen | colormass (foto), Rico Cilliers (lavorazione) | lenzuola sui mobili: trama
+lenzuolo | concrete_wall_006 | Dario Barresi (lavorazione), Charlotte Baglioni (foto) | lenzuola sui mobili: macchie
+assi | weathered_brown_planks | Dimitrios Savva (foto), Rico Cilliers (lavorazione) | pavimenti di legno
+cotto | terracotta_floor_tiles | Dimitrios Savva | pavimento della cucina
+soffitto | peeling_painted_wall | Dimitrios Savva | soffitti
+legno | wood_table_worn | Dimitrios Savva (foto), Rico Cilliers (lavorazione) | mobili, porte, scala
+vernice | green_rough_planks | Rob Tuytel | scuri, porticina dipinta
+tappeto | dirty_carpet | Rohit Seervi | tappeti
+muffa | worn_mossy_plasterwall | Amal Kumar | facciata della villa
+fango | brown_mud_leaves_01 | Rob Tuytel | giardino
+corteccia | bark_brown_02 | Rob Tuytel | alberi
+assi-ore5 | dark_wooden_planks | Amal Kumar | assi dentro il sottoscala
+malta-ore5 | concrete_wall_005 | Dario Barresi (lavorazione), Dimitrios Savva (foto) | malta del sottoscala
+marmo, ferro, tela, panno, ghiaia, mattone, cemento, tegole, terra | copie dalla raccolta del motore 2.73.0: fonti in motore-g2/materiali/FONTI.txt
+
+SHA256 delle foto di partenza:
+895823967eba5296c0928694d1299964aa1884184215c510515fb246f5bbe4ec  decrepit_wallpaper_diff_1k.jpg
+eac7181921fdafb99aa46be75b664b32387c203e11e11b69ef352ad2aaae1203  painted_concrete_diff_1k.jpg
+37ae54f7dc6801cff9024ef8cf5d1b9eb91055743cd3438a45dd01b4cdc9d267  worn_tile_floor_diff_1k.jpg
+462e3e719cda0472a33152523cf5ca2fc660e1c5869348be1609ba3dca12a2ef  terrazzo_tiles_diff_1k.jpg
+04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57  rough_linen_diff_1k.jpg
+fea247dd085cd05d8deb335234c834764d622029da351f8bcc8913935316bacd  concrete_wall_006_diff_1k.jpg
+94833feda44e025a9139f7b5723ea84e4f0258d3b54939a79e1013c133085e29  weathered_brown_planks_diff_1k.jpg
+966ff423065e4a4ce9490864fba61fdb491985d4a2c60eb2b85181c7e7edcd5d  terracotta_floor_tiles_diff_1k.jpg
+21455a65cae020ef32f79a00605eb706d7bbd2d47716485a94a3f6571460d254  peeling_painted_wall_diff_1k.jpg
+092ab3465a6a24b24d092ea86865f332c3bd239b8eb2fd664b70357082031a3f  wood_table_worn_diff_1k.jpg
+c14e48538f5fca3d8e9aaa14900be805c11cc5b5c95cde7e6ff9b409decb8ce4  green_rough_planks_diff_1k.jpg
+b0ef2b248cb7dfa1d33f1b2215fb3b83e815527d4091a2c3a423bdcd63bef60a  dirty_carpet_diff_1k.jpg
+415cbcbe8f70269569aa4f2f1efc13ca1bd5f2fabc791dff428ef0fa243e1e9e  worn_mossy_plasterwall_diff_1k.jpg
+c598c555f13cd5328409fd5e2a45496a26e319e52299e3959042f1449c2f1b06  brown_mud_leaves_01_diff_1k.jpg
+920fa0bed0c9d78c1d530e99795113afd532d7db746de440f4a85d7c83ed0f1a  bark_brown_02_diff_1k.jpg
+e8216baa6b2d701b5523fcb904d45570acf7b96d160ef815e96e2dbfa82bdd9b  dark_wooden_planks_diff_1k.jpg
+a06a7246e8d220badf4ab7225b6a69d6fe87238816f68efa0cd3523f6ba75cc9  concrete_wall_005_diff_1k.jpg

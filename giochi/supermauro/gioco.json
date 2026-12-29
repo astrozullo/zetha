@@ -1,11 +1,11 @@
 {
   "id": "supermauro",
   "titolo": "SUPER MAURO",
-  "versione": "1.0.1",
+  "versione": "1.1.0",
   "contratto": "nativo-1",
   "avvio": "supermauro",
-  "novita": "La storia comincia dalla festa della vendemmia, coi dialoghi scritti, e dal menu si riguardano le scene. Sette livelli piu' lunghi e vari: piattaforme che si muovono, tappi a molla, assi che cedono e ventuno grappoli d'oro nascosti. C'e' la modalita' facile per i piu' piccoli, con livelli tutti suoi. La partita si salva da sola, a meta' livello c'e' la bandierina, i livelli gia' aperti si rigiocano dal menu e il joystick vibra.",
-  "novita_versione": "1.0.1",
+  "novita": "Arriva la modalita' DIFFICILE, per chi ha gia' finito il gioco: sette livelli suoi, tre cuori, piu' del doppio dei nemici, sassi a ripetizione e mostri piu' duri. Niente bandierina: finiti i cuori, il livello si rifa' da capo. Ha i suoi grappoli d'oro da trovare. FACILE e NORMALE non cambiano.",
+  "novita_versione": "1.1.0",
   "nato": "2026-12-15",
   "giocatori": [
     1
