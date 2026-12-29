@@ -1,0 +1,2 @@
+PROVA DEL BLOCCO DELLA FIRMA (29/12/2026)
+Questo file NON e' nell'elenco firmato: una console col blocco lo deve rifiutare.
