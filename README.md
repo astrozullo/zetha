@@ -34,7 +34,7 @@ Nelle nostre prove dopo un quarto d'ora si giocava. Nel frattempo la console si 
 
 ## I giochi
 
-I primi sei sono già nella scheda, gli altri si scaricano gratis dalla console. Con internet si aggiorna tutto da solo.
+I primi sei sono già nella scheda, nella versione del 23 dicembre 2026; gli altri si scaricano gratis dalla console. Con internet si aggiorna tutto da solo.
 
 | | | |
 |:---:|:---:|:---:|
@@ -73,7 +73,7 @@ Per tornare a 500, apri `config.txt` sulla scheda e cancella le righe da `# ZETH
 
 - La scheda funziona solo sul Raspberry Pi in cui è stata accesa la prima volta. Togliendola, il Raspberry Pi torna quello di prima; solo il suo programma di avvio, se è più vecchio di maggio 2025, viene aggiornato a quello ufficiale.
 - La console non chiede account e non manda i tuoi dati a nessuno.
-- Programmi e caratteri di altri autori hanno le loro licenze: `LICENZE-SISTEMA.txt` qui e la cartella `LICENZE` del ramo `console`.
+- Programmi, immagini, suoni e caratteri di altri autori hanno le loro licenze: sulla console in *Impostazioni > Informazioni > Licenze e ringraziamenti*, qui in `LICENZE-SISTEMA.txt` e nella cartella `LICENZE` del ramo `console`.
 
 </details>
 
