@@ -42,7 +42,7 @@ I primi sei sono già nella scheda, nella versione del 23 dicembre 2026; gli alt
 | ![POLVERE RALLY](immagini/gioco-polvere.jpg)<br>**POLVERE RALLY**<br>Rally, anche in due | ![SOTTOSCALA](immagini/gioco-sottoscala.jpg)<br>**SOTTOSCALA**<br>Horror, vietato ai minori di 18 anni | ![STECCA](immagini/gioco-biliardo.jpg)<br>**STECCA**<br>Biliardo, anche in due |
 | ![FAGLIA](immagini/gioco-faglia.jpg)<br>**FAGLIA**<br>Rompicapo a blocchi | ![INVERTIGO](immagini/gioco-invertigo.jpg)<br>**INVERTIGO**<br>Rompicapo sui muri, anche in due | ![SUPER MAURO](immagini/gioco-supermauro.jpg)<br>**SUPER MAURO**<br>Platform 2D |
 | ![BIELLA WORKS](immagini/gioco-biella.jpg)<br>**BIELLA WORKS** *(in prova)*<br>Una ditta di motori dal 1901 | ![JARL](immagini/gioco-jarl.jpg)<br>**JARL** *(in prova)*<br>Saga vichinga | ![LULÙ](immagini/gioco-lulu.jpg)<br>**LULÙ** *(in prova)*<br>Un bassotto in giardino |
-| ![SCINTILLA](immagini/gioco-scintilla.jpg)<br>**SCINTILLA** *(in prova)*<br>Rompi i mattoni, anche in due | ![STRATI](immagini/gioco-strati.jpg)<br>**STRATI** *(in prova)*<br>Mahjong solitario | ![TIE-BREAK](immagini/gioco-tennis.jpg)<br>**TIE-BREAK** *(in prova)*<br>Tennis |
+| ![SCINTILLA](immagini/gioco-scintilla.jpg)<br>**SCINTILLA**<br>Rompi i mattoni, anche in due | ![STRATI](immagini/gioco-strati.jpg)<br>**STRATI** *(in prova)*<br>Mahjong solitario | ![TIE-BREAK](immagini/gioco-tennis.jpg)<br>**TIE-BREAK** *(in prova)*<br>Tennis, anche in due |
 | ![CARTA CANTA](immagini/gioco-carte.jpg)<br>**CARTA CANTA** *(in prova)*<br>Briscola, scopa e tressette | ![GAMBE!](immagini/gioco-gambe.jpg)<br>**GAMBE!** *(in prova)*<br>Si gioca col corpo davanti alla TV | |
 
 *In prova* vuol dire che si gioca già, ma può ancora cambiare.
