@@ -1,25 +1,26 @@
 {
   "id": "gambe",
   "titolo": "GAMBE!",
-  "versione": "0.3.2",
+  "versione": "0.4.0",
   "contratto": "nativo-1",
   "avvio": "gambe",
-  "novita": "Gioco nuovo: si gioca col corpo, in piedi davanti alla TV. Quattro percorsi da scegliere, poi lo schermo dice cosa fare",
-  "novita_versione": "0.3.2",
+  "novita": "Adesso si sceglie: col corpo, saltando davvero davanti alla TV, oppure col pad, premendo il tasto giusto in tempo. E tre livelli per ogni percorso",
+  "novita_versione": "0.4.0",
   "nato": "2026-12-28",
   "giocatori": [
     1,
     1
   ],
   "insieme": 1,
-  "descrizione": "Si gioca col corpo, in piedi davanti alla TV: lo schermo dice salta, abbassati, alzati, destra, sinistra, corri, pugno. Niente tasti, solo il percorso da scegliere.",
-  "presentazione": "Niente tasti, servono le gambe. Lo schermo grida salta, abbassati, corri, e tu lo fai davvero, in piedi davanti alla TV: sul tetto di un treno nel canyon, sui tetti della città di notte, sopra la lava, sulla Luna. Ogni tanto in mezzo alla strada c'è qualcuno che non si sposta: per quello c'è il pugno.",
+  "descrizione": "Si gioca col corpo, in piedi davanti alla TV: lo schermo dice salta, abbassati, destra, sinistra, corri, pugno, e tu lo fai davvero, senza pad. Oppure si sceglie il pad: il tasto giusto prima che arrivi l'ostacolo. Quattro percorsi, tre livelli.",
+  "presentazione": "Qui salti tu, davvero: in piedi davanti alla TV, senza pad in mano. Lo schermo grida salta, abbassati, corri, e chi gioca lo fa col corpo: sul tetto di un treno nel canyon, sui tetti della città di notte, sopra la lava, sulla Luna. È fatto per far muovere i bambini, e i grandi con loro. Se invece vuoi stare sul divano, scegli il pad: il tasto giusto, prima che arrivi l'ostacolo.",
   "genere": "movimento",
   "categoria": "Sport",
   "copertina": "dati/copertina.png",
   "copertina_scena": false,
   "copertina_come": "foto del gioco col titolo e la costa ZETHA (28/12/2026); dati/fondo.png = la stessa foto senza scritte. Come: prove/copertina.py",
-  "note": "Quattro percorsi. Nessun salvataggio.",
+  "note": "Quattro percorsi, tre livelli, col corpo o col pad. Si salvano solo le stelle prese col pad.",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.83.0"
+  "motore_minimo": "2.83.0",
+  "comandi": "tastiera"
 }

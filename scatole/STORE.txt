@@ -9,7 +9,6 @@ eclisse finito
 sottoscala finito
 strati prova
 biella prova
-jarl prova
 lulu prova
 tennis prova
 supermauro finito
@@ -17,3 +16,4 @@ faglia finito
 carte prova
 gambe prova
 scintilla finito
+jarl finito

@@ -79,3 +79,8 @@ crediti=Foto di Poly Haven, CC0 1.0. Oltre agli autori già citati: Greg Zaal, J
 crediti=== Le musiche
 crediti=Not Jam Music Pack, di Not Jam. CC0 1.0.
 crediti=~ not-jam.itch.io
+
+[jarl]
+crediti=== Le musiche
+crediti=Le musiche sono generate con ElevenLabs Music, anche le sette dell'inverno, del viaggio con Ibn Fadlan e della terra oltre il mare.
+crediti=~ elevenlabs.io
