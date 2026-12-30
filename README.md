@@ -1,6 +1,6 @@
 # ZETHA
 
-**Una console di giochi gratuita per Raspberry Pi 4.** Copi i file su una microSD, accendi e giochi sulla TV: quindici giochi, tutti gratis.
+**Una console di giochi gratuita per Raspberry Pi 4.** Copi i file su una microSD, accendi e giochi sulla TV: diciassette giochi, tutti gratis.
 
 [**Scarica ZETHA (647 MB)**](https://github.com/astrozullo/zetha/archive/refs/heads/scheda-completa.zip) · [**Manuale (PDF)**](https://github.com/astrozullo/zetha/raw/main/ZETHA-manuale-console.pdf)
 
@@ -43,6 +43,7 @@ I primi sei sono già nella scheda, nella versione del 23 dicembre 2026; gli alt
 | ![FAGLIA](immagini/gioco-faglia.jpg)<br>**FAGLIA**<br>Rompicapo a blocchi | ![INVERTIGO](immagini/gioco-invertigo.jpg)<br>**INVERTIGO**<br>Rompicapo sui muri, anche in due | ![SUPER MAURO](immagini/gioco-supermauro.jpg)<br>**SUPER MAURO**<br>Platform 2D |
 | ![BIELLA WORKS](immagini/gioco-biella.jpg)<br>**BIELLA WORKS** *(in prova)*<br>Una ditta di motori dal 1901 | ![JARL](immagini/gioco-jarl.jpg)<br>**JARL** *(in prova)*<br>Saga vichinga | ![LULÙ](immagini/gioco-lulu.jpg)<br>**LULÙ** *(in prova)*<br>Un bassotto in giardino |
 | ![SCINTILLA](immagini/gioco-scintilla.jpg)<br>**SCINTILLA** *(in prova)*<br>Rompi i mattoni, anche in due | ![STRATI](immagini/gioco-strati.jpg)<br>**STRATI** *(in prova)*<br>Mahjong solitario | ![TIE-BREAK](immagini/gioco-tennis.jpg)<br>**TIE-BREAK** *(in prova)*<br>Tennis |
+| ![CARTA CANTA](immagini/gioco-carte.jpg)<br>**CARTA CANTA** *(in prova)*<br>Briscola, scopa e tressette | ![GAMBE!](immagini/gioco-gambe.jpg)<br>**GAMBE!** *(in prova)*<br>Si gioca col corpo davanti alla TV | |
 
 *In prova* vuol dire che si gioca già, ma può ancora cambiare.
 
