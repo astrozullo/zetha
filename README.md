@@ -6,8 +6,8 @@
 
 ## Cosa serve
 
-- **Raspberry Pi 4** col suo alimentatore. Provata sul modello da 1 GB; il Pi 5 e i modelli più vecchi non vanno.
-- **Dissipatori**, meglio un case con ventola: ZETHA fa lavorare la grafica più veloce del normale.
+- **Raspberry Pi 4** col suo alimentatore. Provata sul modello da 1 GB; il Pi 5 e i modelli più vecchi non vanno. Se non ce l'hai, un kit completo è [su Amazon](https://amzn.eu/d/08wHYeMN) (i pad sono a parte).
+- **Dissipatori**, meglio un case con ventola: ZETHA fa lavorare la grafica più veloce del normale. Provati: [questa ventola](https://amzn.eu/d/0cpYa9aR) e [questo kit non ufficiale](https://amzn.eu/d/085dRaeU) con case, ventola, dissipatori e alimentatore con interruttore (il Raspberry Pi è a parte).
 - **microSD da 8 a 32 GB.** Viene cancellata.
 - **TV** con cavo HDMI.
 - **Un pad.** Provati: [GameSir Nova Lite](https://gamesir.com/products/gamesir-nova-lite) (analogico) e la coppia economica [Twin](https://www.aliexpress.com/item/1005012469450369.html). Va anche una tastiera USB, novità ancora poco provata. SOTTOSCALA vuole il pad analogico.
