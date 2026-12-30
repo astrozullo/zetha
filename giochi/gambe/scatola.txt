@@ -1,0 +1,6 @@
+formato=1
+gioco=gambe
+versione=0.3.2
+sha256=896927e52117eb6875f4437c48cd5587266b994be2609edca4e98415556e013d
+aventi=9000
+dati=chiusi

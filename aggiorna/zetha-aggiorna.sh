@@ -1,7 +1,35 @@
 #!/bin/sh
-# zetha-aggiorna.sh 2.5.0 (21/12/2026; 2.4.0 del 21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
+# zetha-aggiorna.sh 2.6.5 (30/12/2026; 2.6.3 del 27/12/2026; 2.6.2 del 24/12/2026; 2.6.1 del 24/12/2026; 2.6.0 del 23/12/2026; 2.5.0 del 21/12/2026; 2.4.0 del 21/12/2026; 2.3.0 del 18/12/2026; 2.2.0 del 18/12/2026; 2.0.0 del 17/12/2026; 1.4.0 del 17/12/2026; 1.3.0 del 12/12/2026 sera; 1.2.0 del 12/12/2026; 1.1.0 dell'11/12/2026; 1.0.5 del 6/12/2026; 1.0.4 del 27/11/2026; 1.0.3 del 23/11/2026; 1.0.2 del 22/11/2026; 1.0.1 del 21/11/2026; 1.0.0 del 20/11/2026; 0.2.0 e 0.1.0 del 18/11/2026) - AGGIORNATORE della console ZETHA nativa.
 # La riga qui sotto la leggono il carosello e gli installatori: resta nelle prime righe, scritta cosi'.
-VERSIONE_AGG=2.5.0
+VERSIONE_AGG=2.6.5
+# 2.6.5 (30/12/2026; Andrea: "Quando vado nella ludoteca e' un po' lento", "Aggiornatore intendevo"). LE RICHIESTE DEL CAROSELLO PIU'
+#   VELOCI. Con 33 giochi una "cerca" lanciava circa 1.800 programmini (sed, awk, od...) e il resoconto dopo ogni installazione circa
+#   3.400: adesso le versioni di tutti i giochi si leggono con un programma solo (tavola), le cose che non cambiano durante una
+#   lettura si chiedono una volta (memo_accendi), "cerca" non rifa' le pulizie di inizio_giro (le fa il controllo di ogni quarto
+#   d'ora, e ogni installazione), e piu' richieste di fila si servono subito, col resoconto a GitHub UNA volta alla fine. La firma,
+#   il lucchetto, i permessi: stessi controlli di prima. NON contiene la 2.6.4 (tester, sul PC, mai promossa).
+#   Prova: prove/aggiorna/prova-veloce.sh.
+# 2.6.3 (27/12/2026; Andrea, rientrato: "Ora se accendo la Pi possiamo terminare il discorso sicurezza?"). MODO "RIFIUTA": di un
+#   commit non firmato bene con la chiave di ZETHA la console non installa NIENTE e resta all'ultimo firmato bene. Cambia una
+#   riga sola (FIRMA_MODO). Si promuove solo con la parola di Andrea e solo dopo aver letto "buona" negli esiti della sua Pi.
+# 2.6.2 (24/12/2026; Andrea sceglie "Sul tuo PC, firmo li'"). LA CHIAVE PUBBLICA E' QUI (FIRMA_PUB, impronta 414a50978cae3e31): la
+#   privata e' nata sul suo PC il 24/12/2026 alle 11:15 e sta solo li'. Modo "avvisa": dice com'e' la firma, installa lo stesso.
+# 2.6.1 (24/12/2026; Andrea: "Occupiamoci della firma si'"). LA CHIAVE STA SOLO SUL PC DI ANDREA. Windows da solo firma con le RSA
+#   e non con le Ed25519: firma_controlla accetta una chiave pubblica RSA 3072 (564 lettere) o Ed25519 (60). Il resto e' la 2.6.0.
+# 2.6.0 (23/12/2026; Andrea, dopo lo studio "cosa manca a ZETHA per essere una vera console": "Sugli aggiornamenti firmati devi
+#   dirmi tu cosa si puo' fare", poi "e la firma?"). LA FIRMA DEGLI AGGIORNAMENTI. aggiorna/firma.sh, documenti/FIRMA-23-12.md.
+#   Chi riempie i depositi (riempi-console.sh 2.3.0) mette nella cartella FIRMA/ l'elenco delle impronte di tutti i file,
+#   firmato con la chiave privata di ZETHA, che non sta su GitHub. Qui: scaricato un commit nuovo, firma_ramo controlla la
+#   firma dell'elenco con la chiave PUBBLICA scritta in questo file (FIRMA_PUB), poi che i file siano quelli dell'elenco, poi
+#   che l'elenco non sia piu' vecchio di uno gia' visto. L'esito va nel rapporto e in stato.txt ("firma degli aggiornamenti").
+#   FIRMA_MODO=avvisa: lo dice e installa lo stesso (per cominciare, finche' non si e' visto che tutto arriva firmato).
+#   FIRMA_MODO=rifiuta: di un commit non firmato bene non installa NIENTE e rimette il deposito all'ultimo commit firmato bene
+#   (refs/zetha/firmato); se non ce n'e' ancora uno, si ferma li'. Si passa a "rifiuta" con un aggiornatore nuovo, quando lo
+#   dice Andrea.
+#   CON FIRMA_PUB VUOTA LA FIRMA E' SPENTA: non controlla niente e lo scrive in stato.txt. La chiave privata nasce sul PC
+#   di Andrea (prove/pc/firma/zetha-firma-crea.bat) e non esce da li'; la pubblica e' la riga di pubblica.txt, li' accanto.
+#   Al banco: AGG_FIRMA_PUB e AGG_FIRMA_MODO (solo con AGG_BANCO); senza AGG_FIRMA_PUB al banco la firma e' spenta anche se
+#   qui dentro c'e' una chiave, cosi' le prove di prima non cambiano. Prova: prove/store/prova-store.sh, punto N.
 # 2.5.0 (21/12/2026; Andrea: "la ZETHA in accensione impiega un po' troppo", e il 21/12 "Si" alle due modifiche dell'avvio):
 #   1. LA CONSOLE NON ASPETTA PIU' LA RETE (avvio_senza_rete). La riga After= di zetha-nativa.service diceva
 #      systemd-user-sessions.service, che parte dopo network.target, cioe' dopo NetworkManager: MISURATO sulla Pi 4 il 21/12,
@@ -279,6 +307,11 @@ DPKGQ=${AGG_DPKGQ-dpkg-query}
 if [ -n "$BANCO" ]; then APT=${AGG_APT-}; DPKGQ=${AGG_DPKGQ-}; fi
 PACSTATO=$A/pacchetti-stato.txt
 PACLOG=$A/pacchetti.log
+FIRMA_PUB="MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAxmIk+qqM8vSTGM+sHH2c9D5eQuV8uX2dtxnlQh+Z1TwsV0Oow8MhzhpKxC61meFaB6jwZDnVZGz6j7CFgAQfINlVLT4rayoi/7I6pNdHA0GW6VG2UfCCw3hVPqwaPXLm6c4+ux6GL9ZC4gYG021yPnmSTX4lSvnW0QTFDJ0zyrxwFVPTPvimE0JAKXgre3yAOfWK7d9DgQ9vkfEJTn5cwo5FicuKGk1jlFB5PFEvKGApbY4x8SjnoEEu0PMpqS4bN1KZV8wPF27eGtQqQbDZuZjXwmOQQYcZ1HxM2LQSqhezdxYK6xEVb+PIglJdz9RPAX4XlrIw8VW09HmEA4eWty8Tx53Kcip1BQS45FaxNUe/dH4/rrzGvLUyTe4Kz4+jtkduA0nvWgSbCfhr+ncZmHIvNSL00tjFSqq7wHBu1+MPj6U0c03VcoL2xTlVXKUgLhtyoSBeC6Q5+OlSHCx2KIfwYbMkNAybmNHVKzjXA0C1/xxcX9MspHeHrFHmESapAgMBAAE="                                         # 2.6.0: la chiave pubblica di ZETHA, UNA RIGA (pubblica.txt del PC). Vuota = firma spenta
+FIRMA_MODO=rifiuta                                   # 2.6.3: rifiuta (fino alla 2.6.2: avvisa; vedi in cima)
+if [ -n "$BANCO" ]; then FIRMA_PUB=${AGG_FIRMA_PUB-}; FIRMA_MODO=${AGG_FIRMA_MODO-$FIRMA_MODO}; fi   # al banco: spenta se la prova non da' la sua chiave
+FIRMA_STATO=$A/firma-stato.txt                       # il commit e l'esito dell'ultimo controllo della firma
+FIRMA_NUMERO=$A/firma-numero                         # il numero piu' alto letto in un elenco firmato bene
 G7=$A/grafica-700.txt                                # 2.4.0: la grafica a 700 MHz
 G7_TENTATIVI=${AGG_G7_TENTATIVI:-2}
 export HOME=${HOME:-/root} GIT_TERMINAL_PROMPT=0
@@ -295,7 +328,7 @@ rap() { echo "$*" >> "$RAP"; log "$*"; }
 campo() { [ -f "$2" ] && tr -d '\n' < "$2" | sed -n "s/.*\"$1\" *: *\"\([^\"]*\)\".*/\1/p"; }        # campo <chiave> <file json>
 numero() { [ -f "$2" ] && tr -d '\n' < "$2" | sed -n "s/.*\"$1\" *: *\([0-9][0-9]*\).*/\1/p"; }
 maggiore() { # maggiore <a> <b>: vero se la versione a e' piu' alta della b (numeri separati da punti)
-  [ -n "$1" ] || return 1; [ -n "$2" ] || return 0
+  [ -n "$1" ] || return 1; [ -n "$2" ] || return 0; [ "$1" != "$2" ] || return 1      # 2.6.5: uguali = no, senza lanciare niente
   awk -v a="$1" -v b="$2" 'BEGIN { n = split(a, x, "."); m = split(b, y, "."); k = n > m ? n : m
     for (i = 1; i <= k; i++) { p = x[i] + 0; q = y[i] + 0; if (p > q) exit 0; if (p < q) exit 1 } exit 1 }'
 }
@@ -310,7 +343,27 @@ livello_nome() { case "$1" in pawky) echo PAWKY;; zetha) echo ZETHA;; zetha-pro)
 livello_console() { _l=$(sed -n 's/^livello=\([a-z-]*\).*/\1/p' "$MACCHINA" 2>/dev/null | head -1); [ "$(livello_num "$_l")" -gt 0 ] && echo "$_l" || echo pawky; }
 
 # ------------------------------------------------------------------ generazioni del motore
+# 2.6.5, la memoria di una lettura: vale solo fra memo_accendi e memo_spegni, dove NIENTE cambia (la risposta a "cerca", l'elenco)
+NL='
+'
+M_GEN=""; M_GM=""; M_LUC=""; M_PI=""
+memo_accendi() {
+  memo_spegni; _mg=$(gen_tutte); _mv=$NL; _ml=$NL
+  for _mn in $(gen_numeri); do _mp=$(gm_di "$_mn"); _mv="$_mv$_mp|$(ver_gm "$_mp")$NL"; done; M_GM=$_mv
+  for _mn in $(gen_numeri); do _mp=$(gm_di "$_mn"); _ml="$_ml$_mp|$(lucchetto_di "$_mp")$NL"; done; M_LUC=$_ml
+  M_GEN=$_mg; if pi_giusta; then M_PI=0; else M_PI=1; fi; }
+memo_spegni() { M_GEN=""; M_GM=""; M_LUC=""; M_PI=""; }
+# in_tavola <tavola> <nome>: mette in VAL la riga "nome|valore" della tavola (vuoto se non c'e'), senza lanciare programmi
+in_tavola() { VAL=${1#*"$NL$2|"}; if [ "$VAL" = "$1" ]; then VAL=""; return 1; fi; VAL=${VAL%%"$NL"*}; }
+tavola() { # tavola <cartella dei giochi> <campo>: "id|valore" di ogni gioco.json, letti tutti da un programma solo; il valore e' quello di campo()
+  set -- "$1" "$2" "$1"/*/gioco.json; _tk=$2; [ -f "$3" ] || { echo "$NL"; return 0; }; shift 2
+  echo; LC_ALL=C awk -v k="$_tk" '
+    function esce(  m, v, n, p) { if (f == "") return; v = ""
+      while (match(t, "\"" k "\" *: *\"[^\"]*\"")) { m = substr(t, RSTART, RLENGTH); t = substr(t, RSTART + RLENGTH); sub(/^"[^"]*" *: *"/, "", m); v = substr(m, 1, length(m) - 1) }
+      n = split(f, p, "/"); print p[n - 1] "|" v }
+    FNR == 1 { esce(); f = FILENAME; t = "" } { t = t $0 } END { esce(); print "" }' "$@"; }
 gen_tutte() { # "numero cartella livello stato", una riga per generazione (dal ramo; se il ramo non c'e', dall'ultima copia)
+  if [ -n "$M_GEN" ]; then echo "$M_GEN"; return; fi
   { cat "$REPO/generazioni.txt" 2>/dev/null || cat "$GENQUI" 2>/dev/null; } | awk '
     $1 ~ /^[0-9]+$/ && $1 + 0 > 0 && NF >= 4 && $2 ~ /^motore(-[a-z0-9]+)*$/ && !v[$1 + 0] && !c[$2] { v[$1 + 0] = 1; c[$2] = 1; print $1 + 0, $2, $3, $4 }
     END { if (!v[1]) print "1 motore pawky aperta" }'
@@ -332,7 +385,8 @@ raylib_inc() { _c=$(gen_cartella "$1"); [ -f "$BASE/$_c/include/raylib.h" ] && e
 raylib_lib() { _c=$(gen_cartella "$1"); [ -f "$BASE/$_c/lib/libraylib.a" ] && echo "$BASE/$_c/lib/libraylib.a" || echo "$BASE/lib/libraylib.a"; }
 
 # ------------------------------------------------------------------ versioni: installate e nel ramo
-ver_gm() { [ -x "$1" ] && "$1" --versione 2>/dev/null | sed -n 's/.*programma \([0-9][0-9.]*\).*/\1/p' | head -1; }
+ver_gm() { if [ -n "$M_GM" ] && in_tavola "$M_GM" "$1"; then echo "$VAL"; return; fi
+  [ -x "$1" ] && "$1" --versione 2>/dev/null | sed -n 's/.*programma \([0-9][0-9.]*\).*/\1/p' | head -1; }
 ver_motore_inst() { ver_gm "$(gm_di "${1:-1}")"; }
 ver_motore_repo() { _vc=$(gen_cartella "${1:-1}")     # 2.0.0: se il motore del ramo e' pronto la versione la dice pronto.txt
   if [ -f "$REPO/$_vc/pronto.txt" ]; then pronto_campo versione "$REPO/$_vc/pronto.txt"
@@ -360,8 +414,8 @@ ver_gioco_repo() { campo versione "$REPO/giochi/$1/gioco.json"; }
 ver_gioco_inst() { campo versione "$BASE/giochi/$1/gioco.json"; }
 titolo_gioco() { _t=$(campo titolo "$REPO/giochi/$1/gioco.json"); [ -n "$_t" ] || _t=$(campo titolo "$BASE/giochi/$1/gioco.json"); [ -n "$_t" ] || _t=$1; echo "$_t"; }
 installato() { [ -f "$BASE/giochi/$1/gioco.json" ]; }
-giochi_repo() { for _d in "$REPO"/giochi/*/; do [ -f "$_d/gioco.json" ] && { [ -f "$_d/costruisci.sh" ] || [ -f "$_d/scatola.bin" ] || [ -f "$_d/gioco.so" ]; } && basename "$_d"; done; }
-giochi_inst() { for _d in "$BASE"/giochi/*/; do [ -f "$_d/gioco.json" ] && basename "$_d"; done; }
+giochi_repo() { for _d in "$REPO"/giochi/*/; do [ -f "$_d/gioco.json" ] && { [ -f "$_d/costruisci.sh" ] || [ -f "$_d/scatola.bin" ] || [ -f "$_d/gioco.so" ]; } && { _d=${_d%/}; echo "${_d##*/}"; }; done; }
+giochi_inst() { for _d in "$BASE"/giochi/*/; do [ -f "$_d/gioco.json" ] && { _d=${_d%/}; echo "${_d##*/}"; }; done; }
 gen_gioco_repo() { _g=$(gen_di_versione "$(campo motore_minimo "$REPO/giochi/$1/gioco.json")"); echo "${_g:-1}"; }
 gen_gioco_inst() { # la generazione di un gioco installato: la dice il collegamento (e' lui che sceglie il motore), poi il timbro
   _p=$(campo avvio "$BASE/giochi/$1/gioco.json"); _t=$(readlink "$BASE/giochi/$1/$_p" 2>/dev/null); _g=""
@@ -369,6 +423,16 @@ gen_gioco_inst() { # la generazione di un gioco installato: la dice il collegame
   [ -n "$_g" ] || _g=$(grep -a -o 'ZETHA-GIOCO generazione=[0-9]*' "$BASE/giochi/$1/gioco.so" 2>/dev/null | head -1 | sed 's/.*=//')
   echo "${_g:-1}"
 }
+T_GEN=""; T_AVVIO=""
+tavola_gen() { # 2.6.5: T_GEN = "id|generazione" dei giochi installati, come gen_gioco_inst ma coi collegamenti letti tutti insieme
+  T_AVVIO=$(tavola "$BASE/giochi" avvio)$NL; _tl="$NL$(find "$BASE/giochi" -mindepth 2 -maxdepth 2 -type l -printf '%P|%l\n' 2>/dev/null)$NL"
+  _tc="$NL$(gen_tutte | awk '{ print $2 "|" $1 }')$NL"; _tg=$NL
+  for _ti in $(giochi_inst); do
+    in_tavola "$T_AVVIO" "$_ti"; _tn=""
+    if [ -n "$VAL" ] && in_tavola "$_tl" "$_ti/$VAL"; then case "$VAL" in ../../*/gm) VAL=${VAL#../../}; in_tavola "$_tc" "${VAL%/gm}"; _tn=$VAL;; esac; fi
+    [ -n "$_tn" ] || _tn=$(gen_gioco_inst "$_ti")
+    _tg="$_tg$_ti|$_tn$NL"
+  done; T_GEN=$_tg; }
 giochi_modulo() { # <generazione>: i giochi installati come moduli del motore di quella generazione
   for _m in $(giochi_inst); do
     _p=$(campo avvio "$BASE/giochi/$_m/gioco.json")
@@ -424,12 +488,13 @@ motore_da_portare() { # <id di un gioco del ramo>: scrive la generazione se prim
 scatole_accese() { [ -f "$SCAT/console.key" ] && [ -f "$SCAT/numero" ]; }                       # 1.1.0
 NUMERO=$(cat "$SCAT/numero" 2>/dev/null | tr -cd '0-9' | cut -c1-4)
 chiave_gioco() { [ -n "$NUMERO" ] && [ -f "$REPO/scatole/chiavi/$NUMERO/$1.chiave" ]; }              # nel ramo c'e' la chiave per me?
-giochi_con_chiave() { for _k in "$REPO/scatole/chiavi/$NUMERO"/*.chiave; do [ -f "$_k" ] && basename "$_k" .chiave; done; }
+giochi_con_chiave() { for _k in "$REPO/scatole/chiavi/$NUMERO"/*.chiave; do [ -f "$_k" ] && { _k=${_k##*/}; echo "${_k%.chiave}"; }; done; }
 impronta_pi() { # 1.2.0: impronta del numero di serie di questa Pi (vuoto se non si legge)
   if [ -n "$AGG_SERIALE" ]; then _s=$AGG_SERIALE; else _s=$(tr -d '\000' < /sys/firmware/devicetree/base/serial-number 2>/dev/null)
     [ -n "$_s" ] || _s=$(sed -n 's/^Serial[[:space:]]*:[[:space:]]*//p' /proc/cpuinfo 2>/dev/null | head -1); fi
   [ -n "$_s" ] && printf 'zetha-pi:%s' "$_s" | openssl dgst -sha256 -r | cut -c1-16; }
-pi_giusta() { scatole_accese || return 0
+pi_giusta() { if [ -n "$M_PI" ]; then return "$M_PI"; fi
+  scatole_accese || return 0
   if chiave_chiusa && ! chiave_si_apre; then return 1; fi          # 2.3.0 (lavoro D tappa 2): la chiave e' chiusa per un'altra Pi
   [ -f "$LEGAME" ] || return 0; _ip=$(impronta_pi); [ -n "$_ip" ] && [ "$_ip" = "$(cat "$LEGAME" 2>/dev/null)" ]; }
 # 2.3.0, lavoro D tappa 2: la chiave privata della console chiusa per questa Pi (sistema/lucchetto.h, tipo 1)
@@ -587,21 +652,76 @@ aggiungi() { RLISTA="${RLISTA:+$RLISTA
 }$1"; }
 risposta() { # risposta <stato> <messaggio> [ricarica]: solo quando lavora per il carosello (comando "richiesta")
   [ -n "$RISPONDI" ] && [ -d "$RUN" ] || return 0
-  { echo "v=1"; echo "stato=$1"; echo "messaggio=$2"; echo "ora=$(date +%s)"; if [ -n "$3" ]; then echo "ricarica=1"; fi
+  { echo "v=1"; echo "stato=$1"; echo "messaggio=$2"; echo "ora=$(date +%s)"; if [ -n "$R" ]; then echo "richiesta=$R"; fi; if [ -n "$3" ]; then echo "ricarica=1"; fi
     if [ -n "$RLISTA" ]; then printf '%s\n' "$RLISTA"; fi; } > "$RISP.tmp" && mv -f "$RISP.tmp" "$RISP"
 }
 scrivi_ultimo() { { echo "ora=$(date +%s)"; echo "esito=$1"; } > "$ULTIMO.tmp" && mv -f "$ULTIMO.tmp" "$ULTIMO"; }
 
 # ------------------------------------------------------------------ il ramo
-scarica_repo() { # porta $REPO all'ultimo commit del ramo: 0 fatto, 1 rete o errore
+# ------------------------------------------------------------------ 2.6.0: la firma degli aggiornamenti (vedi in cima)
+firma_accesa() { [ -n "$FIRMA_PUB" ]; }
+firma_buono() { git -C "$REPO" rev-parse -q --verify refs/zetha/firmato 2>/dev/null; }   # l'ultimo commit firmato bene visto qui
+firma_stato() { sed -n "s/^$1=//p" "$FIRMA_STATO" 2>/dev/null | head -1; }
+# le righe dell'elenco: UGUALE alla funzione "corpo" di aggiorna/firma.sh (la prova controlla che lo restino)
+firma_corpo() ( cd "$1" || exit 1
+  find . \( -path ./.git -o -path ./FIRMA \) -prune -o -type f -print0 | LC_ALL=C sort -z | xargs -0 -r sha256sum || exit 1
+  find . \( -path ./.git -o -path ./FIRMA \) -prune -o -type l -print | LC_ALL=C sort | while IFS= read -r _l; do printf 'L %s  %s\n' "$(readlink "$_l")" "$_l"; done )
+firma_controlla() { # <cartella del deposito>: scrive l'esito in una riga; 0 solo se la firma e' buona
+  _fd=$1/FIRMA; _ft=$A/.firma-lavoro; rm -rf "$_ft"; mkdir -p "$_ft" || { echo "NON CONTROLLATA: non riesco a scrivere in $A"; return 1; }
+  if [ ! -f "$_fd/elenco.txt" ] || [ ! -f "$_fd/elenco.txt.firma" ]; then echo "MANCA: nel deposito non c'e' l'elenco firmato"; rm -rf "$_ft"; return 1; fi
+  if ! [ "$(openssl version 2>/dev/null | sed -n 's/^OpenSSL \([0-9]*\)\..*/\1/p')" -ge 3 ] 2>/dev/null; then
+    echo "NON CONTROLLABILE: su questa console openssl e' troppo vecchio (serve il 3.0)"; rm -rf "$_ft"; return 1; fi
+  printf -- '-----BEGIN PUBLIC KEY-----\n%s\n-----END PUBLIC KEY-----\n' "$(printf '%s' "$FIRMA_PUB" | fold -w 64)" > "$_ft/pub.pem"
+  if [ ${#FIRMA_PUB} = 60 ]; then _fo="-rawin"; else _fo="-rawin -digest sha256"; fi                 # 2.6.1: Ed25519 | RSA
+  if [ "$(sed -n 1p "$_fd/elenco.txt")" != "zetha-firma 1" ] \
+     || ! openssl pkeyutl -verify -pubin -inkey "$_ft/pub.pem" $_fo -in "$_fd/elenco.txt" -sigfile "$_fd/elenco.txt.firma" > /dev/null 2>&1; then
+    echo "SBAGLIATA: l'elenco dei file non e' firmato con la chiave di ZETHA"; rm -rf "$_ft"; return 1; fi
+  firma_corpo "$1" > "$_ft/corpo" 2>/dev/null; sed '1,/^--$/d' "$_fd/elenco.txt" > "$_ft/elenco"
+  if ! cmp -s "$_ft/elenco" "$_ft/corpo"; then
+    echo "SBAGLIATA: i file non sono quelli dell'elenco firmato (il primo diverso: $(diff "$_ft/elenco" "$_ft/corpo" | sed -n 's/^[<>] [^ ]* *//p' | head -1 | tr -cd 'A-Za-z0-9._/ -' | cut -c1-120))"; rm -rf "$_ft"; return 1; fi
+  _fn=$(sed -n '1,/^--$/s/^numero=\([0-9]*\)$/\1/p' "$_fd/elenco.txt" | head -1); _fv=$(tr -cd '0-9' < "$FIRMA_NUMERO" 2>/dev/null)
+  if [ -z "$_fn" ] || { [ -n "$_fv" ] && [ "$_fn" -lt "$_fv" ]; }; then
+    echo "VECCHIA: l'elenco e' firmato bene ma e' piu' vecchio di uno gia' visto su questa console"; rm -rf "$_ft"; return 1; fi
+  echo "$_fn" > "$FIRMA_NUMERO.nuovo" && mv -f "$FIRMA_NUMERO.nuovo" "$FIRMA_NUMERO"
+  echo "buona (elenco del $(sed -n '1,/^--$/s/^data=//p' "$_fd/elenco.txt" | head -1 | tr -cd '0-9/: '))"; rm -rf "$_ft"; return 0; }
+firma_ramo() { # il deposito e' a un commit mai controllato. 0 = si va avanti; 1 = (solo "rifiuta") qui non c'e' niente di firmato bene
+  firma_accesa || return 0
+  _fc=$(git -C "$REPO" rev-parse HEAD 2>/dev/null); FIRMA_FERMA=""
+  _fe=$(firma_controlla "$REPO"); _fr=$?
+  { echo "commit=$_fc"; echo "esito=$_fe"; } > "$FIRMA_STATO.nuovo" && mv -f "$FIRMA_STATO.nuovo" "$FIRMA_STATO"
+  if [ $_fr = 0 ]; then git -C "$REPO" update-ref refs/zetha/firmato "$_fc" 2>> "$A/git-errori.txt"; rap "firma degli aggiornamenti: $_fe"; return 0; fi
+  EVENTO=1
+  if [ "$FIRMA_MODO" != rifiuta ]; then rap "ATTENZIONE, firma degli aggiornamenti $_fe. Per ora avviso soltanto: quello che c'e' nel deposito si installa lo stesso"; return 0; fi
+  if _fb=$(firma_buono) && git -C "$REPO" checkout -q -f --detach "$_fb" 2>> "$A/git-errori.txt"; then
+    git -C "$REPO" clean -q -f -d -x
+    rap "ATTENZIONE, firma degli aggiornamenti $_fe. NON INSTALLO NIENTE del commit $(echo "$_fc" | cut -c1-7): il deposito sulla console torna all'ultimo commit firmato bene ($(echo "$_fb" | cut -c1-7))"; return 0; fi
+  FIRMA_FERMA=1
+  rap "ATTENZIONE, firma degli aggiornamenti $_fe. NON INSTALLO NIENTE: su questa console non e' ancora arrivato un commit firmato bene"; return 1; }
+firma_testa() { # il deposito e' fermo allo stesso commit. 0 = si va avanti
+  firma_accesa || return 0
+  _fh=$(git -C "$REPO" rev-parse HEAD 2>/dev/null)
+  if [ "$_fh" != "$(firma_stato commit)" ] && [ "$_fh" != "$(firma_buono)" ]; then firma_ramo; return; fi   # mai controllato (la prima volta con la chiave)
+  [ "$FIRMA_MODO" != rifiuta ] || [ "$_fh" = "$(firma_buono)" ] || { FIRMA_FERMA=1; return 1; }; }
+firma_riga() { # la riga di stato.txt
+  if ! firma_accesa; then echo "firma degli aggiornamenti: spenta (questo aggiornatore non ha ancora la chiave di ZETHA)"; return; fi
+  _fe=$(firma_stato esito)
+  echo "firma degli aggiornamenti: ${_fe:-non ancora controllata}$([ "$FIRMA_MODO" = rifiuta ] && echo '; quello che non e'"'"' firmato bene non si installa' || echo '; per ora avviso soltanto')"; }
+
+ramo_fresco() { _rf=$(tr -cd '0-9' 2>/dev/null < "$RUN/ramo-letto"); [ -n "$_rf" ] || return 1; _rf=$(($(date +%s) - _rf)); [ "$_rf" -ge 0 ] && [ "$_rf" -lt 600 ]; }   # 2.6.5
+scarica_repo() { # porta $REPO all'ultimo commit del ramo: 0 fatto, 1 rete o errore (2.6.0: o niente di firmato bene, FIRMA_FERMA)
   [ -d "$REPO/.git" ] || return 1
+  FIRMA_FERMA=""
   _r=$(timeout 60 git -C "$REPO" ls-remote origin "refs/heads/$RAMO" 2>> "$A/git-errori.txt" | cut -f1)
   [ -n "$_r" ] || return 1
-  [ "$_r" = "$(git -C "$REPO" rev-parse HEAD 2>/dev/null)" ] && return 0
+  if [ -d "$RUN" ]; then date +%s > "$RUN/ramo-letto"; fi                            # 2.6.5: quando GitHub ha risposto l'ultima volta
+  if [ "$_r" = "$(git -C "$REPO" rev-parse HEAD 2>/dev/null)" ]; then firma_testa; return; fi
+  # 2.6.0: quel commit e' gia' stato scaricato, non era firmato bene e il deposito e' tornato all'ultimo buono: non lo riscarico ogni volta
+  if firma_accesa && [ "$FIRMA_MODO" = rifiuta ] && [ "$_r" = "$(firma_stato commit)" ] && [ "$(git -C "$REPO" rev-parse HEAD 2>/dev/null)" = "$(firma_buono)" ]; then return 0; fi
   timeout 1800 git -C "$REPO" fetch -q --depth 1 origin "+refs/heads/$RAMO:refs/remotes/origin/$RAMO" 2>> "$A/git-errori.txt" || return 1
   git -C "$REPO" checkout -q -f --detach "origin/$RAMO" 2>> "$A/git-errori.txt" || return 1
   git -C "$REPO" clean -q -f -d -x
   rap "scaricato il ramo $RAMO: commit $(git -C "$REPO" rev-parse --short HEAD) del $(git -C "$REPO" log -1 --format=%cd --date=format:'%d/%m %H:%M')"
+  firma_ramo
 }
 dopo_il_ramo() { # la tabella delle generazioni e i permessi di questa console, dal ramo alla console
   if [ -f "$REPO/generazioni.txt" ] && ! cmp -s "$REPO/generazioni.txt" "$GENQUI"; then cp "$REPO/generazioni.txt" "$GENQUI.nuovo" && mv -f "$GENQUI.nuovo" "$GENQUI"; fi
@@ -625,8 +745,15 @@ dopo_il_ramo() { # la tabella delle generazioni e i permessi di questa console, 
 
 # ------------------------------------------------------------------ 2.3.0: il lucchetto legato alla Pi (vedi in cima)
 modulo_chiuso() { [ "$(od -An -tx1 -N8 "$1" 2>/dev/null | tr -d ' \n')" = 895a4c4b0d0a1a0a ]; }   # il segno di sistema/lucchetto.h
+moduli_chiusi() { # 2.6.5: fra i file dati scrive quelli chiusi (lo stesso segno di modulo_chiuso: 89 5A 4C 4B 0D 0A | 1A 0A), con un programma solo
+  [ $# -gt 0 ] || return 0
+  LC_ALL=C awk 'FNR == 1 { p = $0 } FNR == 2 { if (p == "\211ZLK\r" && $0 == "\032") print FILENAME; nextfile }' "$@" 2>/dev/null; }
+tutti_chiusi() { # 0 = ogni giochi/*/gioco.so installato e' chiuso. Un file vuoto, strano o che non si legge conta come NON chiuso
+  set -- "$BASE"/giochi/*/gioco.so; [ -f "$1" ] || return 1
+  [ "$(moduli_chiusi "$@" | wc -l)" = $# ]; }
 ha_lucchetto() { _hv=$(ver_gm "$1"); [ -n "$_hv" ] && ! maggiore 2.49.0 "$_hv"; }   # a un motore di prima "--lucchetto" non si chiede nemmeno
 lucchetto_di() { # <programma del motore>: si | prova | no; niente se e' un motore di prima del 2.49.0
+  if [ -n "$M_LUC" ] && in_tavola "$M_LUC" "$1"; then [ -z "$VAL" ] || echo "$VAL"; return 0; fi
   ha_lucchetto "$1" || return 0
   GM_SENZA_MESSAGGIO=1 "$1" --lucchetto 2>/dev/null | sed -n 's/^lucchetto=//p' | head -1; }
 lucchetto_impronta() { ha_lucchetto "$1" || return 0; GM_SENZA_MESSAGGIO=1 "$1" --lucchetto 2>/dev/null | sed -n 's/^impronta=//p' | head -1; }   # di questa Pi, con quel programma
@@ -647,11 +774,11 @@ chiudi_modulo() { # <programma del motore> <modulo> [senza-prova]: lo chiude SUL
 modulo_elf() { [ "$(od -An -tx1 -N4 "$1" 2>/dev/null | tr -d ' \n')" = 7f454c46 ]; }   # un programma in chiaro
 chiudi_installati() { # all'inizio di ogni controllo: i moduli di gioco in chiaro sulla console si chiudono per questa Pi
   [ -f "$INCORSO" ] && return 0
-  _lc=""; _ln=""; _lv=""; _lp=""; _lgm=""; _la=$(gioco_aperto)
+  _lc=""; _ln=""; _lv=""; _lp=""; _lgm=""; _la=$(gioco_aperto); if tutti_chiusi; then _ltu=1; else _ltu=""; fi   # 2.6.5
   for _n in $(gen_numeri); do
     _lg=$(gm_di "$_n"); lucchetto_acceso "$_lg" || continue
     _lgm=$_lg
-    for _m in $(giochi_modulo "$_n"); do
+    [ -n "$_ltu" ] || for _m in $(giochi_modulo "$_n"); do
       [ "$_m" = "$_la" ] && continue                                   # il gioco aperto adesso: al controllo dopo
       _lf="$BASE/giochi/$_m/gioco.so"
       if ! modulo_chiuso "$_lf"; then if chiudi_modulo "$_lg" "$_lf"; then _lc="$_lc $_m"; else _ln="$_ln $_m"; fi; fi
@@ -679,11 +806,15 @@ chiudi_installati() { # all'inizio di ogni controllo: i moduli di gioco in chiar
   return 0
 }
 lucchetto_riga() { # la riga di stato.txt
-  _rt=0; _rc=0; _rs=""
+  _rt=0; _rc=0; _rs=""; _rx="$NL$(moduli_chiusi "$BASE"/giochi/*/gioco.so)$NL"; tavola_gen     # 2.6.5
   for _n in $(gen_numeri); do
     _rg=$(gm_di "$_n"); [ -x "$_rg" ] || continue
     _rl=$(lucchetto_di "$_rg"); _rs="$_rs generazione $_n: ${_rl:-il motore non lo ha};"
-    for _m in $(giochi_modulo "$_n"); do _rt=$((_rt + 1)); modulo_chiuso "$BASE/giochi/$_m/gioco.so" && _rc=$((_rc + 1)); done
+    for _m in $(giochi_inst); do
+      in_tavola "$T_AVVIO" "$_m"; [ -n "$VAL" ] && [ -L "$BASE/giochi/$_m/$VAL" ] && [ -f "$BASE/giochi/$_m/gioco.so" ] || continue
+      in_tavola "$T_GEN" "$_m"; [ "$VAL" = "$_n" ] || continue
+      _rt=$((_rt + 1)); case "$_rx" in *"$NL$BASE/giochi/$_m/gioco.so$NL"*) _rc=$((_rc + 1));; esac
+    done
   done
   echo "lucchetto legato alla Pi:${_rs:- nessun motore} giochi chiusi per questa Pi: $_rc su $_rt$(if scatole_accese; then if chiave_chiusa; then if chiave_si_apre; then echo '; chiave della console: chiusa per questa Pi'; else echo "; chiave della console: CHIUSA PER UN'ALTRA PI (qui non si apre)$([ -f "$SCAT/console.key.nuova" ] && echo '; NUOVA ISCRIZIONE CHIESTA, aspetta Andrea')"; fi; else echo '; chiave della console: in chiaro'; fi; fi)"
 }
@@ -1470,6 +1601,7 @@ grafica700_prova() { # in fondo a un controllo: se e' il momento, scrive tryboot
 
 # ------------------------------------------------------------------ elenco (stato.txt negli esiti: niente orari, cosi' si vede se cambia)
 elenco() (
+  memo_accendi; TI=$(tavola "$BASE/giochi" versione)$NL; TR=$(tavola "$REPO/giochi" versione)$NL                    # 2.6.5 (qui e' un sottoprogramma: la memoria finisce con lui)
   impostazioni
   echo "aggiornatore $VERSIONE_AGG$([ -f "$PROVA" ] && echo ' (in prova)'); ramo $RAMO al commit $(git -C "$REPO" rev-parse --short HEAD 2>/dev/null || echo '?')"
   echo "macchina: $(livello_nome "$(livello_console)")$([ -f "$MACCHINA" ] || echo ' (manca il file della macchina: vale PAWKY)')"
@@ -1485,16 +1617,17 @@ elenco() (
   done
   echo "carosello: $(ver_carosello_inst) (nel ramo $(ver_carosello_repo))"
   lucchetto_riga
+  firma_riga
   if scatole_accese; then echo "scatole: console $NUMERO, repo $(echo "$URL_CODICE" | sed 's/.*://'); giochi con la chiave: $(permessi_righe | tr '\n' ' ')"
     if [ -f "$LEGAME" ]; then if pi_giusta; then echo "legata alla sua Pi ($(cat "$LEGAME"))"; else echo "ATTENZIONE: SD SU UN'ALTRA PI: impronta di questa Pi $(impronta_pi), la SD e' legata a $(cat "$LEGAME"); nessun gioco si apre"; fi; fi
   elif permessi_accesi; then echo "permessi: accesi; giochi approvati: $(permessi_righe | tr '\n' ' ')"; else echo "permessi: spenti (questa console apre tutti i giochi)"; fi
   r=$(richieste_aperte | cut -d' ' -f1 | tr '\n' ' '); if [ -n "$r" ]; then echo "richieste in attesa del permesso di Andrea: $r"; fi
   echo "giochi installati:"
   for g in $(giochi_inst); do
-    r=$(ver_gioco_repo "$g"); x=$(gen_gioco_inst "$g")
-    echo "  $g $(ver_gioco_inst "$g") (nel ramo ${r:-assente})$([ "$x" = 1 ] || echo ", generazione $x")$(permesso "$g" || echo ', NON APPROVATO: il motore non lo apre')"
+    in_tavola "$TR" "$g"; r=$VAL; in_tavola "$T_GEN" "$g"; x=$VAL; in_tavola "$TI" "$g"; v=$VAL
+    echo "  $g $v (nel ramo ${r:-assente})$([ "$x" = 1 ] || echo ", generazione $x")$(permesso "$g" || echo ', NON APPROVATO: il motore non lo apre')"
   done
-  for g in $(giochi_repo); do installato "$g" || echo "  $g NON scaricato (nel ramo $(ver_gioco_repo "$g"))"; done
+  for g in $(giochi_repo); do installato "$g" || { in_tavola "$TR" "$g"; echo "  $g NON scaricato (nel ramo $VAL)"; }; done
 )
 pubblica() { # pubblica <motivo>: scrive negli esiti (repo zetha_esiti) se qualcosa e' cambiato, o una volta al giorno
   [ -n "$URL_ESITI" ] || return 0
@@ -1572,7 +1705,8 @@ if [ "$COMANDO" = inizia ]; then
   if [ ! -d "$REPO/.git" ]; then
     rm -rf "$REPO"; echo "scarico il ramo $RAMO (la prima volta puo' volerci qualche minuto)..."
     timeout 3600 git clone -q --depth 1 --branch "$RAMO" "$URL_CODICE" "$REPO" 2>> "$A/git-errori.txt" || { echo "ERRORE: non riesco a scaricare il ramo $RAMO:"; tail -3 "$A/git-errori.txt"; exit 1; }
-  else scarica_repo || { echo "ERRORE: non riesco ad aggiornare il ramo $RAMO"; exit 1; }; fi
+    firma_ramo || { echo "ERRORE: il ramo $RAMO scaricato non e' firmato bene: non installo niente"; exit 1; }   # 2.6.0
+  else scarica_repo || { echo "ERRORE: non riesco ad aggiornare il ramo $RAMO$([ -z "$FIRMA_FERMA" ] || echo ": non e' firmato bene")"; exit 1; }; fi
   dopo_il_ramo
   : > "$VISTI"
   for c in aggiornatore $(for x in $(gen_numeri); do gen_pezzo "$x"; done) carosello $(for g in $(giochi_repo); do echo "gioco:$g"; done); do segna "$c" "$(impronta "$c")" base; done
@@ -1589,7 +1723,10 @@ if [ "$COMANDO" = controlla ]; then
   inizio_giro; conferma_carosello; impostazioni          # 1.0.5: un carosello installato con un gioco aperto
   grafica700_esito                                      # 2.4.0: com'e' andata l'accensione di prova a 700 MHz
   ora_giusta || { log "ora non ancora sincronizzata: rimando"; conferma; exit 0; }
-  scarica_repo || { scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; log "ramo $RAMO non raggiungibile"; conferma; exit 0; }
+  scarica_repo || {
+    if [ -n "$FIRMA_FERMA" ]; then scrivi_ultimo "aggiornamenti non firmati bene: non installati"; log "ramo $RAMO non firmato bene: niente da installare"; pubblica "firma degli aggiornamenti"   # 2.6.0
+    else scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; log "ramo $RAMO non raggiungibile"; fi
+    conferma; exit 0; }
   dopo_il_ramo
   FATTI=""; ERRORI=""; RIMANDATI=""; SPENTI=""; ATTESA=""; NONAPP=""
   for c in $(pezzi_installati); do
@@ -1674,41 +1811,58 @@ if ! flock -n 9; then
   risposta attesa "Aspetto che finisca un aggiornamento in corso"
   flock -w 3600 9 || { risposta errore "Un altro aggiornamento non finisce: riprova piu' tardi"; exit 1; }
 fi
-inizio_giro
-while [ -f "$RICH" ] && [ -z "$RILANCIA" ]; do
-  R=$(head -n 1 "$RICH" | tr -cd 'a-z0-9 :-' | cut -c1-80); rm -f "$RICH"
+# 2.6.5: "cerca" legge soltanto: le pulizie di inizio_giro le fa il controllo ogni quarto d'ora. Prima di installare o togliere si fanno
+# sempre, e anche prima di "cerca" se un lavoro e' rimasto a meta' o il guardiano ha qualcosa da dire.
+R=""; INIZIATO=""; FATTI=""; RACCOLTA=$A/resoconti.txt; RACCOLTI=""; rm -f "$RACCOLTA"
+inizia_se_serve() { [ -z "$INIZIATO" ] || return 0; if [ "$1" = cerca ] && [ ! -f "$INCORSO" ] && [ ! -f "$PROVA" ] && [ ! -f "$RIFIUTATO" ]; then return 0; fi; INIZIATO=1; inizio_giro; }
+# il resoconto per gli esiti: si mette da parte, e parte (una volta) quando il carosello non chiede altro da 2 secondi
+resoconto() { FATTI=1; [ -n "$URL_ESITI" ] || return 0; { echo "- $1 - $(ora)"; cat "$RAP"; } >> "$RACCOLTA"; RACCOLTI="${RACCOLTI:+$RACCOLTI, }${1#richiesta dal carosello: }"; touch "$A/da-inviare"; }
+manda_resoconti() { [ -n "$RACCOLTI" ] || return 0; cp "$RACCOLTA" "$RAP"; EVENTO=1; pubblica "richiesta dal carosello: $(echo "$RACCOLTI" | cut -c1-200)"; rm -f "$RACCOLTA"; RACCOLTI=""; }
+altra_richiesta() { # 0 = ce n'e' un'altra. Dopo un lavoro aspetta 2 secondi (il carosello legge la risposta ogni mezzo secondo)
+  [ -z "$RILANCIA" ] || return 1; [ ! -f "$RICH" ] || return 0; [ -n "$RACCOLTI" ] || return 1
+  for _aw in 1 2 3 4 5 6 7 8; do sleep 0.25; [ ! -f "$RICH" ] || return 0; done
+  manda_resoconti; [ -f "$RICH" ]; }
+while altra_richiesta; do
+  mv -f "$RICH" "$RICH.presa" 2>/dev/null || continue     # 2.6.5: presa in un colpo: una richiesta scritta in questo istante non si perde
+  R=$(head -n 1 "$RICH.presa" | tr -cd 'a-z0-9 :-' | cut -c1-80); rm -f "$RICH.presa"; : > "$RAP"; inizia_se_serve "$R"
   : > "$RAP"; RLISTA=""; EVENTO=""; impostazioni
   case "$R" in
   cerca)
     risposta cerco "Cerco su internet..."
-    if ! scarica_repo; then risposta errore "Nessuna risposta da internet: controlla la rete della console"; scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; continue; fi
+    # 2.6.5: la "cerca" che il carosello manda da solo subito dopo un'installazione: GitHub e' stato sentito da poco, non lo richiedo
+    if [ -n "$FATTI" ] && ramo_fresco && firma_testa; then :
+    elif ! scarica_repo; then
+      if [ -n "$FIRMA_FERMA" ]; then risposta errore "Gli aggiornamenti arrivati non sono firmati da ZETHA: non li installo"; scrivi_ultimo "aggiornamenti non firmati bene: non installati"   # 2.6.0
+      else risposta errore "Nessuna risposta da internet: controlla la rete della console"; scrivi_ultimo "nessuna risposta da GitHub: controlla la rete"; fi
+      continue; fi
     dopo_il_ramo
-    nn=0; na=0; nb=0; nc=0
+    nn=0; na=0; nb=0; nc=0; memo_accendi
     aggiungi "permessi=$(permessi_accesi && echo si || echo no)"
     for x in $(gen_numeri); do aggiungi "generazione=$x|$(gen_cartella "$x")|$(ver_motore_inst "$x")|$(ver_motore_repo "$x")|$(blocco_gen "$x")|$(gen_stato "$x")"; done
-    # prima quello che si puo' installare, poi quello bloccato (col perche': "Serve ZETHA PRO", "Serve il motore 2.0.0")
-    for giro in liberi bloccati; do
-      for g in $(giochi_repo); do
-        installato "$g" && continue
-        b=$(blocco "gioco:$g"); pm=""
-        if [ -z "$b" ] && ! permesso "$g"; then if richiesto "$g"; then b="Richiesta inviata ad Andrea"; pm=richiesto; else pm=chiedi; fi; fi
-        { [ $giro = liberi ] && [ -n "$b" ]; } && continue; { [ $giro = bloccati ] && [ -z "$b" ]; } && continue
-        d=$(campo descrizione "$REPO/giochi/$g/gioco.json" | tr '|' ' ' | cut -c1-150)
-        aggiungi "nuovo=gioco:$g|$(titolo_gioco "$g" | tr '|' ' ')|$(ver_gioco_repo "$g")|$d|$b|$(genere "gioco:$g")"
-        if [ -n "$pm" ]; then aggiungi "$pm=gioco:$g"; fi
-        if [ -n "$b" ]; then nb=$((nb + 1)); else nn=$((nn + 1)); fi; if [ "$pm" = chiedi ]; then nc=$((nc + 1)); fi
-      done
-      for c in $(pezzi_installati); do
-        vr=$(ver_repo "$c"); vi=$(ver_inst "$c"); maggiore "$vr" "$vi" || continue
-        b=$(blocco "$c"); case "$c" in gioco:*) [ -z "$b" ] && ! permesso "${c#gioco:}" && b="Non approvato per questa console";; esac
-        { [ $giro = liberi ] && [ -n "$b" ]; } && continue; { [ $giro = bloccati ] && [ -z "$b" ]; } && continue
-        aggiungi "aggiorna=$c|$(nome_pezzo "$c" | tr '|' ' ')|$vi|$vr|$b|$(genere "$c")"; if [ -n "$b" ]; then nb=$((nb + 1)); else na=$((na + 1)); fi
-      done
+    # prima quello che si puo' installare, poi quello bloccato (col perche': "Serve ZETHA PRO", "Serve il motore 2.0.0").
+    # 2.6.5: un giro solo, con le righe messe da parte; un gioco gia' alla versione del ramo non lancia nessun programma
+    TI=$(tavola "$BASE/giochi" versione)$NL; TR=$(tavola "$REPO/giochi" versione)$NL; QL=""; QB=""
+    for g in $(giochi_repo); do
+      installato "$g" && continue
+      b=$(blocco "gioco:$g"); pm=""
+      if [ -z "$b" ] && ! permesso "$g"; then if richiesto "$g"; then b="Richiesta inviata ad Andrea"; pm=richiesto; else pm=chiedi; fi; fi
+      d=$(campo descrizione "$REPO/giochi/$g/gioco.json" | tr '|' ' ' | cut -c1-150); in_tavola "$TR" "$g"
+      q="nuovo=gioco:$g|$(titolo_gioco "$g" | tr '|' ' ')|$VAL|$d|$b|$(genere "gioco:$g")$NL"; if [ -n "$pm" ]; then q="$q$pm=gioco:$g$NL"; fi
+      if [ -n "$b" ]; then nb=$((nb + 1)); QB=$QB$q; else nn=$((nn + 1)); QL=$QL$q; fi; if [ "$pm" = chiedi ]; then nc=$((nc + 1)); fi
     done
+    QA=""; QC=""
+    for c in $(pezzi_installati); do
+      case "$c" in gioco:*) in_tavola "$TR" "${c#gioco:}"; vr=$VAL; in_tavola "$TI" "${c#gioco:}"; vi=$VAL;; *) vr=$(ver_repo "$c"); vi=$(ver_inst "$c");; esac
+      maggiore "$vr" "$vi" || continue
+      b=$(blocco "$c"); case "$c" in gioco:*) [ -z "$b" ] && ! permesso "${c#gioco:}" && b="Non approvato per questa console";; esac
+      q="aggiorna=$c|$(nome_pezzo "$c" | tr '|' ' ')|$vi|$vr|$b|$(genere "$c")$NL"
+      if [ -n "$b" ]; then nb=$((nb + 1)); QC=$QC$q; else na=$((na + 1)); QA=$QA$q; fi
+    done
+    memo_spegni; q=$QL$QA$QB$QC; if [ -n "$q" ]; then aggiungi "${q%"$NL"}"; fi
     if [ $nn = 0 ] && [ $na = 0 ] && [ $nb = 0 ]; then M="Nessun gioco nuovo e nessun aggiornamento: e' tutto a posto"
     else M="Giochi nuovi: $nn. Aggiornamenti: $na.$([ $nb -gt 0 ] && echo " Per altre console: $nb.")$([ $nc -gt 0 ] && echo " Da chiedere ad Andrea: $nc.")"; fi
     risposta pronto "$M"; log "cerca: $M"
-    [ -n "$EVENTO" ] && pubblica "permessi cambiati"
+    [ -n "$EVENTO" ] && resoconto "permessi cambiati"
     ;;
   "scarica gioco:"*|"aggiorna "*)
     c=${R#* }
@@ -1727,7 +1881,7 @@ while [ -f "$RICH" ] && [ -z "$RILANCIA" ]; do
         # gioco nuovo non approvato: la richiesta va ad Andrea (negli esiti); quando approva arriva da solo
         chiedi "$id"; EVENTO=1; rap "RICHIESTA: la console $NOME chiede $n $vr (gioco:$id) e aspetta il permesso di Andrea"
         risposta fatto "Richiesta inviata ad Andrea per $n. Quando la approva, il gioco si scarica da solo."
-        scrivi_ultimo "richiesta inviata ad Andrea: $n"; pubblica "richiesta di un gioco: $id"; continue
+        scrivi_ultimo "richiesta inviata ad Andrea: $n"; resoconto "richiesta di un gioco: $id"; continue
       fi ;;
     esac
     servizio_attivo || { risposta errore "La console nativa non e' accesa"; continue; }
@@ -1740,7 +1894,7 @@ while [ -f "$RICH" ] && [ -z "$RILANCIA" ]; do
     else
       risposta errore "$n $vr non installato: $(tail -n 1 "$RAP" | cut -c1-160)"; scrivi_ultimo "errore installando a mano $n $vr"
     fi
-    pubblica "richiesta dal carosello: $R"
+    resoconto "richiesta dal carosello: $R"
     ;;
   "disinstalla gioco:"*)   # 1.0.2: si puo' sempre, anche bloccato o senza permesso; i salvataggi restano
     id=${R#disinstalla gioco:}; case "$id" in ""|*[!a-z0-9-]*) risposta errore "Richiesta non valida"; continue;; esac
@@ -1755,10 +1909,11 @@ while [ -f "$RICH" ] && [ -z "$RILANCIA" ]; do
     else
       risposta errore "$n non disinstallato: $(tail -n 1 "$RAP" | cut -c1-160)"; scrivi_ultimo "errore disinstallando $n"
     fi
-    pubblica "richiesta dal carosello: $R"
+    resoconto "richiesta dal carosello: $R"
     ;;
   *) risposta errore "Richiesta non valida" ;;
   esac
 done
+manda_resoconti
 [ -n "$RILANCIA" ] && exit 10
 exit 0

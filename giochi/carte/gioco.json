@@ -1,0 +1,25 @@
+{
+  "id": "carte",
+  "titolo": "CARTA CANTA",
+  "versione": "0.4.2",
+  "contratto": "nativo-1",
+  "avvio": "carte",
+  "novita": "La pausa, le impostazioni e i salvataggi adesso sono carte da gioco: si sceglie la carta e si gioca. Sul tavolo tutte le carte hanno la stessa misura: mazzo, briscola, carte giocate, prese e carte degli avversari, e nessun mucchio ne copre un altro",
+  "novita_versione": "0.4.2",
+  "nato": "2026-12-23",
+  "giocatori": [
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Briscola, scopa e tressette con lo stesso mazzo italiano. In due o in quattro a coppie, tre livelli di avversari.",
+  "presentazione": "Quaranta carte, tre giochi, un tavolo di legno col panno sopra. A briscola comanda un seme e si tiene stretto l'asso, a scopa si spazza il tavolo e si litiga per il settebello, a tressette si risponde al seme e chi conta le carte vince. In due o in quattro col compagno di fronte, contro chi gioca tanto per fare e contro chi non perdona.",
+  "genere": "carte",
+  "categoria": "Puzzle",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": false,
+  "copertina_come": "disegnata (23/12/2026) nello stile delle copertine del 21/12, con le carte del gioco fino alla 0.2.0; dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: strumenti/copertina.py",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.90.0",
+  "comandi": "tastiera",
+  "note": "Un giocatore contro il computer. Croce e tasti, niente levette: va tutto con la tastiera."
+}

@@ -1,2 +1,2 @@
-costruito=2.83.0
-sha256=7b48d0fe83cde4dd64e03886e7c972f819a258278681a9ff1b3abb542fd5c19e
+costruito=2.89.0
+sha256=ce0e56a0b9fed5f54c55fa139f505a1c05cb3fcc1cbd4d0bc6998a3e85ea3d5c

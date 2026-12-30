@@ -65,3 +65,17 @@ crediti=Pulgarin-Giraldo J.D., Alvarez-Meza A.M., Melo-Betancourt L.G., Ramos-Be
 crediti=== Gli altri movimenti
 crediti=The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. Conversione di Bruce Hahne.
 
+[carte]
+crediti=== Le carte
+crediti=Mazzo dei Fratelli Armanino, Genova, 1890. Fonte: gallica.bnf.fr / Bibliothèque nationale de France. Scansioni ritoccate: timbro della biblioteca tolto, numeri aggiunti. Per usarle a scopo commerciale serve l'autorizzazione della BnF.
+crediti=~ gallica.bnf.fr · btv1b105093438
+crediti=== Le musiche
+crediti=14 dischi a 78 giri del 1909-1922, dalla raccolta George Blood (Great 78 Project, Internet Archive). Suonano: Guido Deiro, Pietro Deiro, Pietro Frosini, Neapolitan Trio, Maud Powell, Frank La Forge, Longo Trio, Hans Kindler, P. Lewis Paladium Octette.
+crediti=~ archive.org/details/georgeblood
+crediti=== Tavoli e stanze
+crediti=Foto di Poly Haven, CC0 1.0. Oltre agli autori già citati: Greg Zaal, Jarod Guest, Jurita Burger, Ulan Cabanilla, Mateusz Sadek, Sean Buckley, Kuutti Siitonen.
+
+[gambe]
+crediti=== Le musiche
+crediti=Not Jam Music Pack, di Not Jam. CC0 1.0.
+crediti=~ not-jam.itch.io

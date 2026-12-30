@@ -1,11 +1,11 @@
 {
   "id": "supermauro",
   "titolo": "SUPER MAURO",
-  "versione": "1.1.0",
+  "versione": "1.2.0",
   "contratto": "nativo-1",
   "avvio": "supermauro",
-  "novita": "Arriva la modalita' DIFFICILE, per chi ha gia' finito il gioco: sette livelli suoi, tre cuori, piu' del doppio dei nemici, sassi a ripetizione e mostri piu' duri. Niente bandierina: finiti i cuori, il livello si rifa' da capo. Ha i suoi grappoli d'oro da trovare. FACILE e NORMALE non cambiano.",
-  "novita_versione": "1.1.0",
+  "novita": "La pausa, le impostazioni e i salvataggi sono cartelli di legno piantati nel livello.",
+  "novita_versione": "1.2.0",
   "nato": "2026-12-15",
   "giocatori": [
     1
@@ -17,7 +17,7 @@
   "copertina_scena": false,
   "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.40.0",
+  "motore_minimo": "2.90.0",
   "categoria": "Arcade",
   "note": "Portato dal gioco per telefono di Andrea (SuperMauro 6.8, WebView): stessi numeri della fisica, stessa storia, aspetto nuovo di Mauro, livelli arricchiti nella 1.0.0, una moneta vale 1 ovunque. Grafica disegnata dal codice, effetti e voci fatti da prove/suoni.py, colonna sonora (8 brani) scritta e suonata da prove/colonna.py: nessun file preso da fuori."
 }

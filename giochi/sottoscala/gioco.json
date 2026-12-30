@@ -1,11 +1,11 @@
 {
   "id": "sottoscala",
   "titolo": "SOTTOSCALA",
-  "versione": "1.2.0",
+  "versione": "1.3.0",
   "contratto": "nativo-1",
   "avvio": "sottoscala",
-  "novita": "La villa con materiali veri: carta da parati vecchia, vernice scrostata, legno, mattoni. All'alba il prato arriva fino ai muri. Gli oggetti tondi sono tondi: pomolo della scala, pane, attaccapanni",
-  "novita_versione": "1.2.0",
+  "novita": "La pausa, le impostazioni e i salvataggi sono scritti a mano sul muro: la torcia illumina quello che scegli.",
+  "novita_versione": "1.3.0",
   "giocatori": [
     1
   ],
@@ -17,7 +17,7 @@
   "copertina_come": "disegnata (21/12/2026, scelta di Andrea: misto manifesto e scatola, col titolo e la costa ZETHA); dati/fondo.png = lo stesso disegno senza scritte, per il carosello a tutto schermo. NON si rifa' al banco. Come: documenti/COPERTINE-21-12.md (carosello 1.7.0)",
   "nato": "2026-11-18",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.75.0",
+  "motore_minimo": "2.90.0",
   "categoria": "Horror",
   "tastiera": "no",
   "note": "Consigliato a un pubblico adulto: paura intensa, violenza e sangue (Andrea, 23/12/2026; prima, dal 3/12/2026, 'vietato ai minori di 18 anni'). Avviso all'avvio e cartello nel titolo e nel menu; blocco per eta' nel carosello: da decidere."

@@ -1,0 +1,15 @@
+MUSICHE, da dove vengono. Tutte dal "Not Jam Music Pack" 1.6.0 di Not Jam, https://not-jam.itch.io/not-jam-music-pack
+Licenza CC0, LETTA sulla pagina il 17/12/2026: "Permission or attribution is not required". Convertite in mp3 (il motore legge solo mp3).
+  treno.mp3  SwitchWithMeTheme_Loopable.ogg   128 battute al minuto, 160 battute (75,0 s)
+  tetti.mp3  SeeingDouble_Loopable.ogg        136 battute al minuto, 88 battute per giro, qui due giri di fila (77,6 s)
+  menu.mp3   ChillMenu_Loopable.ogg
+Battute misurate al banco il 28/12/2026 (i colpi cadono sulla griglia che parte da zero).
+
+Aggiunte il 28/12/2026 (0.2.0), stesso pacchetto 1.6.0 e stessa licenza:
+  vulcano.mp3  MeltdownTheme_Loopable.ogg     128 battute al minuto, 144 battute (67,5 s)
+  luna.mp3     VictoryLap_Loopable.ogg        136 battute al minuto, 96 battute per giro, qui due giri di fila (84,7 s)
+EFFETTI DEL PUGNO: copie, uguali, di giochi/eclisse/dati/effetti (ECLISSE 1.6.0); valgono la provenienza e la licenza scritte per ECLISSE:
+  colpo_forte.mp3 colpo_forte_2.mp3 impatto_energia.mp3 fendente_forte.mp3 ko.mp3
+
+EFFETTI DA CARTONE ANIMATO (0.3.0, 28/12/2026): fatti coi conti dal nostro prove/fai-suoni.py, nessun file preso da fuori:
+  avviso passo(_2 _3) su giu tonfo molla(_2) gratta(_2) hop via frena scarto(_2) schegge vento festa

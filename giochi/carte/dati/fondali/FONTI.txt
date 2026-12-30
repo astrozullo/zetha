@@ -1,0 +1,14 @@
+I TAVOLI E IL MENU DI CARTA CANTA (dalla 0.2.0, 28/12/2026) sono immagini calcolate da noi con Blender Cycles (strumenti/scena.py) usando
+foto, luce e modelli di Poly Haven. Come si rifanno: strumenti/LEGGIMI-FONDALI.txt.
+Licenza di tutto il materiale preso da fuori: CC0 (https://polyhaven.com/license, riletta il 28/12/2026), nessun obbligo di citare.
+Autori letti il 28/12/2026 su api.polyhaven.com/info/<nome>; MD5 dei file scaricati uguali a quelli dichiarati dal sito (41 file su 41).
+nome (polyhaven.com/a/...)   autori                                                   dove
+caban                        colormass (foto), Rico Cilliers (lavorazione)            panno
+wood_table_001               Dimitrios Savva (foto), Rico Cilliers (lavorazione)      tavolo
+warm_bar                     Greg Zaal (foto), Jarod Guest (lavorazione)              luce e locale attorno
+wine_bottles_01              Rico Cilliers (modello), Jurita Burger (etichetta)       bottiglia
+office_notepads              Ulan Cabanilla                                           blocchetto dei punti
+stationery_supplies          Mateusz Sadek                                            matita
+round_spectacles             Sean Buckley                                             occhiali
+painted_wooden_chair_01      Kuutti Siitonen                                          sedia (solo la forma, legno scuro nostro)
+Fatti da noi: bicchiere, vino, cuciture del panno, carte (dati/carte/FONTI.txt).

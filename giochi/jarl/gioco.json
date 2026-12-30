@@ -1,11 +1,11 @@
 {
   "id": "jarl",
   "titolo": "JARL",
-  "versione": "0.6.2",
+  "versione": "0.6.3",
   "contratto": "nativo-1",
   "avvio": "jarl",
-  "novita": "Tre difficoltà (Facile, Normale, Difficile) e sei capitoli nuovi, fino al trono di fuoco",
-  "novita_versione": "0.6.2",
+  "novita": "Lo scudo risponde sempre al tasto, e si capisce quando si rompe il tuo e quando quello del nemico",
+  "novita_versione": "0.6.3",
   "nato": "2026-11-10",
   "giocatori": [
     1

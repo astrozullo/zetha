@@ -1,0 +1,6 @@
+formato=1
+gioco=carte
+versione=0.4.2
+sha256=434f265e944b4477565f106e7ad397a6be8f292fd50eb4e04806bfcd2e315850
+aventi=9000
+dati=chiusi

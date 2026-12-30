@@ -9,4 +9,6 @@ Gli avvisi di quello che sta nei dati di un gioco stanno coi dati di quel gioco,
   giochi/polvere/dati/font/OFL-SairaCondensed.txt
   giochi/polvere/dati/font/OFL-SairaStencilOne.txt
   giochi/scintilla/dati/atlante/CREDITI-ATLANTE.txt
+  giochi/supermauro/dati/vestito/OFL-Fredoka.txt
   giochi/tennis/dati/mosse/LICENZA.txt
+  giochi/tennis/dati/vestito/OFL-SairaCondensed.txt

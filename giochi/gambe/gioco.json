@@ -1,0 +1,25 @@
+{
+  "id": "gambe",
+  "titolo": "GAMBE!",
+  "versione": "0.3.2",
+  "contratto": "nativo-1",
+  "avvio": "gambe",
+  "novita": "Gioco nuovo: si gioca col corpo, in piedi davanti alla TV. Quattro percorsi da scegliere, poi lo schermo dice cosa fare",
+  "novita_versione": "0.3.2",
+  "nato": "2026-12-28",
+  "giocatori": [
+    1,
+    1
+  ],
+  "insieme": 1,
+  "descrizione": "Si gioca col corpo, in piedi davanti alla TV: lo schermo dice salta, abbassati, alzati, destra, sinistra, corri, pugno. Niente tasti, solo il percorso da scegliere.",
+  "presentazione": "Niente tasti, servono le gambe. Lo schermo grida salta, abbassati, corri, e tu lo fai davvero, in piedi davanti alla TV: sul tetto di un treno nel canyon, sui tetti della città di notte, sopra la lava, sulla Luna. Ogni tanto in mezzo alla strada c'è qualcuno che non si sposta: per quello c'è il pugno.",
+  "genere": "movimento",
+  "categoria": "Sport",
+  "copertina": "dati/copertina.png",
+  "copertina_scena": false,
+  "copertina_come": "foto del gioco col titolo e la costa ZETHA (28/12/2026); dati/fondo.png = la stessa foto senza scritte. Come: prove/copertina.py",
+  "note": "Quattro percorsi. Nessun salvataggio.",
+  "livello_minimo": "zetha",
+  "motore_minimo": "2.83.0"
+}

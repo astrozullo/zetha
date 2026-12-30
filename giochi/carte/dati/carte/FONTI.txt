@@ -1,0 +1,11 @@
+LE QUARANTA CARTE E IL DORSO (dalla 0.3.0) sono le scansioni di un mazzo vero.
+Mazzo: Fratelli Armanino, Genova (scritto sull'asso di denari, col bollo "11 DIC 90").
+Scheda: "Jeu de cartes de fabrication italienne : [estampe]", Bibliotheque nationale de France, Gallica, btv1b105093438.
+Prese il 29/12/2026 da Wikimedia Commons, categoria "Jeu de cartes de fabrication italienne - estampe - btv1b105093438", copie larghe 500 punti:
+le 40 foto dispari dalla 01 alla 79 (facce) e la 06 (dorso).
+DIRITTI: Commons le segna "Public domain" (stampa del 1890). La BnF pero' per le sue riproduzioni permette gratis il riuso NON commerciale con
+la citazione della fonte, e chiede un'autorizzazione a pagamento per quello commerciale:
+https://www.bnf.fr/fr/faire-une-utilisation-commerciale-dune-reproduction (letta il 29/12/2026). La fonte e' scritta nel gioco, prima della partita.
+PRIMA DI VENDERE il gioco o la console: chiedere alla BnF, o rimettere le carte disegnate da noi (strumenti/disegna-carte.py, com'erano nella 0.2.0).
+RITOCCHI NOSTRI (strumenti/pulisci-mazzo.py): raddrizzate e ritagliate, tolto il timbro rosso della biblioteca, aggiunto il numero in alto a
+sinistra, bordi un po' piu' scuri e qualche piega. Le macchie della carta sono quelle vere.

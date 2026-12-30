@@ -69,6 +69,10 @@ Copyright (c) 2010, Kimberly Geswein. SIL Open Font License 1.1.
 Copyright 2016 The Saira Project Authors. Copyright 2019 The Saira Stencil Project Authors. SIL Open Font License 1.1.
 ~ github.com/Omnibus-Type/Saira
 
+== Fredoka
+Copyright 2016 The Fredoka Project Authors. SIL Open Font License 1.1.
+~ github.com/hafontia/Fredoka-One
+
 [Immagini e persone]
 == MakeHuman
 I corpi, i visi, la pelle e i vestiti delle persone di molti giochi. CC0 1.0.

@@ -1,6 +1,6 @@
 formato=1
 gioco=biella
-versione=0.34.0
-sha256=8001a0596c6e9b71210fbd7a3fc5c4d4e0850d261e0cd2c52592ac39cf29995e
+versione=0.36.0
+sha256=16bced74a2e20b838b7ce095e781173b36b6e36b754b3982572d6db7ed7381f8
 aventi=9000
 dati=chiusi
