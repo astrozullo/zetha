@@ -8,3 +8,4 @@ eclisse
 sottoscala
 supermauro
 faglia
+scintilla

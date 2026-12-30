@@ -1,18 +1,19 @@
 {
   "id": "tennis",
   "titolo": "TIE-BREAK",
-  "versione": "0.55.0",
+  "versione": "0.56.1",
   "contratto": "nativo-1",
   "avvio": "tennis",
-  "novita": "La pausa, le impostazioni e i salvataggi stanno sul tabellone del campo, con la pallina che rimbalza accanto alla scelta.",
-  "novita_versione": "0.55.0",
+  "novita": "Arriva 1 CONTRO 1: si gioca in due sullo stesso schermo, con due pad. Ognuno sceglie il suo campione; ogni pad comanda solo il suo giocatore, anche nei menu, e a ogni cambio di campo ci si scambia anche il lato vicino alla telecamera.",
+  "novita_versione": "0.56.1",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.90.0",
+  "motore_minimo": "2.91.0",
   "giocatori": [
-    1
+    1,
+    2
   ],
-  "insieme": 1,
-  "descrizione": "Tennis con punteggio vero: 1 contro il computer con sei campioni del passato, su terra, erba e cemento; la carriera comincia creando il proprio tennista (aspetto a parti, movimenti registrati e voce a scelta); i tennisti si sentono allo sforzo; tennisti, comparse e pubblico sono persone MakeHuman; il pubblico si sente, con brusio, applausi ed esclamazioni; la lavagna della stagione al circolo fa passare da sole le settimane fino al prossimo torneo",
+  "insieme": 2,
+  "descrizione": "Tennis con punteggio vero: 1 contro il computer con sei campioni del passato, su terra, erba e cemento; 1 contro 1 in due sullo stesso schermo, con due pad; la carriera comincia creando il proprio tennista (aspetto a parti, movimenti registrati e voce a scelta); i tennisti si sentono allo sforzo; tennisti, comparse e pubblico sono persone MakeHuman; il pubblico si sente, con brusio, applausi ed esclamazioni; la lavagna della stagione al circolo fa passare da sole le settimane fino al prossimo torneo",
   "genere": "tennis",
   "copertina": "dati/copertina.png",
   "copertina_scena": false,

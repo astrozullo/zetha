@@ -8,7 +8,6 @@ invertigo finito
 eclisse finito
 sottoscala finito
 strati prova
-scintilla prova
 biella prova
 jarl prova
 lulu prova
@@ -17,3 +16,4 @@ supermauro finito
 faglia finito
 carte prova
 gambe prova
+scintilla finito

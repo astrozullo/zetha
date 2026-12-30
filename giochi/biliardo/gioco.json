@@ -1,13 +1,13 @@
 {
   "id": "biliardo",
   "titolo": "STECCA",
-  "versione": "1.1.1",
+  "versione": "1.1.2",
   "contratto": "nativo-1",
   "avvio": "biliardo",
-  "novita": "In due, un joystick a testa: comanda solo chi è di turno, l'altro non può più muovergli la stecca",
-  "novita_versione": "1.1.1",
+  "novita": "In due ogni pad comanda solo il suo giocatore, anche a fine partita e nella pausa",
+  "novita_versione": "1.1.2",
   "livello_minimo": "zetha",
-  "motore_minimo": "2.65.0",
+  "motore_minimo": "2.91.0",
   "giocatori": [
     1,
     2
