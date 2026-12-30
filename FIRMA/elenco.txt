@@ -1,6 +1,6 @@
 zetha-firma 1
-numero=1798625092
-data=30/12/2026 11:04
+numero=1798645267
+data=30/12/2026 16:41
 chiave=414a50978cae3e31
 --
 705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da  ./.gitattributes
@@ -860,10 +860,10 @@ b962a89653f3a739ea58a4b8037f69a2b4382c0721fb18745ac2a9fcdc5fac66  ./giochi/bilia
 196454256f6f7fba2cdb5078e9546a4083ac00d9610b542214657c0d61918676  ./giochi/biliardo/dati/suoni/situazioni/pub_spina_2.mp3
 3eec92de8d06f0a962bded158b1a25f23771ba98357d2c746fdd19b0f2dc5a66  ./giochi/biliardo/dati/suoni/situazioni/pub_spina_3.mp3
 0667fbc3d200492c8b032a9c8a6cc575b41a390c5513d76422ffbc9da33d486f  ./giochi/biliardo/dati/suoni/situazioni/pub_spina_4.mp3
-cefe7e4c41b43b369812cf398fa0ec0e1a7c265c52f4a26f32248f8651c4c2f4  ./giochi/biliardo/gioco.json
-244d9a987886246b2fb116038f8bb47cf0cff17bd4eec1b576866923ecd8b0c2  ./giochi/biliardo/pronto.txt
-af753f1510ce845f772f9baa9af5d976e32dd7d6d2cc1b400d82004db026f3cb  ./giochi/biliardo/scatola.bin
-037cfcabf37f469a1787f24df14f849d77cb5ad0c1eaec3138aa94932d221577  ./giochi/biliardo/scatola.txt
+b292cebe8810d0f4765d0bd41c6bc739126c8fd8423da3a7919877ad9f1769fc  ./giochi/biliardo/gioco.json
+6597af6ff920ee9e294ee05879b9b6ca92417d683e59e92431ffb8d75c210ef9  ./giochi/biliardo/pronto.txt
+e72d35c65209906b609c415c124ce9ebdb42399479f94f298a87e148f2d523ed  ./giochi/biliardo/scatola.bin
+42cffc29469386019844fb45347ebbbb8ba99d9b1a1090ee41c0aa77dc2aca6f  ./giochi/biliardo/scatola.txt
 5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895  ./giochi/carte/dati/DejaVuSans-Bold.ttf
 c2ec07f170489d4de530d2e3a05b3b380ed4aba5b4a374a86ab5652ac4042088  ./giochi/carte/dati/carte/FONTI.txt
 95b786088b61ff9d89e688090a2ed89c5c594ff65c3a7f778de2bff6fe3c7bbd  ./giochi/carte/dati/carte/b1.png
@@ -1765,10 +1765,10 @@ e45b3f8b1cc90a247868462d88bae1ec3bee06171779a97f515c1f79ee6e916a  ./giochi/eclis
 1993228e17cdeb5f3a111ff2323535eea0a3854d7cb4c13cd649614e3ab1b0a1  ./giochi/eclisse/dati/voci/zefiro_sp3.mp3
 ef4677ff1b201b17d22e52e48285ff4ff08c5b10c5625018159c0689beb878e6  ./giochi/eclisse/dati/voci/zefiro_vittoria.mp3
 0c3412fcdd4f0df2f214dd03b05cec3e98591696fb754b5d5e2dad31c3a04465  ./giochi/eclisse/dati/voci/zefiro_vittoria_2.mp3
-e4b578214845124e6d22c7f9bb6f37e064fdafdb25680d208ab57f0453797f2a  ./giochi/eclisse/gioco.json
-7d634b25ca0fae50e378cbd4337c54a8f09d2a6dbb761892aee968693ad21671  ./giochi/eclisse/pronto.txt
-959368669f3f9dfbc186e744ea64680a1510e663ca690e63b91cd75cd61021cc  ./giochi/eclisse/scatola.bin
-f1bc50375205686ab86b6adda22618efbdbce1002cec81d85d572e05ac9e4b75  ./giochi/eclisse/scatola.txt
+860207faebc867c452b4af3546c92aef2f38b98416aa5966a0f83eb8893b9261  ./giochi/eclisse/gioco.json
+79abf2ab8296c79552b63a64f3b2e94793071fda171be4526fe398f966e97602  ./giochi/eclisse/pronto.txt
+3f968f2dca466343b5a0ecd8583c2905bc915f8329f2c07ec419022bead8a103  ./giochi/eclisse/scatola.bin
+009c68c90b2ff27f2f70b101041cf1c8baf676e745f3f429b376b25b6f5fe170  ./giochi/eclisse/scatola.txt
 5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895  ./giochi/faglia/dati/DejaVuSans-Bold.ttf
 360d719ebbf55cad8326693b7f7089b02e582e1085ed6e2a2a0607a0502b54ff  ./giochi/faglia/dati/blocchi.png
 05cd91c2571086516a16976d05f6f051abe0ef0d98d5e807d8c966c2fad89251  ./giochi/faglia/dati/copertina.png
@@ -3244,10 +3244,10 @@ cd70bae1ee3874da16b40d96a5402e2762788053ff4f5dd85eadd39c609ba8bb  ./giochi/super
 5c9e7eee5c6b25f4b05b8d53b2e470ea4962f9ced742d044a98f7d95d1375bab  ./giochi/supermauro/dati/vestito/OFL-Fredoka.txt
 48c8948e445cd8c55cf2015097791f5c3b181ce5c7a793672eb083c7f776039d  ./giochi/supermauro/dati/vestito/cartello.png
 2590bc6bf5b5b4c5d57115294c21f10d5d0c3f75fd833613ecb1ff361b47a8ef  ./giochi/supermauro/dati/vestito/palo.png
-35f364b21ed154c917c3080434f9bb46e89d9eaee3b4b63f6e8bb3b5e5fa8b2b  ./giochi/supermauro/gioco.json
-9936807dc7b73dc81465e82701789fcc7c8c71fca3af308b9aedcbae7f89e848  ./giochi/supermauro/pronto.txt
-5dcf8c3754ce24db8cbae59c00ef7211477a9a6e1eae7f06a57a6f80cef0d0f5  ./giochi/supermauro/scatola.bin
-b821894f3041b073216b8567f92b8180c5b9d71408c07321c98a4f30ab1e2945  ./giochi/supermauro/scatola.txt
+3aab77734d171a32d2b34f6666882b801d10336a41e2447fd20123d57226163c  ./giochi/supermauro/gioco.json
+00b16e2e31702e3c041f5efddde69628c7a5467ef2ce81a199b7068768c59b43  ./giochi/supermauro/pronto.txt
+b30443e11dfe43db6011793ec74abdc0e2f61c0ea4298bd558ec0a1fd266dd66  ./giochi/supermauro/scatola.bin
+a56b75a6fab9cc96879af944576b293db44221d071fd6ab1e6cb3d5e4ba798b8  ./giochi/supermauro/scatola.txt
 5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895  ./giochi/tennis/dati/DejaVuSans-Bold.ttf
 3d7c1c2c25e0da8ea6d40b2e851c1438183c4b8d7f7edf6116cf2fa02009a6c2  ./giochi/tennis/dati/copertina.png
 8e7c201551fae395bd3880097545047a3bcd1aa7a4a084020cd054f8486d3e8e  ./giochi/tennis/dati/effetti/circolo.mp3
@@ -4762,14 +4762,14 @@ ed40821ab175f639a168d54cbc93356a018da54968e0de8cd21233ab88456cd4  ./motore-g2/pr
 3c1519a3603f764033cd4ca75086e01903940cdf9dbe7d14d9e5e1c1fe80fb4e  ./motore/gm
 05c5eb466f67674d2876233d3bc7fb34d92df5305472b4d875c4eff3ab2e2510  ./motore/livello-minimo
 520a8d051ea0f226193ea84016aca5cf2b42ef54b2ee705d09b1294769812b89  ./motore/pronto.txt
-d4f6b132b9d653c917015b73d253917c08a89df8bbc313db7b16672a5b6dcd0c  ./pronto.txt
+2a3c30d997ec0ce1e0b8418c9940b9870c41fdb6aec30caebe864d327efeee07  ./pronto.txt
 a0cc0fb2c5b8db7e4ef9a22dfc47de86c599c5b66be058f71468351a034f1dba  ./scatole/STORE.txt
 23269ec0da59186c119a97fa073ceef9f1b252beca9821dab0da04de9350a0d9  ./scatole/TABELLA.txt
 60b1a3af916138909bea6e2d8cbe6081b40924e8cf0eed38f43282c37c0098a0  ./scatole/chiavi/9000/biella.chiave
-f9c151aa04e41eea249b0efae0f3c1670a5890be40f796156a62648b36b3681c  ./scatole/chiavi/9000/biliardo.chiave
+620804d1c1b0b88738c2fe6a6da7519f1a2531399687c28a6e992de670fdf16c  ./scatole/chiavi/9000/biliardo.chiave
 12cf1dfb81a0d5e658e430db6262b775893ba6b1d71f8f19761a7aa2b8b0c376  ./scatole/chiavi/9000/carte.chiave
 73fdd75e0d27ae5d03fe0318393e675dda1cf31c1bd4077cc2ede41150991869  ./scatole/chiavi/9000/dosso.chiave
-252a7bd459e191970246b3a262b9b407ee88c445ef8e9ee735ced8603528d03b  ./scatole/chiavi/9000/eclisse.chiave
+4f2fb5ffea4ccfabfadc11c5e6d9b341cf4f8c6d328800e78f3713cad5c39579  ./scatole/chiavi/9000/eclisse.chiave
 ecc205c755f68e55e193be5f2d97e34782623c736bec2dfa3fd18115a0ef233a  ./scatole/chiavi/9000/faglia.chiave
 9d9f127319df1a2353a90a9bc4f91b336eeef30d551e84ecf304f9b346aa9aa6  ./scatole/chiavi/9000/gambe.chiave
 22a4e7dfe5e0f8e33f20b72197ac86e91f2af6a5e4545c8372a3f266ba2362da  ./scatole/chiavi/9000/golf.chiave
@@ -4780,7 +4780,7 @@ ecc205c755f68e55e193be5f2d97e34782623c736bec2dfa3fd18115a0ef233a  ./scatole/chia
 74f99ebbd28ab10e065a9219ab03719e6e11035833ac6b0c0c80a94d7460e5f4  ./scatole/chiavi/9000/scintilla.chiave
 c03a2164ac55bf709ba32d4e20e75d54a2124f5023a7f59cdfd82d405b28dd74  ./scatole/chiavi/9000/sottoscala.chiave
 686f77a4ce8c8d55b0296ee8c1b9f2923c3b07dbf83f95cb080e0a6107a0c1f7  ./scatole/chiavi/9000/strati.chiave
-1d8246b50861275f97d4ced12feaab1fb8e9116786f51c9e2440e258c0132ca5  ./scatole/chiavi/9000/supermauro.chiave
+12a65a181de2ba3fc75e1924a93408e72f0877dbb62b9d6d0eb177d5112a2b31  ./scatole/chiavi/9000/supermauro.chiave
 c2bc3c99f98e3d2fad7f3b8e7fbe57a8542a7bc1b3d3f4b6cb4fa73a89ac75db  ./scatole/chiavi/9000/tennis.chiave
 f0ff57b0732e1035df9274f5dfa637529865d492a1ca071ed064a38bdb062a6d  ./scatole/console/9000.pub
 50e34bda263f2b7f4a2ff025b79e100a9465035dea4e7deb6bbd0ea8d57b54e9  ./sistema/joystick.conf

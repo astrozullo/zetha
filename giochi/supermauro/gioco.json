@@ -1,11 +1,11 @@
 {
   "id": "supermauro",
   "titolo": "SUPER MAURO",
-  "versione": "1.2.0",
+  "versione": "1.2.1",
   "contratto": "nativo-1",
   "avvio": "supermauro",
-  "novita": "La pausa, le impostazioni e i salvataggi sono cartelli di legno piantati nel livello.",
-  "novita_versione": "1.2.0",
+  "novita": "Corretto il blocco nell'arena dell'alieno: a tempo scaduto il gioco va sempre avanti.",
+  "novita_versione": "1.2.1",
   "nato": "2026-12-15",
   "giocatori": [
     1

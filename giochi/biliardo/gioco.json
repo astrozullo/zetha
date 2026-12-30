@@ -1,11 +1,11 @@
 {
   "id": "biliardo",
   "titolo": "STECCA",
-  "versione": "1.1.0",
+  "versione": "1.1.1",
   "contratto": "nativo-1",
   "avvio": "biliardo",
-  "novita": "Legno e panno veri: il tavolo, le stecche e la sala hanno le venature e la lana prese da fotografie",
-  "novita_versione": "1.1.0",
+  "novita": "In due, un joystick a testa: comanda solo chi è di turno, l'altro non può più muovergli la stecca",
+  "novita_versione": "1.1.1",
   "livello_minimo": "zetha",
   "motore_minimo": "2.65.0",
   "giocatori": [
@@ -13,7 +13,7 @@
     2
   ],
   "insieme": 1,
-  "descrizione": "Biliardo 8-15 a buche strette: contro il computer (facile, medio o difficile), in due con un joystick, sei tornei dal bar al campionato nazionale, col juke box di dischi a 78 giri nei locali e la telecronaca nei campionati",
+  "descrizione": "Biliardo 8-15 a buche strette: contro il computer (facile, medio o difficile), in due, sei tornei dal bar al campionato nazionale, col juke box di dischi a 78 giri nei locali e la telecronaca nei campionati",
   "categoria": "Sport",
   "genere": "biliardo",
   "copertina": "dati/copertina.png",
